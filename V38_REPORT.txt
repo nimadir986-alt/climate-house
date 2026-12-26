@@ -1,0 +1,2 @@
+V38: 73 new article/size references, 45 improved previous references, 69 review-only candidates. Direct images unchanged: 564. Reference-only: 1078. Unmapped: 2145. No image bytes downloaded. HOMEBASE PDF text available; PDF screenshots and file download failed. S-PRESS relationship unverified. No exact photo claims. Previous products and photo sources unchanged.
+{"Reducing cross": 36, "Pipe bridge": 6, "90° press-press elbow": 9, "90° press-spigot elbow": 9, "Female threaded elbow": 1, "Female branch tee": 6, "Male branch tee": 6}

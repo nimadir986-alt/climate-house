@@ -1,0 +1,20 @@
+CLIMATE HOUSE V52 — real offline pictures from user-supplied files
+Products: 3787
+Embedded photo assignments: 948
+Unique image binaries: 294
+Catalog/series image assignments: 813
+Remaining without embedded picture: 2839
+Source/reference only among remaining: 1064
+No source among remaining: 1775
+
+Sources:
+TESA PRAYS.pdf: 296
+Deshlamator Aerator price .pdf: 30
+S-PRESS and HOMEBASE  PRODUCT.pdf: 289
+IMRITA PRAYS.pdf: 43
+Термостат продукт_24.02.2026.pdf: 39
+PRAYS REKUPERATOR — NARXSIZ.xlsx: 46
+PRAYS REKUPERATOR.pdf: 7
+C.HOUSE 24.10.2024 F.xlsx: 198
+
+No original price tables or prices imported. REFLEX BOYLER is a list only; no product photograph. Galvanized HOMEBASE PDF has product images but no confirmed separate galvanized SKU mapping in the existing catalog. Some source model labels conflict; ambiguous cases excluded. Series pictures can illustrate multiple sizes, not individual exact-size photographs. Excel remaining images require further matching. Existing reference links remain as separate earlier evidence. Use local_photo_manifest.csv for provenance.

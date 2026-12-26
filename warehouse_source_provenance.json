@@ -1,0 +1,10 @@
+{
+  "file": "C:\\Users\\User\\Downloads\\Telegram Desktop\\sklad1.xls",
+  "sha256": "b251653f5bd560b0d206aa02a81c29c0a93b027cc10b9be9e8f9f4b4a76e9d8a",
+  "rows_read": 3589,
+  "fields_imported": [
+    "code",
+    "name"
+  ],
+  "price_column_imported": false
+}

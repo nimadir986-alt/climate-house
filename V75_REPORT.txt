@@ -1,0 +1,1 @@
+V75: 3787 products; 948 existing local photos unchanged; 11 new related-manufacturer remote example assignments, 5 distinct URLs; remote-only 929; no image URL 1910. No direct photo bytes downloaded; download attempt failed. Five review candidates; CAPA, VIMA, EXTRA, S-PRESS had no accepted new matches. All prior source records and images preserved.

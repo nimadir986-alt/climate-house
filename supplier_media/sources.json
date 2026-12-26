@@ -1,0 +1,4930 @@
+{
+  "valfex_bridge": {
+    "error": "HTTP Error 401: Unauthorized"
+  },
+  "evipo_products": {
+    "source": "https://e-vipo.com/pages/products",
+    "title": "Products",
+    "images": [
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/E-VIPO.png?v=1703226477&width=529",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/E-VIPO_white.png?v=1703226498&width=529",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/FPwebsite_banner.png?v=1778218082&width=2800",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/FPwebsite_mobile_banner.png?v=1778218122&width=2500",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/24561753171157_.pic.jpg?v=1753265482&width=2800",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/24761753322076_.pic.jpg?v=1753322965&width=600",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/WechatIMG434.jpg?v=1730109832&width=800",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/WechatIMG436.jpg?v=1730109832&width=600",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/OEM_ODM_front_page_banner_desktop.jpg?v=1733294706&width=3800",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/OEM_ODM_front_page_banner_mobile_de166ab5-4e58-42df-8932-023fe0a52ddd.jpg?v=1733296045&width=2500",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/FP_Series_wht_bkg.jpg?v=1778147319&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/MVHR_white_bkg_product_page.jpg?v=1759053148&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/V_Series_NEW.jpg?v=1751966790&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/BG_Series_wht_bkg.jpg?v=1761204533&width=1280",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/F_Series_wht_bkg.jpg?v=1761204592&width=1280",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/CS_FLEX_Series.jpg?v=1703228096&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/CS_ECO_Series.jpg?v=1703228132&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/CS_FIT_Series_1.jpg?v=1703233789&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/CS_EVO_Series.jpg?v=1703228212&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/CS_PRO_Series.jpg?v=1703228243&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/CS_PLUS_Series.jpg?v=1703228268&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/SY500_26914d50-14c8-47f5-ace9-fa335c9e73e0.png?v=1781083481&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/DD500.png?v=1781083862&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/W_white_bkg_1200.jpg?v=1752411406&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/TP160_white_bkg_1200.jpg?v=1752721431&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/DX_Series.jpg?v=1703236977&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/SJ_Series_1500x1800_f7278493-d6a4-4ea5-8916-d1c64cc45680.jpg?v=1752226760&width=1500",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/UVS_white_bkg_1200.jpg?v=1752411834&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/YL_white_bkg_1200.jpg?v=1752411782&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/ZD_white_bkg_1200.jpg?v=1752411456&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/Dehumidivier_1500x1800_a1e6a4dc-fa1f-4336-8b1c-7ee811ec6196.jpg?v=1752227225&width=1500",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/VK8_WHITE_BKG_1200.jpg?v=1752480732&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/VK2_WHITE_BKG_1200.jpg?v=1752480732&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/HW01_WHITE_BKG_1200.jpg?v=1752480732&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/HW02_WHITE_BKG_1200.jpg?v=1752480732&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/HW04_5_6_WHITE_BKG_1200.jpg?v=1752480732&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/HW08_WHITE_BKG_1200.jpg?v=1752480732&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/ext_relay_board.jpg?v=1752502813&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/ext_boost_connection_box.jpg?v=1752729868&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/ext_PM_RH_Temp.jpg?v=1752502813&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/ext_co2_RH_Temp.jpg?v=1752502813&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/int_co2_PM_VOCs_sensor.jpg?v=1752502814&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/ext_boost_switch.jpg?v=1752502812&width=1200",
+        "alt": ""
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/ext_wifi_box.jpg?v=1752502813&width=1200",
+        "alt": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "V Series",
+        "url": "https://cdn.shopify.com/s/files/1/0815/0106/1439/files/E-VIPO_V_SERIES_Brochure.pdf?v=1752660100"
+      },
+      {
+        "text": "CS FLEX Series",
+        "url": "https://cdn.shopify.com/s/files/1/0815/0106/1439/files/CS_FLEX_SERIES.pdf?v=1753083661"
+      },
+      {
+        "text": "CS ECO Series",
+        "url": "https://cdn.shopify.com/s/files/1/0815/0106/1439/files/CS_ECO_SERIES.pdf?v=1753083661"
+      },
+      {
+        "text": "CS FIT Series",
+        "url": "https://cdn.shopify.com/s/files/1/0815/0106/1439/files/CS_FIT_SERIES.pdf?v=1753083661"
+      },
+      {
+        "text": "CS EVO Series",
+        "url": "https://cdn.shopify.com/s/files/1/0815/0106/1439/files/CS_EVO_SERIES.pdf?v=1753083661"
+      },
+      {
+        "text": "CS PRO Series",
+        "url": "https://cdn.shopify.com/s/files/1/0815/0106/1439/files/CS_PRO_SERIES.pdf?v=1753083838"
+      },
+      {
+        "text": "CS PLUS Series",
+        "url": "https://cdn.shopify.com/s/files/1/0815/0106/1439/files/CS_PLUS_SERIES.html.pdf?v=1753180919"
+      }
+    ]
+  },
+  "ventech_flowbar": {
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "title": "\n    Ventech Flow Bar VLSD-L1 | Ventech\n  ",
+    "images": [
+      {
+        "url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://img2448.weyesimg.com/uploads/chinaventech.com/images/15780128769923.png",
+        "alt": ""
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1732845198377-png/png70-t3-scale100.webp",
+        "alt": "Ventech "
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14/jpg70-t3-scale100.webp",
+        "alt": "Ventech Flow Bar VLSD-L1 1"
+      },
+      {
+        "url": "https://www.chinaventech.com/assets/images/merchant_default.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1747040811489-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1747040811923-2.png",
+        "alt": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "Disc Valve",
+        "url": "https://www.chinaventech.com/air-disc-valve.html"
+      },
+      {
+        "text": "Disc Valve",
+        "url": "https://www.chinaventech.com/air-disc-valve.html"
+      },
+      {
+        "text": "Ventech Flow Bar VLSD-L1",
+        "url": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html"
+      }
+    ]
+  },
+  "itap_home": {
+    "source": "https://www.itap.it/en/",
+    "title": "ITAP | Producer of water heating and sanitary system components",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/white-wave.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/plugins/revslider/public/assets/svg/navigation/ic_expand_more_24px.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-valvola-europa-design-2.jpg",
+        "alt": "EUROPA check valve ITAP"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-valvole-green-design.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/slider-bg-news.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/fiera-shk-essen.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-collettori-INOX-design.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-riduttori-pressione-design.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Logo_iNEWS_bianco.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-iNEWS-scaled.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/HIM_LANCIO_VIDEO_SITO.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Logo_50°_Bianco_RGB.png",
+        "alt": "Logo_50_Bianco"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/GIF-VIRTUAL-TOUR.gif",
+        "alt": "Hub virtual tour"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/onda-itap_white.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Buona_feste_2022.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/mockup-2023.png",
+        "alt": "New catalogue 2023"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-Gruppi-di-Distribuzione-design.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/MCE-2024_SR_onda_EN-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/stand.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/mockup-2024.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/mockup-2025.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Il_nostro_impegno_slider_EN-scaled.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/187_NUOVO_BICCHIERE_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/onda-itap.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/nav-arrow-white.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-world-export.jpg",
+        "alt": "Itap world - export in 108 paesi"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/nav-arrow-main.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Trafilerie.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Stampaggi-accettazione.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Sabbiatrici.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Transfer.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Assemblaggio-collaudo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Collettori-inox.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Magazzino.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/187/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/europa-check-and-foot-valves/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-green-dvgw/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/strainers-dirt-separators-pressure-reducing-valves/pressure-reducing-valves/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-green-dvgw/376/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/368/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/369/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/476mm/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/476mf/"
+      },
+      {
+        "text": "Find out the product",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/476cu/"
+      },
+      {
+        "text": "Find out more",
+        "url": "https://www.itap.it/en/blog-en/focus-on-en/itap-check-and-foot-valves-what-really-makes-the-difference/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "skat_300": {
+    "source": "https://asa.ru/catalog/istochniki_bespereboynogo_pitaniya_ibp/299230/",
+    "title": "ИБП Бастион 4500 купить в Москве ",
+    "images": [
+      {
+        "url": "https://asa.ru:443/upload/CMax/9e7/z5y845oni13v4awru1f3nfjr165bwwtb.png",
+        "alt": ""
+      },
+      {
+        "url": "https://asa.ru/upload/CMax/9e7/z5y845oni13v4awru1f3nfjr165bwwtb.png",
+        "alt": "ASA Production"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/a0a/60_60_0/a0aed21d1458d58425661701c4c79bb1.jpg",
+        "alt": "Серверы и СХД"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/a4e/60_60_0/a4e8959ba8806d9b60468486ea8cfeae.jpg",
+        "alt": "Компьютерная техника"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/20a/60_60_0/20a1951cbe965ed2bcbf7a9175cd4e79.jpg",
+        "alt": "Сетевое оборудование (телекоммуникационное)"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/b1a/60_60_0/fnpzjcbznchd10n9r8uwoo3slopk9244.jpg",
+        "alt": "Умный дом"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/14d/60_60_0/14dda30bfcbad7a5483b8327e4aa7011.jpg",
+        "alt": "Телефония и аудио-видеоконференции"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/9c3/60_60_0/9c30718f3e2e58c6d9566cd47f6539ad.PNG",
+        "alt": "Промышленное оборудование"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/25c/60_60_0/25ce59c1da70f7b925b6253cd43231a1.jpg",
+        "alt": "СКС, шкафы, серверная, ЦОД"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/ddb/60_60_0/ddb2adfb24eef77d6973528f670a6b57.jpg",
+        "alt": "Программное обеспечение"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/e52/60_60_0/e526bae116104b25e0dcdd8b03d68812.jpg",
+        "alt": "Оргтехника"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/c62/60_60_0/c62198fe72f6f61c58ec3057f2b427df.jpg",
+        "alt": "Бесперебойное питание"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/2e4/60_60_0/2e4e2305114d7fdd160f1247a04c859d.jpg",
+        "alt": "Видеонаблюдение"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/39b/60_60_0/39b8fc8516fe334d11d88665c7abf0c7.jpg",
+        "alt": "Периферийные устройства компьютера"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/a76/60_60_0/a761c91b0615c30b23f4c4d23772f2f8.png",
+        "alt": "Торговое оборудование"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/3c6/60_60_0/414e8pp33bnbqa6gutoqx4a8ioikbmnb.jpg",
+        "alt": "Системы бронирования"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/e4c/60_60_0/e4c228780f50de4b429852a4587bdb38.jpg",
+        "alt": "Проекторы, панели, телевизоры"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/946/60_60_0/9467ff7021736c598a9b9da0ecfe9ea5.jpg",
+        "alt": "Комплектующие"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/e31/60_60_0/e31c1b0c142316047d384e926007d03a.jpg",
+        "alt": "Электротехническое оборудование"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/ee0/60_60_0/o33zsyycz50domu1idx09zlq7llus04o.jpg",
+        "alt": "Профессиональные аудиосистемы"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/6b1/60_60_0/6b13f5d1088dd695f7f7fcf35c2590fb.jpg",
+        "alt": "Облачные сервисы"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/33b/60_60_0/5a8vecmp8q9xj22t1d29g6lx27fwdez1.jpg",
+        "alt": "Конференц-системы и системы синхронного перевода"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/d7d/60_60_0/ktctvqfogkhvbw0lgiqc9mec20td1eo0.jpg",
+        "alt": "Видеокоммутация и управление"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/49d/60_60_0/g6q2s7rwaxuuc688smqbldierq8rx2qq.jpg",
+        "alt": "Радиомикрофонные системы"
+      },
+      {
+        "url": "https://asa.ru/bitrix/templates/aspro_max/images/svg/noimage_product.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/a0a/50_50_1/a0aed21d1458d58425661701c4c79bb1.jpg",
+        "alt": "Серверы и СХД"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/a4e/50_50_1/a4e8959ba8806d9b60468486ea8cfeae.jpg",
+        "alt": "Компьютерная техника"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/20a/50_50_1/20a1951cbe965ed2bcbf7a9175cd4e79.jpg",
+        "alt": "Сетевое оборудование (телекоммуникационное)"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/b1a/50_50_1/fnpzjcbznchd10n9r8uwoo3slopk9244.jpg",
+        "alt": "Умный дом"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/14d/50_50_1/14dda30bfcbad7a5483b8327e4aa7011.jpg",
+        "alt": "Телефония и аудио-видеоконференции"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/9c3/50_50_1/9c30718f3e2e58c6d9566cd47f6539ad.PNG",
+        "alt": "Промышленное оборудование"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/25c/50_50_1/25ce59c1da70f7b925b6253cd43231a1.jpg",
+        "alt": "СКС, шкафы, серверная, ЦОД"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/ddb/50_50_1/ddb2adfb24eef77d6973528f670a6b57.jpg",
+        "alt": "Программное обеспечение"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/e52/50_50_1/e526bae116104b25e0dcdd8b03d68812.jpg",
+        "alt": "Оргтехника"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/c62/50_50_1/c62198fe72f6f61c58ec3057f2b427df.jpg",
+        "alt": "Бесперебойное питание"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/2e4/50_50_1/2e4e2305114d7fdd160f1247a04c859d.jpg",
+        "alt": "Видеонаблюдение"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/39b/50_50_1/39b8fc8516fe334d11d88665c7abf0c7.jpg",
+        "alt": "Периферийные устройства компьютера"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/a76/50_50_1/a761c91b0615c30b23f4c4d23772f2f8.png",
+        "alt": "Торговое оборудование"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/3c6/50_50_1/414e8pp33bnbqa6gutoqx4a8ioikbmnb.jpg",
+        "alt": "Системы бронирования"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/e4c/50_50_1/e4c228780f50de4b429852a4587bdb38.jpg",
+        "alt": "Проекторы, панели, телевизоры"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/946/50_50_1/9467ff7021736c598a9b9da0ecfe9ea5.jpg",
+        "alt": "Комплектующие"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/e31/50_50_1/e31c1b0c142316047d384e926007d03a.jpg",
+        "alt": "Электротехническое оборудование"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/ee0/50_50_1/o33zsyycz50domu1idx09zlq7llus04o.jpg",
+        "alt": "Профессиональные аудиосистемы"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/6b1/50_50_1/6b13f5d1088dd695f7f7fcf35c2590fb.jpg",
+        "alt": "Облачные сервисы"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/33b/50_50_1/5a8vecmp8q9xj22t1d29g6lx27fwdez1.jpg",
+        "alt": "Конференц-системы и системы синхронного перевода"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/d7d/50_50_1/ktctvqfogkhvbw0lgiqc9mec20td1eo0.jpg",
+        "alt": "Видеокоммутация и управление"
+      },
+      {
+        "url": "https://asa.ru/upload/resize_cache/iblock/49d/50_50_1/g6q2s7rwaxuuc688smqbldierq8rx2qq.jpg",
+        "alt": "Радиомикрофонные системы"
+      },
+      {
+        "url": "https://top-fwz1.mail.ru/counter?id=3534391;js=na",
+        "alt": "Top.Mail.Ru"
+      },
+      {
+        "url": "https://yoomoney.ru/i/html-letters/safe-kassa-logo-black.svg",
+        "alt": "Платежи под защитой ЮKassa."
+      },
+      {
+        "url": "https://asa.ru/images/company/asa_logo2.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  },
+  "valfex_ppr": {
+    "error": "HTTP Error 404: Not Found"
+  },
+  "evipo_cs": {
+    "source": "https://westonclimate.com/wp-content/uploads/2025/08/E-VIPO-CS-SERIES-Heat-Recovery-Ventilator-Brochure-English.pdf",
+    "pages": [
+      {
+        "page": 1,
+        "text": "",
+        "images": [
+          {
+            "xref": 51,
+            "file": "supplier_media/evipo_cs_51.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "text": "",
+        "images": [
+          {
+            "xref": 4,
+            "file": "supplier_media/evipo_cs_4.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "text": "",
+        "images": [
+          {
+            "xref": 8,
+            "file": "supplier_media/evipo_cs_8.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "text": "",
+        "images": [
+          {
+            "xref": 12,
+            "file": "supplier_media/evipo_cs_12.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "text": "",
+        "images": [
+          {
+            "xref": 16,
+            "file": "supplier_media/evipo_cs_16.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "text": "",
+        "images": [
+          {
+            "xref": 20,
+            "file": "supplier_media/evipo_cs_20.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "text": "",
+        "images": [
+          {
+            "xref": 24,
+            "file": "supplier_media/evipo_cs_24.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "text": "",
+        "images": [
+          {
+            "xref": 28,
+            "file": "supplier_media/evipo_cs_28.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "text": "",
+        "images": [
+          {
+            "xref": 32,
+            "file": "supplier_media/evipo_cs_32.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "text": "",
+        "images": [
+          {
+            "xref": 36,
+            "file": "supplier_media/evipo_cs_36.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "text": "",
+        "images": [
+          {
+            "xref": 40,
+            "file": "supplier_media/evipo_cs_40.jpeg",
+            "width": 5061,
+            "height": 3508,
+            "rects": [
+              [
+                0.0,
+                0.0,
+                5061.0,
+                3508.0
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ventech_disc": {
+    "source": "https://www.chinaventech.com/air-disc-valve.html",
+    "title": "\n    High-Quality Disc Valve | Top-Rated Supplier | Wide Selection Available\n  ",
+    "images": [
+      {
+        "url": "https://img.yfisher.com/m6160/1732845198377-png.png",
+        "alt": ""
+      },
+      {
+        "url": "https://img2448.weyesimg.com/uploads/chinaventech.com/images/15780128769923.png",
+        "alt": ""
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1732845198377-png/png70-t3-scale100.webp",
+        "alt": "Ventech "
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1747040811489-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1747040811923-2.png",
+        "alt": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "Disc Valve",
+        "url": "https://www.chinaventech.com/air-disc-valve.html"
+      },
+      {
+        "text": "Disc Valve",
+        "url": "https://www.chinaventech.com/air-disc-valve.html"
+      },
+      {
+        "text": "Disc Valve",
+        "url": "https://www.chinaventech.com/air-disc-valve.html"
+      },
+      {
+        "text": "Disc Valve",
+        "url": "https://www.chinaventech.com/air-disc-valve.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-e.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-E",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-e.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-s.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-S",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-s.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a1.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A1",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a1.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a2.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A2",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a2.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a3.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A3",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a3.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a4.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A4",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a4.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a5.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A5",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a5.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a6.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A6",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a6.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a7.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A7",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a7.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a8.html"
+      },
+      {
+        "text": "Ventech Disc Valve VDV-A8",
+        "url": "https://www.chinaventech.com/ventech-disc-valve-vdv-a8.html"
+      },
+      {
+        "text": "",
+        "url": "https://www.chinaventech.com/plastic-disc-valve-dv-vp.html"
+      },
+      {
+        "text": "Plastic Disc Valve (VDV-P)",
+        "url": "https://www.chinaventech.com/plastic-disc-valve-dv-vp.html"
+      }
+    ]
+  },
+  "valfex_home": {
+    "source": "https://valfex.ru/",
+    "title": "Инженерная сантехника VALFEX",
+    "images": [
+      {
+        "url": "https://mc.yandex.ru/watch/25094033",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "alt": "VALFEX"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-catalog.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca0/icon_catalog_ppr_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/24c/icon_catalog_pe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/6b5/icon_catalog_pipe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/e71/icon_catalog_zaparm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/824/icon_catalog_threaded_fittings_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/0d5/icon_catalog_radiators_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/570/Untitled_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/184/icon_catalog_towelrail_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/213/icon_catalog_traps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/7e0/icon_catalog_mixer_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a2/icon_catalog_water_arm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/1f8/icon_catalog_pert_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/db8/icon_catalog_pex_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca3/icon_catalog_embedded_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/84d/icon_catalog_collector_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/4ef/icon_catalog_armsecurity_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/3ff/icon_catalog_modulsystem_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/31f/icon_catalog_tanks_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/f06/icon_catalog_stroke_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/eec/icon_catalog_pumps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/5e5/icon_catalog_equipment_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a4/pressure_gauge-_1_-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/807/Frame-2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-where-buy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/images/catalog/catalog-valfex-2026.jpg",
+        "alt": "Каталог VALFEX 2026"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/b47/rasshirenie_assortimenta_perekhodnik_nikelirovannyy_.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/702/den_rozhdeniya_valfex_kak_rossiyskogo_brenda.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/6dc/rasshirenie_assortimenta_troynik_s_naruzhnoy_rezboy.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/1cd/rasshirenie_assortimenta_rezbovye_fitingi.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/images/about/icon-about-medal.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/images/about/icon-about-factory.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/images/about/icon-about-garanty.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/main-certificates.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-warenhouse.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-quality.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-cost.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-logistics.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-marketing.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-stm.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d55/d552d3e06d0289de566fa6838968013c.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/881/881cd864279755d192a2da0a926608d6.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/954/vse-instrumenty.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/f39/f39d27e5f80e1725c657d51ad55e54b5.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/cc9/cc9fa2e15074cb3e2a5d08a614f3b09f.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/998/lemana-pro.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/755/parthners_item_15.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/da1/da11bd8697d0c90bfbd489204690d508.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e66/e66e139f9f59c76a38d5feb5135efeab.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/4aa/4aaebf3f4d129edbdbd1c9ddd0a2702c.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/5df/5dfc84c8f000ae3ef62d208485b6ab30.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/23f/23f5d7635b55e1981c8be02dd6c257fb.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d56/d56598b00ee3bd26294da4aa392c3d48.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/5a0/samolet.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e92/orelstroy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/272/nova.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/ab2/lidergrup-_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/112/alyans.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/b2a/novatek.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/de9/moy-dom.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/f37/akhprom.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/066/Bezymyannyy_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/26a/aquacrim.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/87d/Santekhtreyd_sayt.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/2da/SANTEKHMIR.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  },
+  "itap_ball": {
+    "source": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/",
+    "title": "Ball valves and gate valves | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/nav-arrow-white.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap376.jpg?v=nofifu",
+        "alt": "Green DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap377.jpg?v=nofifu",
+        "alt": "Green DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap378.jpg?v=nofifu",
+        "alt": "Green DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap379.jpg?v=nofifu",
+        "alt": "Green DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap290P.jpg?v=nofifu",
+        "alt": "Ideal DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap291P.jpg?v=nofifu",
+        "alt": "Ideal DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap292P.jpg?v=nofifu",
+        "alt": "Ideal DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap293P.jpg?v=nofifu",
+        "alt": "Ideal DVGW ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap076.jpg?v=nofifu",
+        "alt": "Madrid ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap077.jpg?v=nofifu",
+        "alt": "Madrid ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap078.jpg?v=nofifu",
+        "alt": "Madrid ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap079.jpg?v=nofifu",
+        "alt": "Madrid ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap276XB.jpg?v=nofifu",
+        "alt": "Madrid ball valve, full flow, with flat lever handle in stainless steel"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap277XB.jpg?v=nofifu",
+        "alt": "Madrid ball valve, full flow, with flat lever handle in stainless steel"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap080.jpg?v=nofifu",
+        "alt": "Paris ball valve, full flow"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/load.gif",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "ECOLOGICAL BALL VALVES: GREEN DVGW",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-green-dvgw/"
+      },
+      {
+        "text": "ECOLOGICAL BALL VALVES: IDEAL DVGW",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-ideal-dvgw/"
+      },
+      {
+        "text": "FULL FLOW BALL VALVES: MADRID",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-madrid/"
+      },
+      {
+        "text": "FULL FLOW BALL VALVES: PARIS",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-paris/"
+      },
+      {
+        "text": "FULL FLOW BALL VALVES: IDEAL",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-ideal/"
+      },
+      {
+        "text": "BALL VALVES KIT",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ball-valves-kit/"
+      },
+      {
+        "text": "STANDARD FLOW BALL VALVES: VIENNA",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/standard-flow-ball-valves-vienna/"
+      },
+      {
+        "text": "REDUCED FLOW BALL VALVES: ORIENT",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/reduced-flow-ball-valves-orient/"
+      },
+      {
+        "text": "HANDLES FOR BALL VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/handles-for-ball-valves/"
+      },
+      {
+        "text": "MINI BALL VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/mini-ball-valves/"
+      },
+      {
+        "text": "3-WAY BALL VALVE",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/3-way-ball-valve/"
+      },
+      {
+        "text": "GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/gate-valves/"
+      },
+      {
+        "text": "376 Green DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-green-dvgw/376/"
+      },
+      {
+        "text": "377 Green DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-green-dvgw/377/"
+      },
+      {
+        "text": "378 Green DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-green-dvgw/378/"
+      },
+      {
+        "text": "379 Green DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-green-dvgw/379/"
+      },
+      {
+        "text": "290P Ideal DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-ideal-dvgw/290p/"
+      },
+      {
+        "text": "291P Ideal DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-ideal-dvgw/291p/"
+      },
+      {
+        "text": "292P Ideal DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-ideal-dvgw/292p/"
+      },
+      {
+        "text": "293P Ideal DVGW ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/ecological-ball-valves-ideal-dvgw/293p/"
+      },
+      {
+        "text": "076 Madrid ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-madrid/076/"
+      },
+      {
+        "text": "077 Madrid ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-madrid/077/"
+      },
+      {
+        "text": "078 Madrid ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-madrid/078/"
+      },
+      {
+        "text": "079 Madrid ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-madrid/079/"
+      },
+      {
+        "text": "276XB Madrid ball valve, full flow, with flat lever handle in stainless steel",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-madrid/276xb/"
+      },
+      {
+        "text": "277XB Madrid ball valve, full flow, with flat lever handle in stainless steel",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-madrid/277xb/"
+      },
+      {
+        "text": "080 Paris ball valve, full flow",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/full-flow-ball-valves-paris/080/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "itap_radiator": {
+    "source": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/",
+    "title": "Manual valves and lockshields | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap294.jpg?v=nofifu",
+        "alt": "Straight manual valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap296.jpg?v=nofifu",
+        "alt": "Straight lockshield"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap394.jpg?v=nofifu",
+        "alt": "Angle manual valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap396.jpg?v=nofifu",
+        "alt": "Angle lockshield"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap295.jpg?v=nofifu",
+        "alt": "Straight manual valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap297.jpg?v=nofifu",
+        "alt": "Straight lockshield"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap395.jpg?v=nofifu",
+        "alt": "Angle manual valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap397.jpg?v=nofifu",
+        "alt": "Angle lockshield"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap294S.jpg?v=nofifu",
+        "alt": "Straight manual valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap296S.jpg?v=nofifu",
+        "alt": "Straight lockshield"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap394S.jpg?v=nofifu",
+        "alt": "Angle manual valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap396S.jpg?v=nofifu",
+        "alt": "Angle lockshield"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap295S.jpg?v=nofifu",
+        "alt": "Straight manual valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap297S.jpg?v=nofifu",
+        "alt": "Straight lockshield"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap395S.jpg?v=nofifu",
+        "alt": "Angle manual valve"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/load.gif",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "294 Straight manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/294/"
+      },
+      {
+        "text": "296 Straight lockshield",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/296/"
+      },
+      {
+        "text": "394 Angle manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/394/"
+      },
+      {
+        "text": "396 Angle lockshield",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/396/"
+      },
+      {
+        "text": "295 Straight manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/295/"
+      },
+      {
+        "text": "297 Straight lockshield",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/297/"
+      },
+      {
+        "text": "395 Angle manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/395/"
+      },
+      {
+        "text": "397 Angle lockshield",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/397/"
+      },
+      {
+        "text": "294S Straight manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/294s/"
+      },
+      {
+        "text": "296S Straight lockshield",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/296s-2/"
+      },
+      {
+        "text": "394S Angle manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/394s/"
+      },
+      {
+        "text": "396S Angle lockshield",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/396s-2/"
+      },
+      {
+        "text": "295S Straight manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/295s/"
+      },
+      {
+        "text": "297S Straight lockshield",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/297s-2/"
+      },
+      {
+        "text": "395S Angle manual valve",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/395s/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "skat_300_detail": {
+    "source": "https://www.teremonline.ru/product/istochnik-bespereboynogo-pitaniya-skat-ups-300t/",
+    "title": "Источник бесперебойного питания BASTION SKAT-UPS 300T – купить по доступной цене 14900 руб. – Наличие, характеристики на сайте компании Терем | Доставка оборудования на дом по Москве и всей России",
+    "images": [
+      {
+        "url": "https://www.teremonline.ru/img/terem_viber.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://vk.com/rtrg?p=VK-RTRG-1488092-gXl5E",
+        "alt": ""
+      },
+      {
+        "url": "https://www.teremonline.ru/img/ny/logo-2027.png",
+        "alt": "Терем Онлайн"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/042/rbh1yntww770zzzz5sooc931sj2xtjyv/1024_1024_0/RG0093NIP4SN6B_2.png",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 0"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/2b6/097aljq0fdhr27f6a1bwwstfrh4dq072/1024_1024_0/RG0093NIP4SN6B.png",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 1"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/e0e/lmhvq5cj0b0ay7r4l3bko8ztlh0a1je2/1024_1024_0/RG0093NIP4SN6B_3.png",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 2"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/44b/af2ew978c18fl1sl7kn2p3ua27wmmu9k/1024_1024_0/RG0093NIP4SN6B_4.jpg",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 3"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/fcb/628sbnhfm8k048doehup0mztkaugz8jf/1024_1024_0/RG0093NIP4SN6B_5.jpg",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 4"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/6ef/ab3h4ejjvxy03e98hmdok26blfsmbzr6/1024_1024_0/RG0093NIP4SN6B_6.jpg",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 5"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/35c/ssq13t2bhzly7qqsgjmh2bek5rplr41v/1024_1024_0/RG0093NIP4SN6B_7.jpg",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 6"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/4ca/8t7t6o7zd2ocpvvic9rvjsap1w8zyzd5/1024_1024_0/RG0093NIP4SN6B_8.jpg",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 7"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/34e/wn5gc1fitl114lkpospy38199f40qjp9/1024_1024_0/RG0093NIP4SN6B_9.jpg",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 8"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/resize_cache/iblock/c9e/ccxr3uxvzzx6jicspzj7kvppcae9lm51/1024_1024_0/RG0093NIP4SN6B_10.jpg",
+        "alt": "Источник бесперебойного питания BASTION SKAT-UPS 300T. Фото 9"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/uf/e89/russia.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/iblock/ce4/lm1asbz8fzv5d5uvaj8vg40gasoqr3vd/e728450ebaa4fc1f733f95cea3f24a55-1793180116.jpg",
+        "alt": "Источники бесперебойного питания TEPLOCOM серии SKAT - сертификат соответствия"
+      },
+      {
+        "url": "https://www.teremonline.ru/local/core/assets/images/fsa_logo.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/iblock/262/howfmtupy89rautceqa1ii16jdft25xf/11035ca7e55aff918ac0e805e05c99fb-1793180818.jpg",
+        "alt": "Источники бесперебойного питания TEPLOCOM серии SKAT - декларация соответствия"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/iblock/3c3/q08s17e8i7p75atuvq2xotdul9ny9hte/teplocom-skat-st-tekhnicheskiy-pasport-0.jpg",
+        "alt": "Teplocom SKAT ST - Технический паспорт"
+      },
+      {
+        "url": "https://www.teremonline.ru/upload/iblock/7ff/8rflsh62wab0u2qaj2w30v0507y7nwqq/catalog-1776769640.jpg",
+        "alt": "Bastion - каталог"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/preloader.gif",
+        "alt": ""
+      },
+      {
+        "url": "https://www.teremonline.ru/img/logo.png",
+        "alt": "logo"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MC_bw.png",
+        "alt": "MasterCard"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MC.png",
+        "alt": "MasterCard"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MCE_bw.png",
+        "alt": "MasterCard Electronic"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MCE.png",
+        "alt": "MasterCard Electronic"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/JCB_bw.png",
+        "alt": "JCB"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/JCB.png",
+        "alt": "JCB"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MAESTRO_bw.png",
+        "alt": "Maestro"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MAESTRO.png",
+        "alt": "Maestro"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/SBER_bw.png",
+        "alt": "СберБанк"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/SBER.png",
+        "alt": "СберБанк"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/VISA_bw.png",
+        "alt": "Visa"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/VISA.png",
+        "alt": "Visa"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/VISAE_bw.png",
+        "alt": "Visa Electronic"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/VISAE.png",
+        "alt": "Visa Electronic"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/sber_b.png",
+        "alt": "Покупай со сбербанком"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/sber_c.png",
+        "alt": "Покупай со сбербанком"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MIR_bw.png",
+        "alt": "МИР"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/MIR.png",
+        "alt": "МИР"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/VK_bw.png",
+        "alt": "VK"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/VK.png",
+        "alt": "VK"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/TG-BW.png",
+        "alt": "Telegram"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/TG.png",
+        "alt": "Telegram"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/OK-BW.png",
+        "alt": "Одноклассники"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/OK.png",
+        "alt": "Одноклассники"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/rutube-TT.png",
+        "alt": "Telegram"
+      },
+      {
+        "url": "https://www.teremonline.ru/img/rutube.png",
+        "alt": "Telegram"
+      },
+      {
+        "url": "https://top-fwz1.mail.ru/counter?id=3237187;js=na",
+        "alt": "Top.Mail.Ru"
+      },
+      {
+        "url": "https://www.teremonline.ru/local/templates/.default/components/awz/autform/new.reg/images/login-success.svg",
+        "alt": "login success"
+      }
+    ],
+    "links": []
+  },
+  "itap_check": {
+    "source": "https://www.itap.it/en/products/valves/check-and-foot-valves/",
+    "title": "Check and foot valves | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/nav-arrow-white.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap100.jpg?v=nofifu",
+        "alt": "Europa® check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap105.jpg?v=nofifu",
+        "alt": "Europa® foot valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap103.jpg?v=nofifu",
+        "alt": "York® check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap108.jpg?v=nofifu",
+        "alt": "York® foot valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap101.jpg?v=nofifu",
+        "alt": "Block® check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap106.jpg?v=nofifu",
+        "alt": "Block® foot valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap104.jpg?v=nofifu",
+        "alt": "Roma® check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap102.jpg?v=nofifu",
+        "alt": "Strainer for Europa®, York®, Block®, Roma® check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap107.jpg?v=nofifu",
+        "alt": "Strainer for Europa®, York®, Block®, Roma® check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap130.jpg?v=nofifu",
+        "alt": "Swing check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap140.jpg?v=nofifu",
+        "alt": "Foot valve"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "EUROPA® CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/europa-check-and-foot-valves/"
+      },
+      {
+        "text": "YORK® CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/york-check-and-foot-valves/"
+      },
+      {
+        "text": "BLOCK® CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/block-check-and-foot-valves/"
+      },
+      {
+        "text": "ROMA® CHECK VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/roma-check-valves/"
+      },
+      {
+        "text": "STRAINERS FOR CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/strainers-for-check-and-foot-valves/"
+      },
+      {
+        "text": "SWING CHECK VALVE",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/swing-check-valve/"
+      },
+      {
+        "text": "FOOT VALVE",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/foot-valve/"
+      },
+      {
+        "text": "100 Europa® check valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/europa-check-and-foot-valves/100/"
+      },
+      {
+        "text": "105 Europa® foot valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/europa-check-and-foot-valves/105/"
+      },
+      {
+        "text": "103 York® check valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/york-check-and-foot-valves/103/"
+      },
+      {
+        "text": "108 York® foot valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/york-check-and-foot-valves/108/"
+      },
+      {
+        "text": "101 Block® check valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/block-check-and-foot-valves/101/"
+      },
+      {
+        "text": "106 Block® foot valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/block-check-and-foot-valves/106/"
+      },
+      {
+        "text": "104 Roma® check valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/roma-check-valves/104/"
+      },
+      {
+        "text": "102 Strainer for Europa®, York®, Block®, Roma® check valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/strainers-for-check-and-foot-valves/102/"
+      },
+      {
+        "text": "107 Strainer for Europa®, York®, Block®, Roma® check valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/strainers-for-check-and-foot-valves/107/"
+      },
+      {
+        "text": "130 Swing check valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/swing-check-valve/130/"
+      },
+      {
+        "text": "140 Foot valve",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/foot-valve/140/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "valfex_ppr_2024": {
+    "error": "HTTP Error 404: Not Found"
+  },
+  "valfex_2027": {
+    "error": "Large PDF download was incomplete. No images from it were used; official product-page photographs were used instead."
+  },
+  "valfex_ppr_category": {
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/",
+    "title": "Полипропиленовые трубы и фитинги - Valfex",
+    "images": [
+      {
+        "url": "https://mc.yandex.ru/watch/25094033",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "alt": "VALFEX"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-catalog.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca0/icon_catalog_ppr_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/24c/icon_catalog_pe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/6b5/icon_catalog_pipe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/e71/icon_catalog_zaparm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/824/icon_catalog_threaded_fittings_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/0d5/icon_catalog_radiators_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/570/Untitled_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/184/icon_catalog_towelrail_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/213/icon_catalog_traps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/7e0/icon_catalog_mixer_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a2/icon_catalog_water_arm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/1f8/icon_catalog_pert_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/db8/icon_catalog_pex_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca3/icon_catalog_embedded_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/84d/icon_catalog_collector_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/4ef/icon_catalog_armsecurity_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/3ff/icon_catalog_modulsystem_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/31f/icon_catalog_tanks_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/f06/icon_catalog_stroke_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/eec/icon_catalog_pumps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/5e5/icon_catalog_equipment_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a4/pressure_gauge-_1_-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/807/Frame-2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-where-buy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e70/smesitel_dlya_kukhni_valfex_kalliope_shrome.jpg",
+        "alt": "Смеситель для кухни VALFEX Kalliope Chrome"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/49a/smesitel_dlya_kukhni_valfex_arcadia_black.jpg",
+        "alt": "Смеситель для кухни с подключением фильтра и гибким изливом VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/580/smesitel_dlya_kukhni_valfex_arcadia_black_2.jpg",
+        "alt": "Смеситель для кухни VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/aa0/smesitel_dlya_rakoviny_valfex_sirius_shrome.jpg",
+        "alt": "Смеситель для раковины VALFEX Sirius Steel"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/fb6/smesitel_dlya_rakoviny_valfex_antares_black.jpg",
+        "alt": "Смеситель для раковины VALFEX Antares Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/99d/radiatory_valfex_steel_c20.jpg",
+        "alt": "Радиаторы VALFEX STEEL C20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/164/radiatory_valfex_steel_vc30.jpg",
+        "alt": "Радиаторы VALFEX STEEL VC30"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/486/radiatory_valfex_steel_hygiene_vc_h_10.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 10"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d24/radiatory_valfex_steel_hygiene_vc_h_20.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/359/radiatory_valfex_steel_hygiene_vc_h_30.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 30"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  },
+  "itap_inox": {
+    "source": "https://www.itap.it/en/products/heating/stainless-steel-manifolds/",
+    "title": "Stainless steel manifolds | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/nav-arrow-white.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap852.jpg?v=nofifu",
+        "alt": "Distribution manifold in stainless steel, centres distance mm.50"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap862.jpg?v=nofifu",
+        "alt": "Distribution manifold in stainless steel, bilateral outlets, centres distance mm.50"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap907C.jpg?v=nofifu",
+        "alt": "Complete pre-assembled manifold, with flow meters"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap912C.jpg?v=nofifu",
+        "alt": "Complete pre-assembled manifold, with lockshields"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap917C.jpg?v=nofifu",
+        "alt": "Pre-assembled manifold with flow meters"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap917CDE.jpg?v=nofifu",
+        "alt": "Pre-assembled manifold with flow meters, air vent valve and drain cock"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap918C.jpg?v=nofifu",
+        "alt": "Pre-assembled manifold with flow meters, air vent valve and drain cock"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap922C.jpg?v=nofifu",
+        "alt": "Pre-assembled manifold with lockshields"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap922MO.jpg?v=nofifu",
+        "alt": "Pre-assembled manifold with air-vent valves"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap917CDEB.jpg?v=nofifu",
+        "alt": "Pre-assembled manifold with flow meters, air vent valve and drain cock – Automatic flow control"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap918CB.jpg?v=nofifu",
+        "alt": "Pre-assembled manifold with flow meters, air vent valve and drain cock – Automatic flow control"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap927.jpg?v=nofifu",
+        "alt": "Single manifold with lockshields"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap932.jpg?v=nofifu",
+        "alt": "Single manifold with flow meters"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap937.jpg?v=nofifu",
+        "alt": "Single manifold, with shut-off valves preset for electrothermal actuators - with handles"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap937M.jpg?v=nofifu",
+        "alt": "Single manifold, with manual shut-off valves with handles"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/load.gif",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "itap_strainers": {
+    "source": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/",
+    "title": "Strainers | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap192.jpg?v=nofifu",
+        "alt": "Y strainer"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap192CA.jpg?v=nofifu",
+        "alt": "Cartridge for Y strainer 192"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap193.jpg?v=nofifu",
+        "alt": "Nickel-plated Y strainer"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap189.jpg?v=nofifu",
+        "alt": "Self-cleaning strainer"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap189CA.jpg?v=nofifu",
+        "alt": "Cartridge for self-cleaning strainer"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "192 Y strainer",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/192/"
+      },
+      {
+        "text": "192CA Cartridge for Y strainer 192",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/192ca/"
+      },
+      {
+        "text": "193 Nickel-plated Y strainer",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/193/"
+      },
+      {
+        "text": "192CA Cartridge for Y strainer 193",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/192ca-2/"
+      },
+      {
+        "text": "189 Self-cleaning strainer",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/189/"
+      },
+      {
+        "text": "189CA Cartridge for self-cleaning strainer",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/189ca/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "itap_convertible": {
+    "source": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/",
+    "title": "Convertible valves and lockshields | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap894V.jpg?v=nofifu",
+        "alt": "Straight convertible valve with handle, female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap894C.jpg?v=nofifu",
+        "alt": "Straight convertible valve with cap, female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap296S.jpg?v=nofifu",
+        "alt": "Straight lockshield, female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap895V.jpg?v=nofifu",
+        "alt": "Straight convertible valve with handle, male thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap895C.jpg?v=nofifu",
+        "alt": "Straight convertible valve with cap, male thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap297S.jpg?v=nofifu",
+        "alt": "Straight lockshield, male thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap994V.jpg?v=nofifu",
+        "alt": "Angle convertible valve with handle, female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap994C.jpg?v=nofifu",
+        "alt": "Angle convertible valve with cap, female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap396S.jpg?v=nofifu",
+        "alt": "Angle lockshield, female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap995V.jpg?v=nofifu",
+        "alt": "Angle convertible valve with handle, male thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap995C.jpg?v=nofifu",
+        "alt": "Angle convertible valve with cap, male thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap397S.jpg?v=nofifu",
+        "alt": "Angle lockshield, male thread"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "894V Straight convertible valve with handle, female thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/894v/"
+      },
+      {
+        "text": "894C Straight convertible valve with cap, female thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/894c/"
+      },
+      {
+        "text": "296S Straight lockshield, female thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/296s/"
+      },
+      {
+        "text": "895V Straight convertible valve with handle, male thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/895v/"
+      },
+      {
+        "text": "895C Straight convertible valve with cap, male thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/895c/"
+      },
+      {
+        "text": "297S Straight lockshield, male thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/297s/"
+      },
+      {
+        "text": "994V Angle convertible valve with handle, female thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/994v/"
+      },
+      {
+        "text": "994C Angle convertible valve with cap, female thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/994c/"
+      },
+      {
+        "text": "396S Angle lockshield, female thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/396s/"
+      },
+      {
+        "text": "995V Angle convertible valve with handle, male thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/995v/"
+      },
+      {
+        "text": "995C Angle convertible valve with cap, male thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/995c/"
+      },
+      {
+        "text": "397S Angle lockshield, male thread",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/397s/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "itap_air": {
+    "source": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/",
+    "title": "Air vent valves and safety valves | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap362.jpg?v=nofifu",
+        "alt": "Automatic air-vent valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap362R.jpg?v=nofifu",
+        "alt": "Automatic air-vent valve, compact"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap363.jpg?v=nofifu",
+        "alt": "Automatic air-vent valve, side outlet"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap364.jpg?v=nofifu",
+        "alt": "Automatic air-vent valve, side inlet"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap364R.jpg?v=nofifu",
+        "alt": "Automatic air-vent valve, side inlet, compact"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap365.jpg?v=nofifu",
+        "alt": "Automatic check valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap366.jpg?v=nofifu",
+        "alt": "Safety relief valve for boilers"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap367.jpg?v=nofifu",
+        "alt": "Safety relief valve for boilers with lever handle"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap194.jpg?v=nofifu",
+        "alt": "Air vent valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap194O.jpg?v=nofifu",
+        "alt": "Adjustable nickel-plated air vent valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap195.jpg?v=nofifu",
+        "alt": "Adjustable drain valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap299.jpg?v=nofifu",
+        "alt": "Plug for radiators with air vent valve"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "362 Automatic air-vent valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/362/"
+      },
+      {
+        "text": "362R Automatic air-vent valve, compact",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/362r/"
+      },
+      {
+        "text": "363 Automatic air-vent valve, side outlet",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/363/"
+      },
+      {
+        "text": "364 Automatic air-vent valve, side inlet",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/364/"
+      },
+      {
+        "text": "364R Automatic air-vent valve, side inlet, compact",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/364r/"
+      },
+      {
+        "text": "365 Automatic check valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/365/"
+      },
+      {
+        "text": "366 Safety relief valve for boilers",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/366/"
+      },
+      {
+        "text": "367 Safety relief valve for boilers with lever handle",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/367/"
+      },
+      {
+        "text": "194 Air vent valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/194/"
+      },
+      {
+        "text": "194O Adjustable nickel-plated air vent valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/194o/"
+      },
+      {
+        "text": "195 Adjustable drain valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/195/"
+      },
+      {
+        "text": "299 Plug for radiators with air vent valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/299/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "itap_safety": {
+    "source": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/",
+    "title": "Diaphragm safety relief valves | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap368.jpg?v=nofifu",
+        "alt": "Diaphragm safety relief valve, female/female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap369.jpg?v=nofifu",
+        "alt": "Diaphragm safety relief valve, male/female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap368M.jpg?v=nofifu",
+        "alt": "Diaphragm safety relief valve with pressure gauge connection, female/female thread"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap369M.jpg?v=nofifu",
+        "alt": "Diaphragm safety relief valve with pressure gauge connection, male/female thread"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "368 Diaphragm safety relief valve, female/female thread",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/368/"
+      },
+      {
+        "text": "369 Diaphragm safety relief valve, male/female thread",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/369/"
+      },
+      {
+        "text": "368M Diaphragm safety relief valve with pressure gauge connection, female/female thread",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/368m/"
+      },
+      {
+        "text": "369M Diaphragm safety relief valve with pressure gauge connection, male/female thread",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/369m/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "itap_manifolds": {
+    "source": "https://www.itap.it/en/products/heating/distribution-manifolds/",
+    "title": "Distribution manifolds | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/themes/itap/img/nav-arrow-white.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap450.jpg?v=nofifu",
+        "alt": "Modular distribution manifold, 1/2” female outlets"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap455.jpg?v=nofifu",
+        "alt": "Modular distribution manifold, 1/2” male outlets, conical seat"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap456.jpg?v=nofifu",
+        "alt": "Modular distribution manifold, 1/2” male outlets, flat seat"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap465.jpg?v=nofifu",
+        "alt": "Modular distribution manifold with shut-off valves,1/2” male outlets, conical seat"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap885.jpg?v=nofifu",
+        "alt": "Dual distribution manifold, 1/2” male outlets, conical seat"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap499.jpg?v=nofifu",
+        "alt": "Universal plastic box for manifolds"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap499CS.jpg?v=nofifu",
+        "alt": "Set to fix simple manifolds to the plastic box"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap499CC.jpg?v=nofifu",
+        "alt": "Set to fix dual manifolds to the plastic box"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "itap_pressure": {
+    "source": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/",
+    "title": "Pressure reducing valves | Itap",
+    "images": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://www.facebook.com/tr?id=435702643671078&ev=PageView&noscript=1",
+        "alt": ""
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "alt": "Itap"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap143.jpg?v=nofifu",
+        "alt": "Europress pressure reducing valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap143MM.jpg?v=nofifu",
+        "alt": "Europress pressure reducing valve with union connection"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap243.jpg?v=nofifu",
+        "alt": "Europress pressure reducing valve dezincification resistant brass"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap360.jpg?v=nofifu",
+        "alt": "Minipress pressure reducing valve"
+      },
+      {
+        "url": "https://www.itap.it/cat_files/images/itap361.jpg?v=nofifu",
+        "alt": "Minipress pressure reducin valve with pressure gauge connection"
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "alt": "CERTIFIED QUALITY"
+      }
+    ],
+    "links": [
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "CHECK AND FOOT VALVES",
+        "url": "https://www.itap.it/en/products/valves/check-and-foot-valves/"
+      },
+      {
+        "text": "BALL VALVES AND GATE VALVES",
+        "url": "https://www.itap.it/en/products/valves/ball-valves-and-gate-valves/"
+      },
+      {
+        "text": "BIBCOCKS",
+        "url": "https://www.itap.it/en/products/valves/bibcocks/"
+      },
+      {
+        "text": "GAS BALL VALVES AND GAS SAFETY DEVICES",
+        "url": "https://www.itap.it/en/products/valves/gas-ball-valves-and-gas-safety-devices/"
+      },
+      {
+        "text": "BUILD-IN VALVES AND SUPPLY STOPS",
+        "url": "https://www.itap.it/en/products/valves/build-in-valves-and-supply-stops/"
+      },
+      {
+        "text": "WASHING MACHINE VALVES",
+        "url": "https://www.itap.it/en/products/valves/washing-machine-valves/"
+      },
+      {
+        "text": "ACCESSORIES FOR SOLAR HEATING SYSTEMS",
+        "url": "https://www.itap.it/en/products/valves/accessories-for-solar-heating-systems/"
+      },
+      {
+        "text": "CONVERTIBLE VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/convertible-valves-and-lockshields/"
+      },
+      {
+        "text": "MANUAL VALVES AND LOCKSHIELDS",
+        "url": "https://www.itap.it/en/products/heating/manual-valves-and-lockshields/"
+      },
+      {
+        "text": "TWO-PIPE VALVES FOR PANEL RADIATORS",
+        "url": "https://www.itap.it/en/products/heating/two-pipe-valves-for-panel-radiators/"
+      },
+      {
+        "text": "ELECTRIC ACTUATORS AND ZONE BALL VALVES",
+        "url": "https://www.itap.it/en/products/heating/electric-actuators-and-zone-ball-valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "STRAINERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/strainers/"
+      },
+      {
+        "text": "POLYPHOSPHATE PROPORTIONAL DOSER",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/polyphosphate-proportional-doser/"
+      },
+      {
+        "text": "MAGNETIC DIRT SEPARATORS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/magnetic-dirt-separators/"
+      },
+      {
+        "text": "AUTOMATIC FILLING UNIT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/automatic-filling-unit/"
+      },
+      {
+        "text": "ANTIFREEZE VALVES FOR HEAT PUMPS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/antifreeze-valves-for-heat-pumps/"
+      },
+      {
+        "text": "DIAPHRAGM SAFETY RELIEF VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/diaphragm-safety-relief-valves/"
+      },
+      {
+        "text": "AIR VENT VALVES AND SAFETY VALVES",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/air-vent-valves-and-safety-valves/"
+      },
+      {
+        "text": "DISTRIBUTION UNITS AND MANIFOLDS FOR CENTRAL HEATING PLANT",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/distribution-units-and-manifolds-for-central-heating-plant/"
+      },
+      {
+        "text": "PRESSURE GAUGES AND THERMOMETERS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-gauges-and-thermometers/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "VALVES",
+        "url": "https://www.itap.it/en/products/valves/"
+      },
+      {
+        "text": "PRESSURE REDUCING VALVES AND COMPONENTS FOR HEATING PLANTS",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/"
+      },
+      {
+        "text": "English",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/"
+      },
+      {
+        "text": "143 Europress pressure reducing valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/143/"
+      },
+      {
+        "text": "143MM Europress pressure reducing valve with union connection",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/143mm/"
+      },
+      {
+        "text": "243 Europress pressure reducing valve dezincification resistant brass",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/243/"
+      },
+      {
+        "text": "360 Minipress pressure reducing valve",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/360/"
+      },
+      {
+        "text": "361 Minipress pressure reducin valve with pressure gauge connection",
+        "url": "https://www.itap.it/en/products/pressure-reducing-valves-and-components-for-heating-plants/pressure-reducing-valves/361/"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/itapspa-valves-heating-fittings/"
+      }
+    ]
+  },
+  "valfex_fittings": {
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/",
+    "title": "Полипропиленовые фитинги и комплектующие - Valfex",
+    "images": [
+      {
+        "url": "https://mc.yandex.ru/watch/25094033",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "alt": "VALFEX"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-catalog.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca0/icon_catalog_ppr_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/24c/icon_catalog_pe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/6b5/icon_catalog_pipe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/e71/icon_catalog_zaparm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/824/icon_catalog_threaded_fittings_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/0d5/icon_catalog_radiators_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/570/Untitled_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/184/icon_catalog_towelrail_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/213/icon_catalog_traps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/7e0/icon_catalog_mixer_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a2/icon_catalog_water_arm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/1f8/icon_catalog_pert_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/db8/icon_catalog_pex_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca3/icon_catalog_embedded_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/84d/icon_catalog_collector_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/4ef/icon_catalog_armsecurity_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/3ff/icon_catalog_modulsystem_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/31f/icon_catalog_tanks_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/f06/icon_catalog_stroke_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/eec/icon_catalog_pumps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/5e5/icon_catalog_equipment_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a4/pressure_gauge-_1_-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/807/Frame-2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-where-buy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e70/smesitel_dlya_kukhni_valfex_kalliope_shrome.jpg",
+        "alt": "Смеситель для кухни VALFEX Kalliope Chrome"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/49a/smesitel_dlya_kukhni_valfex_arcadia_black.jpg",
+        "alt": "Смеситель для кухни с подключением фильтра и гибким изливом VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/580/smesitel_dlya_kukhni_valfex_arcadia_black_2.jpg",
+        "alt": "Смеситель для кухни VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/aa0/smesitel_dlya_rakoviny_valfex_sirius_shrome.jpg",
+        "alt": "Смеситель для раковины VALFEX Sirius Steel"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/fb6/smesitel_dlya_rakoviny_valfex_antares_black.jpg",
+        "alt": "Смеситель для раковины VALFEX Antares Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/99d/radiatory_valfex_steel_c20.jpg",
+        "alt": "Радиаторы VALFEX STEEL C20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/164/radiatory_valfex_steel_vc30.jpg",
+        "alt": "Радиаторы VALFEX STEEL VC30"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/486/radiatory_valfex_steel_hygiene_vc_h_10.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 10"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d24/radiatory_valfex_steel_hygiene_vc_h_20.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/359/radiatory_valfex_steel_hygiene_vc_h_30.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 30"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  },
+  "valfex_standard": {
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/",
+    "title": "Полипропиленовые фитинги серия STANDART - Valfex",
+    "images": [
+      {
+        "url": "https://mc.yandex.ru/watch/25094033",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "alt": "VALFEX"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-catalog.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca0/icon_catalog_ppr_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/24c/icon_catalog_pe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/6b5/icon_catalog_pipe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/e71/icon_catalog_zaparm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/824/icon_catalog_threaded_fittings_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/0d5/icon_catalog_radiators_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/570/Untitled_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/184/icon_catalog_towelrail_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/213/icon_catalog_traps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/7e0/icon_catalog_mixer_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a2/icon_catalog_water_arm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/1f8/icon_catalog_pert_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/db8/icon_catalog_pex_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca3/icon_catalog_embedded_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/84d/icon_catalog_collector_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/4ef/icon_catalog_armsecurity_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/3ff/icon_catalog_modulsystem_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/31f/icon_catalog_tanks_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/f06/icon_catalog_stroke_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/eec/icon_catalog_pumps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/5e5/icon_catalog_equipment_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a4/pressure_gauge-_1_-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/807/Frame-2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-where-buy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e70/smesitel_dlya_kukhni_valfex_kalliope_shrome.jpg",
+        "alt": "Смеситель для кухни VALFEX Kalliope Chrome"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/49a/smesitel_dlya_kukhni_valfex_arcadia_black.jpg",
+        "alt": "Смеситель для кухни с подключением фильтра и гибким изливом VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/580/smesitel_dlya_kukhni_valfex_arcadia_black_2.jpg",
+        "alt": "Смеситель для кухни VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/aa0/smesitel_dlya_rakoviny_valfex_sirius_shrome.jpg",
+        "alt": "Смеситель для раковины VALFEX Sirius Steel"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/fb6/smesitel_dlya_rakoviny_valfex_antares_black.jpg",
+        "alt": "Смеситель для раковины VALFEX Antares Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/99d/radiatory_valfex_steel_c20.jpg",
+        "alt": "Радиаторы VALFEX STEEL C20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/164/radiatory_valfex_steel_vc30.jpg",
+        "alt": "Радиаторы VALFEX STEEL VC30"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/486/radiatory_valfex_steel_hygiene_vc_h_10.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 10"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d24/radiatory_valfex_steel_hygiene_vc_h_20.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/359/radiatory_valfex_steel_hygiene_vc_h_30.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 30"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  },
+  "valfex_pro": {
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-pro/",
+    "title": "Полипропиленовые фитинги серия PRO - Valfex",
+    "images": [
+      {
+        "url": "https://mc.yandex.ru/watch/25094033",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "alt": "VALFEX"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-catalog.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca0/icon_catalog_ppr_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/24c/icon_catalog_pe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/6b5/icon_catalog_pipe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/e71/icon_catalog_zaparm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/824/icon_catalog_threaded_fittings_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/0d5/icon_catalog_radiators_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/570/Untitled_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/184/icon_catalog_towelrail_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/213/icon_catalog_traps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/7e0/icon_catalog_mixer_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a2/icon_catalog_water_arm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/1f8/icon_catalog_pert_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/db8/icon_catalog_pex_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca3/icon_catalog_embedded_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/84d/icon_catalog_collector_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/4ef/icon_catalog_armsecurity_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/3ff/icon_catalog_modulsystem_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/31f/icon_catalog_tanks_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/f06/icon_catalog_stroke_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/eec/icon_catalog_pumps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/5e5/icon_catalog_equipment_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a4/pressure_gauge-_1_-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/807/Frame-2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-where-buy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e70/smesitel_dlya_kukhni_valfex_kalliope_shrome.jpg",
+        "alt": "Смеситель для кухни VALFEX Kalliope Chrome"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/49a/smesitel_dlya_kukhni_valfex_arcadia_black.jpg",
+        "alt": "Смеситель для кухни с подключением фильтра и гибким изливом VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/580/smesitel_dlya_kukhni_valfex_arcadia_black_2.jpg",
+        "alt": "Смеситель для кухни VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/aa0/smesitel_dlya_rakoviny_valfex_sirius_shrome.jpg",
+        "alt": "Смеситель для раковины VALFEX Sirius Steel"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/fb6/smesitel_dlya_rakoviny_valfex_antares_black.jpg",
+        "alt": "Смеситель для раковины VALFEX Antares Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/99d/radiatory_valfex_steel_c20.jpg",
+        "alt": "Радиаторы VALFEX STEEL C20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/164/radiatory_valfex_steel_vc30.jpg",
+        "alt": "Радиаторы VALFEX STEEL VC30"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/486/radiatory_valfex_steel_hygiene_vc_h_10.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 10"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d24/radiatory_valfex_steel_hygiene_vc_h_20.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/359/radiatory_valfex_steel_hygiene_vc_h_30.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 30"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  },
+  "valfex_standard_2": {
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/?PAGEN_1=2",
+    "title": "Полипропиленовые фитинги серия STANDART - Valfex",
+    "images": [
+      {
+        "url": "https://mc.yandex.ru/watch/25094033",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "alt": "VALFEX"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-catalog.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca0/icon_catalog_ppr_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/24c/icon_catalog_pe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/6b5/icon_catalog_pipe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/e71/icon_catalog_zaparm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/824/icon_catalog_threaded_fittings_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/0d5/icon_catalog_radiators_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/570/Untitled_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/184/icon_catalog_towelrail_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/213/icon_catalog_traps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/7e0/icon_catalog_mixer_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a2/icon_catalog_water_arm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/1f8/icon_catalog_pert_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/db8/icon_catalog_pex_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca3/icon_catalog_embedded_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/84d/icon_catalog_collector_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/4ef/icon_catalog_armsecurity_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/3ff/icon_catalog_modulsystem_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/31f/icon_catalog_tanks_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/f06/icon_catalog_stroke_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/eec/icon_catalog_pumps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/5e5/icon_catalog_equipment_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a4/pressure_gauge-_1_-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/807/Frame-2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-where-buy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e70/smesitel_dlya_kukhni_valfex_kalliope_shrome.jpg",
+        "alt": "Смеситель для кухни VALFEX Kalliope Chrome"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/49a/smesitel_dlya_kukhni_valfex_arcadia_black.jpg",
+        "alt": "Смеситель для кухни с подключением фильтра и гибким изливом VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/580/smesitel_dlya_kukhni_valfex_arcadia_black_2.jpg",
+        "alt": "Смеситель для кухни VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/aa0/smesitel_dlya_rakoviny_valfex_sirius_shrome.jpg",
+        "alt": "Смеситель для раковины VALFEX Sirius Steel"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/fb6/smesitel_dlya_rakoviny_valfex_antares_black.jpg",
+        "alt": "Смеситель для раковины VALFEX Antares Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/99d/radiatory_valfex_steel_c20.jpg",
+        "alt": "Радиаторы VALFEX STEEL C20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/164/radiatory_valfex_steel_vc30.jpg",
+        "alt": "Радиаторы VALFEX STEEL VC30"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/486/radiatory_valfex_steel_hygiene_vc_h_10.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 10"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d24/radiatory_valfex_steel_hygiene_vc_h_20.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/359/radiatory_valfex_steel_hygiene_vc_h_30.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 30"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  },
+  "valfex_standard_3": {
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/?PAGEN_1=3",
+    "title": "Полипропиленовые фитинги серия STANDART - Valfex",
+    "images": [
+      {
+        "url": "https://mc.yandex.ru/watch/25094033",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "alt": "VALFEX"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-catalog.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca0/icon_catalog_ppr_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/24c/icon_catalog_pe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/6b5/icon_catalog_pipe_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/e71/icon_catalog_zaparm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/824/icon_catalog_threaded_fittings_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/0d5/icon_catalog_radiators_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/570/Untitled_2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/184/icon_catalog_towelrail_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/213/icon_catalog_traps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/7e0/icon_catalog_mixer_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a2/icon_catalog_water_arm_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/1f8/icon_catalog_pert_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/db8/icon_catalog_pex_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/ca3/icon_catalog_embedded_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/84d/icon_catalog_collector_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/4ef/icon_catalog_armsecurity_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/3ff/icon_catalog_modulsystem_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/31f/icon_catalog_tanks_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/f06/icon_catalog_stroke_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/eec/icon_catalog_pumps_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/5e5/icon_catalog_equipment_1_.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/8a4/pressure_gauge-_1_-1.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/uf/807/Frame-2.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-where-buy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/e70/smesitel_dlya_kukhni_valfex_kalliope_shrome.jpg",
+        "alt": "Смеситель для кухни VALFEX Kalliope Chrome"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/49a/smesitel_dlya_kukhni_valfex_arcadia_black.jpg",
+        "alt": "Смеситель для кухни с подключением фильтра и гибким изливом VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/580/smesitel_dlya_kukhni_valfex_arcadia_black_2.jpg",
+        "alt": "Смеситель для кухни VALFEX Arcadia Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/aa0/smesitel_dlya_rakoviny_valfex_sirius_shrome.jpg",
+        "alt": "Смеситель для раковины VALFEX Sirius Steel"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/fb6/smesitel_dlya_rakoviny_valfex_antares_black.jpg",
+        "alt": "Смеситель для раковины VALFEX Antares Black"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/99d/radiatory_valfex_steel_c20.jpg",
+        "alt": "Радиаторы VALFEX STEEL C20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/164/radiatory_valfex_steel_vc30.jpg",
+        "alt": "Радиаторы VALFEX STEEL VC30"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/486/radiatory_valfex_steel_hygiene_vc_h_10.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 10"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/d24/radiatory_valfex_steel_hygiene_vc_h_20.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 20"
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/359/radiatory_valfex_steel_hygiene_vc_h_30.jpg",
+        "alt": "Радиаторы VALFEX STEEL Hygiene VC H 30"
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "alt": ""
+      }
+    ],
+    "links": []
+  }
+}

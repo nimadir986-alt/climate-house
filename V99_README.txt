@@ -1,0 +1,1 @@
+V99: 3787 products; 952 local assignments (4 new catalog-series assignments, 2 reused unique image files); 1302 remote-only; 1533 without photo URL. 21 product-level review records; 3 brand-level notes. No new internet image binary downloaded: DNS failed. Original product data and 948 existing image assignments unchanged. Open index.html or catalog_review_v99.html.

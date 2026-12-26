@@ -1,0 +1,24 @@
+{
+  "TR-02539": {
+    "code": "TR-02539",
+    "image_url": "",
+    "source": "user_supplied_photo_v118",
+    "source_status": "user_supplied_v118",
+    "type_example": false,
+    "file": "web_images/v118_user_kran_proaqua.png",
+    "sha256": "35c64020ce16068e993219d274ed94ece3bec0520b6da64607878141379540d9",
+    "result": "downloaded",
+    "error": ""
+  },
+  "TR-02538": {
+    "code": "TR-02538",
+    "image_url": "",
+    "source": "user_supplied_photo_v118",
+    "source_status": "user_supplied_v118",
+    "type_example": true,
+    "file": "web_images/v118_user_kran_proaqua.png",
+    "sha256": "35c64020ce16068e993219d274ed94ece3bec0520b6da64607878141379540d9",
+    "result": "downloaded",
+    "error": ""
+  }
+}

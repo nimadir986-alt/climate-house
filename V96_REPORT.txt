@@ -1,0 +1,4 @@
+V96: 3787 products; 948 original local; 1302 remote-only; 1537 missing URLs.
+Catalog research: 34 source records / 30 distinct products; 22 products with useful catalog candidates, including pre-existing sources; 1 direct reference image rejected for specification mismatch.
+No new approved image URLs or local image files. Network DNS and direct download failure; PDF screenshot attempts also failed. Source and candidate matching do not establish exact image identity.
+Open catalog_review_v96.html for reviewed sources and PDF locations. Run START_DOWNLOAD_V96.bat for known remote URLs.

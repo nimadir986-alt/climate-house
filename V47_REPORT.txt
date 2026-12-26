@@ -1,0 +1,1 @@
+3787 products; 570 direct image URLs; 1201 source-only; 2016 unmapped. Four new PRO AQUA technical sources, all require manual photo verification. No new exact BATHELLO model matches. Five rejected candidates recorded. Direct network test: DNS resolution failed. No embedded images. Original product records preserved.

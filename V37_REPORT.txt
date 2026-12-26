@@ -1,0 +1,1 @@
+V37: 56 newly linked records; 1 direct example URL (BATHELLO IFS seller poster, not clean SKU photo); 55 family/manual references. 564 direct URLs, 1005 reference-only, 2218 unmapped. HOMEBASE is a possible supplier, not verified for S-PRESS; no article-level matches claimed. Duplicate articles flagged in 40 rows. No new image bytes downloaded. All prior mappings retained.

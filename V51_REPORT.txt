@@ -1,0 +1,1 @@
+Original data unchanged: 3787 products; 577 direct original-map URLs; 1218 source-only; 1992 unmapped. Separate type-reference layer: 90 previously unmapped products, 17 groups, 73 products with example image URLs, 17 source-only type references, 14 unique example image URLs. No actual image binaries downloaded. OEM identity not established. Exact match counts unchanged.

@@ -1,0 +1,2 @@
+V105: 3787 products; 956 local assignments; 1303 remote-only; 1528 missing image URL. 13 BATHELLO products / 19 review records. 3 matching shipment articles, 3 AOQIJIE dimensional candidates, LEADTO dimensional candidates, FABIA H817B conflicting dimensions. No approved new images or direct image URLs in main catalogue. One FABIA image URL saved only in rejected review. DNS download test failed. Existing products and photos unchanged.
+Open catalog_review_v105.html. For old image URL downloads on a network-enabled PC run START_DOWNLOAD_V105.bat.

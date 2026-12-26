@@ -1,0 +1,3304 @@
+{
+  "https://www.royal-thermo.ru/": {
+    "brand": "ROYAL THERMO",
+    "source": "https://www.royal-thermo.ru/",
+    "final_url": "https://www.royal-thermo.ru/",
+    "title": "Captcha",
+    "cache_file": "e82249e88ff615e5.html",
+    "candidates": []
+  },
+  "https://kflex.pro/": {
+    "brand": "K-FLEX",
+    "source": "https://kflex.pro/",
+    "final_url": "https://kflex.pro/",
+    "title": "Официальный дистрибьютер производителя К-Флекс (K-Flex) - Главная",
+    "cache_file": "21e03533fc5f5991.html",
+    "candidates": [
+      {
+        "url": "https://kflex.pro/upload/CPriority/4ee/4eeedf8ea90b68e3a6ef0f8c946e9743.png",
+        "label": "Официальный дистрибьютер производителя К-Флекс (K-Flex) Официальный дистрибьютер производителя К-Флекс (K-Flex)   ",
+        "link": "https://kflex.pro/",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/CPriority/4ee/4eeedf8ea90b68e3a6ef0f8c946e9743.png",
+        "label": "Официальный дистрибьютер производителя К-Флекс (K-Flex) Официальный дистрибьютер производителя К-Флекс (K-Flex)   ",
+        "link": "https://kflex.pro/",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/CPriority/4ee/4eeedf8ea90b68e3a6ef0f8c946e9743.png",
+        "label": "Официальный дистрибьютер производителя К-Флекс (K-Flex) Официальный дистрибьютер производителя К-Флекс (K-Flex)   ",
+        "link": "https://kflex.pro/",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/CPriority/4ee/4eeedf8ea90b68e3a6ef0f8c946e9743.png",
+        "label": "Официальный дистрибьютер производителя К-Флекс (K-Flex) Официальный дистрибьютер производителя К-Флекс (K-Flex)   ",
+        "link": "https://kflex.pro/",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/CPriority/4ee/4eeedf8ea90b68e3a6ef0f8c946e9743.png",
+        "label": "Официальный дистрибьютер производителя К-Флекс (K-Flex) Официальный дистрибьютер производителя К-Флекс (K-Flex)   ",
+        "link": "https://kflex.pro/",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/iblock/75f/75f457b796e21249e694a4778b77fab7.jpg",
+        "label": "K-Flex IGO рулоны K-Flex IGO рулоны ['img-responsive'] ['wrap'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/iblock/a96/a969d6632a1666bf9aa24575d2b2b539.jpg",
+        "label": "K-Flex K-ROCK цилиндры K-Flex K-ROCK цилиндры ['img-responsive'] ['wrap'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/resize_cache/iblock/2ad/615_10000_0/2ad5b436c14c95e635fbae77213e560c.png",
+        "label": "K-Flex Solar HT рулоны K-Flex Solar HT рулоны ['img-responsive'] ['wrap'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/iblock/8af/8af41b300826d4f64c453dc29f37caa2.jpg",
+        "label": "K-Flex Solar HT трубки K-Flex Solar HT трубки ['img-responsive'] ['wrap'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/iblock/cd9/cd9c9e0d8d19995bd2621c757f0a12b3.jpg",
+        "label": "K-Flex ST рулоны K-Flex ST рулоны ['img-responsive'] ['wrap'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/iblock/6d6/6d69966cc379c48ad20ecfc77eb19a5d.jpg",
+        "label": "K-Flex ST трубки K-Flex ST трубки ['img-responsive'] ['wrap'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.pro/upload/iblock/e0d/e0d8f46c3fb15c60b1b1f5781404ac8b.jpg",
+        "label": "K-Flex ST/SK трубки K-Flex ST/SK трубки ['img-responsive'] ['wrap'] ",
+        "link": "",
+        "score": 8
+      }
+    ]
+  },
+  "https://santechouse.uz/ru/brands/bathello": {
+    "brand": "BATHELLO",
+    "source": "https://santechouse.uz/ru/brands/bathello",
+    "final_url": "https://santechouse.uz/ru/brands/bathello",
+    "title": "Bathello | Santechouse",
+    "cache_file": "507320d09c88da83.html",
+    "candidates": [
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['inline-flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'hover:text-foreground'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 20
+      },
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['hidden', 'small:flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'whitespace-nowrap'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 16
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_150859-01KQM2M9V9WRDJ01F6YYZ2C669.png",
+        "label": "Bathello  ['object-contain', 'p-1'] ['relative', 'h-11', 'w-11', 'shrink-0', 'overflow-hidden', 'rounded-sm', 'border', 'border-border', 'bg-white'] ",
+        "link": "",
+        "score": 4
+      }
+    ]
+  },
+  "https://moskva.pumpman.ru/pumpman/": {
+    "brand": "PUMPMAN",
+    "source": "https://moskva.pumpman.ru/pumpman/",
+    "final_url": "https://moskva.pumpman.ru/pumpman/",
+    "title": "Каталог Pumpman - бытовые и промышленные насосы в Москве",
+    "cache_file": "305ea3b8d0cb8370.html",
+    "candidates": [
+      {
+        "url": "https://moskva.pumpman.ru/upload/CAllcorp3/8fe/dlf4job7mfl0rkaoymdn27j444cb7aop.png",
+        "label": "Pumpman Pumpman  ['menu-light-icon-fill', 'banner-light-icon-fill'] ",
+        "link": "https://moskva.pumpman.ru/",
+        "score": 4
+      },
+      {
+        "url": "https://moskva.pumpman.ru/upload/CAllcorp3/8fe/dlf4job7mfl0rkaoymdn27j444cb7aop.png",
+        "label": "Pumpman Pumpman  ['menu-light-icon-fill', 'banner-light-icon-fill'] ",
+        "link": "https://moskva.pumpman.ru/",
+        "score": 4
+      },
+      {
+        "url": "https://moskva.pumpman.ru/upload/CAllcorp3/8fe/dlf4job7mfl0rkaoymdn27j444cb7aop.png",
+        "label": "Pumpman Pumpman  ['menu-light-icon-fill', 'banner-light-icon-fill'] ",
+        "link": "https://moskva.pumpman.ru/",
+        "score": 4
+      },
+      {
+        "url": "https://moskva.pumpman.ru/upload/CAllcorp3/8fe/dlf4job7mfl0rkaoymdn27j444cb7aop.png",
+        "label": "Pumpman Pumpman  ['menu-light-icon-fill', 'banner-light-icon-fill'] ",
+        "link": "https://moskva.pumpman.ru/",
+        "score": 4
+      },
+      {
+        "url": "https://moskva.pumpman.ru/upload/CAllcorp3/8fe/dlf4job7mfl0rkaoymdn27j444cb7aop.png",
+        "label": "Pumpman Pumpman  ['menu-light-icon-fill', 'banner-light-icon-fill'] ",
+        "link": "https://moskva.pumpman.ru/",
+        "score": 4
+      }
+    ]
+  },
+  "https://zont.online/": {
+    "brand": "ZONT",
+    "source": "https://zont.online/",
+    "final_url": "https://zont.online/",
+    "title": "Автоматика ZONT - официальный сайт производителя",
+    "cache_file": "78e3cda7bd2150c6.html",
+    "candidates": [
+      {
+        "url": "https://zont.online/wp-content/themes/zont/images/logo.svg?v2",
+        "label": "    ",
+        "link": "https://zont.online/",
+        "score": 28
+      },
+      {
+        "url": "https://zont.online/wp-content/themes/zont/images/footer-logo-new.svg",
+        "label": "    ",
+        "link": "https://zont.online/",
+        "score": 24
+      },
+      {
+        "url": "https://zont.online/wp-content/cache/thumb/72/c42e8816be2b772_930x930.jpg",
+        "label": "  ['fp-banner__img'] ['banner__img', 'blue'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/cache/thumb/f9/088d338b9bc6cf9_729x666.png",
+        "label": "   ['application__img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/themes/zont/images/russia.png",
+        "label": "   ['application__guarantee-img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/uploads/2022/08/1.svg",
+        "label": "   ['application__store-qr'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/uploads/2022/08/QRCode_3-7-2022_10-58-36.svg",
+        "label": "   ['application__store-qr'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/uploads/2022/08/QRCode_3-7-2022_11-0-1.svg",
+        "label": "   ['application__store-qr'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/uploads/2022/08/QRCode_3-7-2022_11-1-11.svg",
+        "label": "   ['application__store-qr'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/themes/zont/images/bg_regulation.png",
+        "label": "  ['regulation__bg-image'] ['regulation', 'section-triangle'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/cache/thumb/48/8e3058a2172e348_352x0.png",
+        "label": "   ['regulation__img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://zont.online/wp-content/uploads/2022/07/iconoir_password-cursor.png",
+        "label": "   ['application__list-img'] ",
+        "link": "",
+        "score": 4
+      }
+    ]
+  },
+  "https://www.shinhoopump.com/": {
+    "brand": "SHINHOO",
+    "source": "https://www.shinhoopump.com/",
+    "final_url": "https://www.shinhoopump.com/",
+    "title": "Shinhoo | Circulation Pump Manufacturer for Heating,Boiler & HVAC Systems – Made to Last for Years",
+    "cache_file": "19e467c4716b0cdc.html",
+    "candidates": [
+      {
+        "url": "https://www.shinhoopump.com/uploadfile/userimg/b0845a0e7bf9936968331b7bf245c08b.png",
+        "label": "Anhui Shinhoo Canned Motor Pump Co., Ltd.   ['logo_img'] ",
+        "link": "https://www.shinhoopump.com/",
+        "score": 28
+      },
+      {
+        "url": "https://www.shinhoopump.com/uploadfile/userimg/b0845a0e7bf9936968331b7bf245c08b.png",
+        "label": "Anhui Shinhoo Canned Motor Pump Co., Ltd.    ",
+        "link": "https://www.shinhoopump.com/",
+        "score": 8
+      },
+      {
+        "url": "https://www.shinhoopump.com/ ",
+        "label": "Explore Shinhoo    ",
+        "link": "https://www.shinhoopump.com/heat-pump-circulator-pumps_c24",
+        "score": 8
+      },
+      {
+        "url": "https://www.shinhoopump.com/uploadfile/news/3a67d0e5882316f3df4ff37e8d5f6269.jpg",
+        "label": "Shinhoo Pumps for Heating, Cooling and Domestic Water Systems   ['image', 'hidden-xs'] ",
+        "link": "https://www.shinhoopump.com/shinhoo-pumps-for-heating-cooling-and-domestic-water-systems_n293",
+        "score": 8
+      },
+      {
+        "url": "https://www.shinhoopump.com/uploadfile/news/fc97fea0c7ea79ac328699ebca7e4f39.jpg",
+        "label": "Shinhoo Hosts 2026 Gas Boiler Industry Seminar in Hefei, China   ['image', 'hidden-xs'] ",
+        "link": "https://www.shinhoopump.com/shinhoo-hosts-2026-gas-boiler-industry-seminar-in-hefei-china_n292",
+        "score": 8
+      },
+      {
+        "url": "https://www.shinhoopump.com/uploadfile/userimg/b0845a0e7bf9936968331b7bf245c08b.png",
+        "label": "Anhui Shinhoo Canned Motor Pump Co., Ltd.   ['img'] ",
+        "link": "https://www.shinhoopump.com/",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.k-flex.com/": {
+    "brand": "K-FLEX",
+    "source": "https://www.k-flex.com/",
+    "final_url": "https://kflex.com/",
+    "title": "Home | K-Flex Catalog",
+    "cache_file": "4607ab68adccbe60.html",
+    "candidates": [
+      {
+        "file": "brand_logo_research\\4607ab68adccbe60-inline-19.svg",
+        "label": "['hidden']  ['site-logo']",
+        "score": 22,
+        "url": "https://kflex.com/#inline-logo"
+      },
+      {
+        "file": "brand_logo_research\\4607ab68adccbe60-inline-20.svg",
+        "label": "['icon', 'default']  ['site-logo']",
+        "score": 22,
+        "url": "https://kflex.com/#inline-logo"
+      },
+      {
+        "file": "brand_logo_research\\4607ab68adccbe60-inline-21.svg",
+        "label": "['icon', 'applications']  ['site-logo']",
+        "score": 22,
+        "url": "https://kflex.com/#inline-logo"
+      },
+      {
+        "url": "https://kflex.com/sites/default/files/2020-12/logo_CE_certification.png",
+        "label": "CE Certification  ['img-fluid'] ['taxonomy-item'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://kflex.com/sites/default/files/2020-12/logo_E_certification.png",
+        "label": "E certification  ['img-fluid'] ['taxonomy-item'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://kflex.com/sites/default/files/2020-12/logo_EPD_certification.png",
+        "label": "EPD Certification  ['img-fluid'] ['taxonomy-item'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://kflex.com/sites/default/files/2022-07/kflex_search-by-code_820x896_4.jpeg",
+        "label": "  ['img-fluid'] ['img-desktop'] ",
+        "link": "https://kflex.com/search-by-code",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.com/sites/default/files/2022-07/kflex_search-by-code_820x896_4.jpeg",
+        "label": "SEARCH BY CODE  ['img-fluid', 'img-mobile'] ['box-content-right'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.com/sites/default/files/2022-07/kflex_product-finder_820x896_2.jpg",
+        "label": "  ['img-fluid'] ['img-desktop'] ",
+        "link": "https://kflex.com/product-finder",
+        "score": 8
+      },
+      {
+        "url": "https://kflex.com/sites/default/files/2022-07/kflex_product-finder_820x896_2.jpg",
+        "label": "PRODUCT FINDER  ['img-fluid', 'img-mobile'] ['box-content-right'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://db.kflex.com/assets/img/product_category/02.FEF__0.jpg",
+        "label": "   ['field--name-field-media-image'] ",
+        "link": "https://kflex.com/products/fef",
+        "score": 8
+      },
+      {
+        "url": "https://db.kflex.com/assets/img/product_category/03.cladding_0.jpg",
+        "label": "   ['field--name-field-media-image'] ",
+        "link": "https://kflex.com/products/cladding",
+        "score": 8
+      }
+    ]
+  },
+  "https://misot-flex.kz/": {
+    "brand": "MISOTFLEX",
+    "source": "https://misot-flex.kz/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "https://shop.domplan.uz/en/expansion-tank": {
+    "brand": "EXTRA",
+    "source": "https://shop.domplan.uz/en/expansion-tank",
+    "final_url": "https://shop.domplan.uz/en/expansion-tank",
+    "title": "DOMPLAN - Construction Marketplace in UzbekistanShopdomplan - bu barcha qurilish materiallarini o'zida jamlagan platforma.Expansion tank",
+    "cache_file": "24dfdf39440de62d.html",
+    "candidates": [
+      {
+        "url": "https://shop.domplan.uz/images/thumbs/0011550_new-logo.jpeg",
+        "label": "DOMPLAN.UZ - ONLAYN BAZAR    ",
+        "link": "https://shop.domplan.uz/",
+        "score": 20
+      },
+      {
+        "url": "https://shop.domplan.uz/Themes/FurnishTheme/Content/images/new-logo.png",
+        "label": "logo   ['footer-logo'] ",
+        "link": "",
+        "score": 16
+      },
+      {
+        "url": "https://shop.domplan.uz/images/thumbs/0032837_extra-rasshiritelnyj-bak-12-l-sinij-1_415.jpeg",
+        "label": "Picture of EXTRA Expansion tank 12 L (blue) 1* Show details for EXTRA Expansion tank 12 L (blue) 1*   ",
+        "link": "https://shop.domplan.uz/en/extra-expansion-tank-12-l-blue-1",
+        "score": 8
+      },
+      {
+        "url": "https://shop.domplan.uz/images/thumbs/0032724_extra-rasshiritelnyj-bak-80-l-krasnyj_415.png",
+        "label": "Picture of EXTRA Expansion tank 80 L (red) Show details for EXTRA Expansion tank 80 L (red)   ",
+        "link": "https://shop.domplan.uz/en/extra-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B1%D0%B0%D0%BA-80-%D0%BB-%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.zuppertools.com/": {
+    "brand": "ZUPPER",
+    "source": "https://www.zuppertools.com/",
+    "final_url": "https://www.zuppertools.com/",
+    "title": "ZUPPER | JULI Tools - Press Tools, Electrical Tools, China Factory Price",
+    "cache_file": "a38ed6260f4364f3.html",
+    "candidates": [
+      {
+        "url": "https://www.zuppertools.com/pic/ZUPPER-TOOLS-LOGO.png",
+        "label": "Press Tools, Electrical Tools Press Tools, Electrical Tools ['img-fluid']  ",
+        "link": "https://www.zuppertools.com/index.html",
+        "score": 28
+      },
+      {
+        "url": "https://www.zuppertools.com/pic/ZUPPER-USA.png",
+        "label": "ZUPPER USA    ",
+        "link": "https://zupperusa.com",
+        "score": 8
+      },
+      {
+        "url": "https://www.zuppertools.com/pic/zuppertools-slide-001.jpg",
+        "label": "   ['bg-img', 'bg-img-2'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.zuppertools.com/pic/zuppertools-slide-002.jpg",
+        "label": "   ['bg-img', 'bg-img-2'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.zuppertools.com/pic/zuppertools-slide-003.jpg",
+        "label": "   ['bg-img', 'bg-img-2'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.zuppertools.com/pic/zuppertools-slide-004.jpg",
+        "label": "   ['bg-img', 'bg-img-2'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://img.zuppertools.com/upload/middle/1_CORDLESSTUBEEXPANDINGTOOL_1702085619.jpg",
+        "label": "CORDLESS TUBE EXPANDING TOOL CORDLESS TUBE EXPANDING TOOL ['card-img-top']  ",
+        "link": "https://www.zuppertools.com/cordless-tube-expanding-tool_product51150.html",
+        "score": 8
+      },
+      {
+        "url": "https://img.zuppertools.com/upload/middle/2077_batterypoweredcrimpingtool_1722233694.jpg",
+        "label": "BATTERY POWERED CRIMPING TOOL BATTERY POWERED CRIMPING TOOL ['card-img-top']  ",
+        "link": "https://www.zuppertools.com/battery-powered-crimping-tool_product51116.html",
+        "score": 8
+      },
+      {
+        "url": "https://img.zuppertools.com/upload/middle/1_BatteryPoweredPressTool_1701923301.jpg",
+        "label": "BATTERY POWERED MECHANICAL PRESS TOOL BATTERY POWERED MECHANICAL PRESS TOOL ['card-img-top']  ",
+        "link": "https://www.zuppertools.com/battery-powered-mechanical-press-tool_product51124.html",
+        "score": 8
+      },
+      {
+        "url": "https://img.zuppertools.com/upload/middle/1_HydraulicPump_1703031457.jpg",
+        "label": "BATTERY POWERED HYDRAULIC PUMP BATTERY POWERED HYDRAULIC PUMP ['card-img-top']  ",
+        "link": "https://www.zuppertools.com/battery-powered-hydraulic-pump_product51243.html",
+        "score": 8
+      },
+      {
+        "url": "https://img.zuppertools.com/upload/middle/1_BatteryPoweredPressTool_1701914822.jpg",
+        "label": "BATTERY POWERED PRESS TOOL BATTERY POWERED PRESS TOOL ['card-img-top']  ",
+        "link": "https://www.zuppertools.com/battery-powered-press-tool_product51120.html",
+        "score": 8
+      },
+      {
+        "url": "https://img.zuppertools.com/upload/middle/2077_electromechanicalcrimpingtool_1722242260.jpg",
+        "label": "ELECTROMECHANICAL CRIMPING TOOL ELECTROMECHANICAL CRIMPING TOOL ['card-img-top']  ",
+        "link": "https://www.zuppertools.com/electromechanical-crimping-tool_product51109.html",
+        "score": 8
+      }
+    ]
+  },
+  "https://re-st.ru/": {
+    "brand": "BESTERM",
+    "source": "https://re-st.ru/",
+    "final_url": "https://re-st.ru/",
+    "title": "Сантехмастер гель, SPRINT, подмотка Рекорд и AQUAFLAX NANO — качественные профессиональные материалы от Сантехмастер Групп",
+    "cache_file": "3fd30e9a5c447777.html",
+    "candidates": []
+  },
+  "https://www.gecasrl.it/": {
+    "brand": "GECA",
+    "source": "https://www.gecasrl.it/",
+    "final_url": "https://www.gecasrl.it/it/",
+    "title": "GECA srl – Sito Ufficiale",
+    "cache_file": "79419d061a8a84a7.html",
+    "candidates": [
+      {
+        "url": "https://www.gecasrl.it/images/logo-geca.svg",
+        "label": "   ['uk-logo', 'uk-navbar-item'] ",
+        "link": "https://www.gecasrl.it/it/",
+        "score": 28
+      },
+      {
+        "url": "https://www.gecasrl.it/images/logo-geca.svg",
+        "label": "  ['el-image'] ['uk-margin'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.gecasrl.it/images/logo-geca.svg",
+        "label": "   ['uk-logo', 'uk-navbar-item'] ",
+        "link": "https://www.gecasrl.it/it/",
+        "score": 28
+      },
+      {
+        "url": "https://www.gecasrl.it/images/logo-geca.svg",
+        "label": "  ['el-image'] ['uk-margin'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.gecasrl.it/images/logo-2022.svg",
+        "label": "  ['el-image'] ['uk-position-relative', 'uk-margin'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://www.gecasrl.it/images/logo-2022.svg",
+        "label": "  ['el-image'] ['uk-position-relative', 'uk-margin-remove-vertical', 'uk-text-right'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://www.gecasrl.it/templates/yootheme/cache/be/Su_Geca-be8f2130.webp",
+        "label": "    ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.gecasrl.it/templates/yootheme/cache/c3/Su_Geca-c311f533.jpeg",
+        "label": "  ['el-image']  ",
+        "link": "",
+        "score": 8
+      }
+    ]
+  },
+  "https://santechouse.uz/ru/brands/grundfos": {
+    "brand": "GRUNDFOS",
+    "source": "https://santechouse.uz/ru/brands/grundfos",
+    "final_url": "https://santechouse.uz/ru/brands/grundfos",
+    "title": "Grundfos | Santechouse",
+    "cache_file": "61a7d4cc3c903b77.html",
+    "candidates": [
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['inline-flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'hover:text-foreground'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 20
+      },
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['hidden', 'small:flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'whitespace-nowrap'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 16
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213717-01KQJ6DX989TKGKGF7QQZRZQN5.png",
+        "label": "Grundfos  ['object-contain', 'p-1'] ['relative', 'h-11', 'w-11', 'shrink-0', 'overflow-hidden', 'rounded-sm', 'border', 'border-border', 'bg-white'] ",
+        "link": "",
+        "score": 4
+      }
+    ]
+  },
+  "https://www.ecodense.com/": {
+    "brand": "ECODENSE",
+    "source": "https://www.ecodense.com/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ecodense.com'. (_ssl.c:997)>"
+  },
+  "https://elux.com.ru/": {
+    "brand": "ELECTROLUX",
+    "source": "https://elux.com.ru/",
+    "final_url": "https://elux.com.ru/",
+    "title": "Кондиционеры Electrolux — официальный дилер в РФ",
+    "cache_file": "9d5d6892cb8fbeb6.html",
+    "candidates": [
+      {
+        "url": "https://elux.com.ru/images/electrolux-logo.png",
+        "label": "Weltem Electrolux - главная страница  ['widget-container-item', 'widget-container-logotype', 'intec-ui-picture'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://elux.com.ru/images/electrolux-logo.png",
+        "label": "Weltem Electrolux - главная страница  ['menu-panel-logotype'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://elux.com.ru/images/electrolux-logo.png",
+        "label": "Weltem Electrolux - главная страница  ['widget-item', 'widget-logotype', 'intec-ui-picture'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://elux.com.ru/images/electrolux-logo.png",
+        "label": "Weltem Electrolux - главная страница  ['menu-panel-logotype'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://elux.com.ru/images/electrolux-logo.png",
+        "label": "Weltem Electrolux - главная страница  ['widget-item', 'widget-logotype', 'intec-ui-picture'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://elux.com.ru/include/logotype.png",
+        "label": "Компания  ['photo']  ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://elux.com.ru/include/logotype.png",
+        "label": "Компания  ['photo']  ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://elux.com.ru/bitrix/templates/universe_e1/images/picture.loading.svg",
+        "label": "Electrolux ECC-53 Electrolux ECC-53  ['widget-item-image-wrapper', 'intec-image-effect'] ",
+        "link": "https://elux.com.ru/catalog/kompressorno_kondensatornye_bloki/electrolux_ecc_53/",
+        "score": 8
+      },
+      {
+        "url": "https://elux.com.ru/bitrix/templates/universe_e1/images/picture.loading.svg",
+        "label": "Electrolux EMASC-220 V2 Electrolux EMASC-220 V2  ['widget-item-image-wrapper', 'intec-image-effect'] ",
+        "link": "https://elux.com.ru/catalog/chillery/electrolux_emasc_220_v2/",
+        "score": 8
+      },
+      {
+        "url": "https://elux.com.ru/bitrix/templates/universe_e1/images/picture.loading.svg",
+        "label": "Electrolux ECC-61 Electrolux ECC-61  ['widget-item-image-wrapper', 'intec-image-effect'] ",
+        "link": "https://elux.com.ru/catalog/kompressorno_kondensatornye_bloki/electrolux_ecc_61/",
+        "score": 8
+      },
+      {
+        "url": "https://elux.com.ru/bitrix/templates/universe_e1/images/picture.loading.svg",
+        "label": "Electrolux EMASC-440 Electrolux EMASC-440  ['widget-item-image-wrapper', 'intec-image-effect'] ",
+        "link": "https://elux.com.ru/catalog/chillery/electrolux_emasc_440/",
+        "score": 8
+      },
+      {
+        "url": "https://elux.com.ru/bitrix/templates/universe_e1/images/picture.loading.svg",
+        "label": "Electrolux EMASC-220 Electrolux EMASC-220  ['widget-item-image-wrapper', 'intec-image-effect'] ",
+        "link": "https://elux.com.ru/catalog/chillery/electrolux_emasc_220/",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.ecostar.com.tr/en/": {
+    "brand": "ECODENSE",
+    "source": "https://www.ecostar.com.tr/en/",
+    "final_url": "https://www.ecostar.com.tr/en/",
+    "title": "Homepage - Ecostar",
+    "cache_file": "9a928fb75fcc6c7a.html",
+    "candidates": [
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/ecodense-logo-light.png",
+        "label": "Ecostar  ['navbar__logo-light']  ",
+        "link": "https://www.ecostar.com.tr/en/",
+        "score": 28
+      },
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/ecodense-logo-dark.png",
+        "label": "Ecostar  ['navbar__logo-dark']  ",
+        "link": "https://www.ecostar.com.tr/en/",
+        "score": 28
+      },
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/ecodense-logo-dark.png",
+        "label": "Ecodense  ['img-fluid']  ",
+        "link": "https://www.ecostar.com.tr/urunler/ecodense-isitma-sistemleri",
+        "score": 28
+      },
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/ecodense-logo-white.svg",
+        "label": "Ecodense  ['img-fluid'] ['product-categories__title'] ",
+        "link": "https://www.ecostar.com.tr/en/products/condensing-boilers",
+        "score": 24
+      },
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/ecostar-logo-light.png",
+        "label": "Ecostar  ['navbar__logo-light']  ",
+        "link": "https://www.ecostar.com.tr/en",
+        "score": 20
+      },
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/ecostar-logo-dark.png",
+        "label": "Ecostar  ['navbar__logo-dark']  ",
+        "link": "https://www.ecostar.com.tr/en",
+        "score": 20
+      },
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/ecostar-logo-dark.png",
+        "label": "Ecostar  ['img-fluid']  ",
+        "link": "https://www.ecostar.com.tr/",
+        "score": 20
+      },
+      {
+        "url": "https://www.ecostar.com.tr/Content/images/product-categories/ecodense-isitma-sistemleri.png",
+        "label": "Ecodense Isıtma Sistemleri   ['product-categories__item'] ",
+        "link": "https://www.ecostar.com.tr/en/products/condensing-boilers",
+        "score": 8
+      },
+      {
+        "url": "https://www.ecostar.com.tr/content/images/uploads/ecostar-and-ecodense-took-their-place-at-boiler-su,8944_medium.jpg",
+        "label": "Ecostar and Ecodense Took Their Place at Boiler Summit 2026  ['media__item-img'] ['media__item'] ",
+        "link": "https://www.ecostar.com.tr/en/corporate/media/news/ecostar-and-ecodense-took-their-place-at-boiler-summit-2026",
+        "score": 8
+      },
+      {
+        "url": "https://www.ecostar.com.tr/content/images/uploads/ecostar-and-ecodense-evaluated-new-business-opport,8938_medium.jpg",
+        "label": "Ecostar and Ecodense Evaluated New Business Opportunities in Poland Within the Scope of the EFSİAD B2B Business Meetings Program  ['media__item-img'] ['media__item'] ",
+        "link": "https://www.ecostar.com.tr/en/corporate/media/news/ecostar-and-ecodense-evaluated-new-business-opportunities-in-poland-within-the-scope-of-the-efsiad-b2b-business-meetings-program",
+        "score": 8
+      },
+      {
+        "url": "https://www.ecostar.com.tr/content/images/uploads/ecostar-and-ecodense-2024-sustainability-report-ha,8942_medium.jpg",
+        "label": "Ecostar and Ecodense 2024 Sustainability Report Has Been Published  ['media__item-img'] ['media__item'] ",
+        "link": "https://www.ecostar.com.tr/en/corporate/media/news/ecostar-and-ecodense-2024-sustainability-report-has-been-published",
+        "score": 8
+      }
+    ]
+  },
+  "https://valfex.uz/бренд/eurohot/": {
+    "brand": "EUROHOT",
+    "source": "https://valfex.uz/бренд/eurohot/",
+    "final_url": "https://valfex.uz/%D0%B1%D1%80%D0%B5%D0%BD%D0%B4/eurohot/",
+    "title": "Котлы EUROHOT — каталог и цены в Ташкенте",
+    "cache_file": "02ad4d688925a666.html",
+    "candidates": [
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Электрические-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT электрические котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-elektricheskij-eurohot-bg-8/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Электрические-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT электрические котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-elektricheskij-eurohot-bg-10/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Электрические-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT электрические котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-elektricheskij-eurohot-bg-12/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Электрические-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT электрические котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-elektricheskij-eurohot-bg-16/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Атмосферные-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT атмосферные котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-gazovyj-atmosfernyj-eurohot-sde-20/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Электрические-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT электрические котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-elektricheskij-eurohot-bg-24/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Атмосферные-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT атмосферные котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-gazovyj-atmosfernyj-eurohot-bse-26/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Атмосферные-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT атмосферные котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-gazovyj-atmosfernyj-eurohot-sde-26/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Конденсационные-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT конденсационные котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-gazovyj-kondensacionnyj-eurohot-cbe-26-1c-boiler/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Конденсационные-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT конденсационные котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-gazovyj-kondensacionnyj-eurohot-cbe-26-2c/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Атмосферные-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT атмосферные котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-gazovyj-atmosfernyj-eurohot-bse-30/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/EUROHOT-Атмосферные-котлы-—-универсальная-карточка-1000×1000.jpg",
+        "label": "EUROHOT атмосферные котлы, товарное изображение на белом фоне  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/kotel-gazovyj-atmosfernyj-eurohot-sde-30/",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.energoflex.com/": {
+    "brand": "ENERGOFLEX",
+    "source": "https://www.energoflex.com/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.energoflex.com'. (_ssl.c:997)>"
+  },
+  "https://www.armacell.com/en-DE/product/technical-specs/afarmaflex": {
+    "brand": "ARMAFLEX",
+    "source": "https://www.armacell.com/en-DE/product/technical-specs/afarmaflex",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "https://federicabugatti.ru/": {
+    "brand": "FEDERICA BUGATTI",
+    "source": "https://federicabugatti.ru/",
+    "final_url": "https://federicabugatti.ru/",
+    "title": "Главная",
+    "cache_file": "f6ae8d09384bc373.html",
+    "candidates": [
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149101/147997/logo.svg",
+        "label": "FedericaBugatti   ['logo-img'] ",
+        "link": "https://federicabugatti.ru/",
+        "score": 28
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/images/%D0%92%D0%A0%D0%95%D0%9C%D0%AF.png?1768824524536",
+        "label": "ВРЕМЯ    ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/images/%D0%9F%D0%9E%D0%A7%D0%A2%D0%90.png?1768824626470",
+        "label": "ПОЧТА    ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149095/147992/eko_layt.png",
+        "label": "    ['slider-img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149095/147992/fb_boyler.png",
+        "label": "    ['slider-img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149095/147992/cf439303_4dee_43f3_9af2_027b3db62eca.png",
+        "label": "    ['slider-img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149095/147992/mangaly.png",
+        "label": "    ['slider-img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149095/147992/vay_fay_modul_.png",
+        "label": "    ['slider-img'] ",
+        "link": "https://federicabugatti.ru/catalog/gazovye-kotly/aksessuary/modul-upravleniya-kotlom-Wi-Fi-Federica-Bugatti.html",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149095/147992/pexa_0.png",
+        "label": "    ['slider-img'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://federicabugatti.ru/a/federicabugatti/files/149095/147992/s_odnim_teploobmennikom.png",
+        "label": "    ['slider-img'] ",
+        "link": "",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.proaqua.pro/": {
+    "brand": "PRO AQUA",
+    "source": "https://www.proaqua.pro/",
+    "final_url": "https://www.proaqua.pro/",
+    "title": "Инженерные системы PRO AQUA — трубы и фитинги от производителя",
+    "cache_file": "3046d558e24e9ecb.html",
+    "candidates": [
+      {
+        "url": "https://www.proaqua.pro/local/templates/egoing/logo.svg",
+        "label": "   ['header__logo'] ",
+        "link": "https://www.proaqua.pro/",
+        "score": 25
+      },
+      {
+        "url": "https://www.proaqua.pro/local/templates/egoing/logo.svg",
+        "label": "Компания «Про Аква» - продажа полипропиленовых и металлопластиковых труб, биметаллических радиаторов отопления Компания «Про Аква»  ['logo'] ",
+        "link": "https://www.proaqua.pro/",
+        "score": 20
+      },
+      {
+        "url": "https://www.proaqua.pro/images/bannerStilteplusnewlogo.jpg",
+        "label": "    ",
+        "link": "https://www.proaqua.pro/search/?search=%D0%98%D1%81%D0%BA%D0%B0%D1%82%D1%8C&q=stilte+Plus",
+        "score": 20
+      },
+      {
+        "url": "https://www.proaqua.pro/local/templates/egoing/img/d/gallery-main/icon-profixings.png",
+        "label": "  ['logo'] ['title'] ",
+        "link": "",
+        "score": 16
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/iblock/703/7ndbzzflvwr9pyz67rr306vgb10wn7d3/003105.JPG",
+        "label": "PP Хомут PRO AQUA Comfort PP Хомут ПОЛИТРОН  ['pic'] ",
+        "link": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/khomut-pro-aqua-comfort/",
+        "score": 8
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/iblock/918/2p1y6f3493n84e36qzvt75m9k4n3rvm6/004099.jpg",
+        "label": "PP Муфта гибкая PRO AQUA Comfort Муфта гибкая PRO AQUA Comfort  ['pic'] ",
+        "link": "https://www.proaqua.pro/catalog/fitingi/fitingi-dlya-vnutrenney-kanalizatsii/pp-mufta-gibkaya/",
+        "score": 8
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/iblock/134/5xptxw5k8q197y45smz1b051c80x4cwq/003773.jpg",
+        "label": "PP Труба для внутренней канализации PRO AQUA Comfort 004852  ['pic'] ",
+        "link": "https://www.proaqua.pro/catalog/truby/truby-dlya-vnutrenney-kanalizatsii/pp-truby-75-pro-aqua-comfort/",
+        "score": 8
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/iblock/304/985ra8ml7yzcgflzeml16o1okmxzlk5m/004097.jpg",
+        "label": "PP-R Заглушка для Коллектора с воздухоотводчиком Белая Заглушка для Коллектора с воздухоотводчиком PRO AQUAPPR  ['pic'] ",
+        "link": "https://www.proaqua.pro/catalog/fitingi/polipropilenovye-fitingi/pp-r-zaglushka-dlya-kollektora-s-vozdukhootvodchikom/",
+        "score": 8
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/iblock/84b/84bab9def67347c9446fc0c46fdb94e7.png",
+        "label": "PRO AQUA    ",
+        "link": "https://www.proaqua.pro/about/brands/pro-aqua/",
+        "score": 8
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/resize_cache/iblock/736/3v8k7l49nmvehi5cf36munzg1qcct1fk/140_140_1/Terra 190x190.jpg",
+        "label": "PRO AQUA  TERRA    ",
+        "link": "https://www.proaqua.pro/about/brands/polytron-terra/",
+        "score": 8
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/resize_cache/iblock/421/6dotc4oviep7dpoam8hls4lsfat8qb0e/140_140_1/Comfort 190x190.jpg",
+        "label": "PRO AQUA COMFORT    ",
+        "link": "https://www.proaqua.pro/about/brands/politron/",
+        "score": 8
+      },
+      {
+        "url": "https://www.proaqua.pro/upload/resize_cache/iblock/248/bi0jp3cm4s8ejcokrr29kztjl1a8j2oa/140_140_1/прокан.png",
+        "label": "PRO AQUA PROKAN    ",
+        "link": "https://www.proaqua.pro/about/brands/polytron-prokan/",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.ridgid.com/us/en": {
+    "brand": "RIDGID",
+    "source": "https://www.ridgid.com/us/en",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "https://kospelglobal.com/": {
+    "brand": "Kospel",
+    "source": "https://kospelglobal.com/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:997)>"
+  },
+  "https://www.te-sa.com/": {
+    "brand": "TE-SA",
+    "source": "https://www.te-sa.com/",
+    "final_url": "https://te-sa.com/",
+    "title": "te-sa.com - homepage",
+    "cache_file": "78119850b9ad2300.html",
+    "candidates": [
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2026/02/Logo-tesa40.png",
+        "label": "te-sa.com  ['custom-logo'] ['custom-logo-link'] ",
+        "link": "https://te-sa.com/",
+        "score": 28
+      },
+      {
+        "url": "http://tesa.vecchi-besso.it/wp-content/uploads/2020/10/tesa-logo.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com",
+        "score": 28
+      },
+      {
+        "url": "http://tesa.vecchi-besso.it/wp-content/uploads/2020/10/tesa-logo-2.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com",
+        "score": 28
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2020/10/RICHIEDI-CATALOGO.svg",
+        "label": "  ['elementor-animation-disable-animation', 'attachment-medium_large', 'size-medium_large', 'lazyload'] ['icon'] ",
+        "link": "",
+        "score": 24
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2020/10/gruppi-31-aperto.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/gruppi-regolazione/",
+        "score": 8
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2024/07/apertura_220tt2-i3.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/collettori-di-distribuzione-in-ottone-cromato/",
+        "score": 8
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2024/08/Apertura_1.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/collettori-di-distribuzione-in-acciaio-inox/",
+        "score": 8
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2024/08/Apertura_4.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/gruppi-di-regolazione-premontati/",
+        "score": 8
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2020/10/Raggruppa-231.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/accessori-e-componenti-per-collettori/",
+        "score": 8
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2020/10/bigstock_underfloor_heating_and_cooling_13994582_CMYK.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/pavimenti-radianti-thermosystem/",
+        "score": 8
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2020/10/Raggruppa-228.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/collettori-per-distribuzione-sanitaria/",
+        "score": 8
+      },
+      {
+        "url": "https://te-sa.com/wp-content/uploads/2020/10/Raggruppa-220.png",
+        "label": "  ['lazyload']  ",
+        "link": "https://te-sa.com/product-category/valvole-e-detentori/",
+        "score": 8
+      }
+    ]
+  },
+  "https://penoschit.ru/": {
+    "brand": "PENOSHIT",
+    "source": "https://penoschit.ru/",
+    "final_url": "https://penoschit.ru/",
+    "title": "Завод «Пенощит» — изделия из пенопласта от производителя",
+    "cache_file": "cf81f118eb6c3db2.html",
+    "candidates": [
+      {
+        "url": "https://penoschit.ru/static/local/templates/aspro_max/images/telegram-logo.png",
+        "label": "    ",
+        "link": "https://t.me/Penoschitbot",
+        "score": 20
+      },
+      {
+        "url": "https://penoschit.ru/static/local/templates/aspro_max/images/max-logo.png",
+        "label": "    ",
+        "link": "https://max.ru/id7447099627_bot",
+        "score": 20
+      },
+      {
+        "url": "https://penoschit.ru/static/local/templates/aspro_max/images/telegram-logo.png",
+        "label": "    ",
+        "link": "https://t.me/Penoschitbot",
+        "score": 20
+      },
+      {
+        "url": "https://penoschit.ru/static/local/templates/aspro_max/images/max-logo.png",
+        "label": "    ",
+        "link": "https://max.ru/id7447099627_bot",
+        "score": 20
+      },
+      {
+        "url": "https://penoschit.ru/static/local/templates/aspro_max/images/telegram-logo.png",
+        "label": "    ",
+        "link": "https://t.me/Penoschitbot",
+        "score": 20
+      },
+      {
+        "url": "https://penoschit.ru/static/local/templates/aspro_max/images/max-logo.png",
+        "label": "    ",
+        "link": "https://max.ru/id7447099627_bot",
+        "score": 20
+      }
+    ]
+  },
+  "https://e-vipo.com/": {
+    "brand": "E-VIPO",
+    "source": "https://e-vipo.com/",
+    "final_url": "https://e-vipo.com/",
+    "title": "MVHR | Heat Recovery Ventilation System | Purification | Disinfection",
+    "cache_file": "f654e3a5f2b14f70.html",
+    "candidates": [
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/E-VIPO.png?v=1703226477&width=529",
+        "label": "  ['header__logo-image']  ",
+        "link": "https://e-vipo.com/",
+        "score": 33
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/E-VIPO_white.png?v=1703226498&width=529",
+        "label": "  ['header__logo-image', 'header__logo-image--transparent']  ",
+        "link": "https://e-vipo.com/",
+        "score": 29
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/DX.jpg?v=1780649695&width=2800",
+        "label": "  ['hidden', 'sm:block'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "https://e-vipo.com/pages/contact",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/DX_0c050da8-eb5e-4d43-8c51-eed7b6f202bd.jpg?v=1780649696&width=1200",
+        "label": "  ['sm:hidden'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "https://e-vipo.com/pages/contact",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/FPwebsite_banner2.jpg?v=1791878029&width=2800",
+        "label": "  ['hidden', 'sm:block'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/FPwebsite_mobile_banner2.jpg?v=1791878038&width=1200",
+        "label": "  ['sm:hidden'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/d24592b9ca1ab968186eab56e9afd146.jpg?v=1772702543&width=2800",
+        "label": "  ['hidden', 'sm:block'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "https://e-vipo.com/pages/products",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/92ac751d22912fbfdf8c10f427fa605e.png?v=1772702623&width=1300",
+        "label": "  ['sm:hidden'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "https://e-vipo.com/pages/products",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/floorplan_mix_desktop.png?v=1731318184&width=2800",
+        "label": "  ['hidden', 'sm:block'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/floorplan_mix_mobille.png?v=1731318376&width=1200",
+        "label": "  ['sm:hidden'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/Bypass_Free-cooling_Automation.jpg?v=1703223125&width=2800",
+        "label": "  ['hidden', 'sm:block'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://e-vipo.com/cdn/shop/files/Bypass_Free-cooling_Automation_app.jpg?v=1703239015&width=1200",
+        "label": "  ['sm:hidden'] ['content-over-media', 'content-over-media--auto'] ",
+        "link": "",
+        "score": 8
+      }
+    ]
+  },
+  "https://politron.ru/": {
+    "brand": "POLITRON",
+    "source": "https://politron.ru/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "https://zavodlit.ru/": {
+    "brand": "TILIT",
+    "source": "https://zavodlit.ru/",
+    "final_url": "https://zavodlit.ru/",
+    "title": "Изоляция из вспененного полиэтилена ✅ Покрывные материалы | Завод ЛИТ",
+    "cache_file": "af39fbe1fa496837.html",
+    "candidates": [
+      {
+        "file": "brand_logo_research\\af39fbe1fa496837-inline-0.svg",
+        "label": "  ['svg', 'inline', 'svg-inline-developer_logo']",
+        "score": 22,
+        "url": "https://zavodlit.ru/#inline-logo"
+      }
+    ]
+  },
+  "https://brassform.gr/": {
+    "brand": "BRASSFROM",
+    "source": "https://brassform.gr/",
+    "final_url": "https://brassform.gr/",
+    "title": "Brass Form Παραγωγή Διακοπτών Θέρμανσης και Ύδρευσης",
+    "cache_file": "ec2da03963191517.html",
+    "candidates": [
+      {
+        "url": "https://brassform.gr/images/template/BrassForm_logo.png",
+        "label": "    ",
+        "link": "https://brassform.gr/",
+        "score": 20
+      },
+      {
+        "url": "https://brassform.gr/images/KATALOGOS_2025_520Χ520_NEWS.jpg",
+        "label": "   ['latestnews-img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://brassform.gr/images/logo-bf-small.png",
+        "label": "   ['custom'] ",
+        "link": "https://brassform.gr/",
+        "score": 20
+      }
+    ]
+  },
+  "https://www.espa.com/": {
+    "brand": "ESPA",
+    "source": "https://www.espa.com/",
+    "final_url": "https://www.espa.com/corp-es/",
+    "title": "ESPA | Bombas de agua y equipos de gestión de agua - ESPA Corporativa",
+    "cache_file": "3ba098dde97013c6.html",
+    "candidates": [
+      {
+        "url": "https://www.espa.com/corp-es/public/img/logo.svg",
+        "label": "ESPA Corporativa    ",
+        "link": "https://www.espa.com/corp-es/",
+        "score": 28
+      },
+      {
+        "url": "https://www.espa.com/thumb/images/238/eyJ3IjoyNzAsImgiOjE1MiwiZml0IjoxLCJxIjo5MH0/captacion.jpg?s=7c6a3845dd79d9c55bfe4b3355944e7086f666be0c173c246c5fdfbe888d4be1",
+        "label": "Captación   ['cell', 'submenu-content-menu-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.espa.com/thumb/images/232/eyJ3IjoyNzAsImgiOjE1MiwiZml0IjoxLCJxIjo5MH0/suministro.jpg?s=f65a78af1aff3d5b7bb5a5cfb27985109db2ae030fc070cfb58001a2f15f0aa9",
+        "label": "Suministro   ['cell', 'submenu-content-menu-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.espa.com/thumb/images/236/eyJ3IjoyNzAsImgiOjE1MiwiZml0IjoxLCJxIjo5MH0/recirculacion.jpg?s=9766cee22fa5cf43a4eda279a3f7480e45b8798d291b432f78d354ff458bf6cf",
+        "label": "Recirculación y filtración   ['cell', 'submenu-content-menu-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.espa.com/thumb/images/229/eyJ3IjoyNzAsImgiOjE1MiwiZml0IjoxLCJxIjo5MH0/evacuacion.jpg?s=5594445c236e43c89e02b51856bc728a75efa1e0f4ff8c6fe67ac22c441d6ca5",
+        "label": "Evacuación   ['cell', 'submenu-content-menu-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.espa.com/thumb/images/6379/eyJ3Ijo0NTUsImgiOjM0MSwiZml0IjoxLCJiZyI6IiNmZmYiLCJxIjo5MH0/espa-silen-s.png?s=4071b94a7f428e63490f7be4b1e1b58bfa3f05cdfc0181967a71306ea20f9329",
+        "label": "Silen S   ['passi-productes-destacats-item'] ",
+        "link": "https://www.espa.com/corp-es/silen-s/",
+        "score": 8
+      },
+      {
+        "url": "https://www.espa.com/thumb/images/6391/eyJ3Ijo0NTUsImgiOjM0MSwiZml0IjoxLCJiZyI6IiNmZmYiLCJxIjo5MH0/espa-nox-100-18.png?s=d1ab2c090d89da2cca2655632dc4b07f0b11292aad86b46b4de90b65b424fbdc",
+        "label": "Nox 75 / 100 / 150   ['passi-productes-destacats-item'] ",
+        "link": "https://www.espa.com/corp-es/nox-75-/-100-/-150/",
+        "score": 8
+      },
+      {
+        "url": "https://www.espa.com/thumb/images/6459/eyJ3Ijo0NTUsImgiOjM0MSwiZml0IjoxLCJiZyI6IiNmZmYiLCJxIjo5MH0/noxplus.png?s=b96ab91c3802e03a91885a735cd721d954c59cd53585ba44b8ba714d82369892",
+        "label": "Noxplus   ['passi-productes-destacats-item'] ",
+        "link": "https://www.espa.com/corp-es/noxplus/",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.tech-fine.com/": {
+    "brand": "TECHFINE",
+    "source": "https://www.tech-fine.com/",
+    "final_url": "https://www.tech-fine.com/",
+    "title": "Techfine Solar Inverter, Techfine PV, Manufacturer in China",
+    "cache_file": "92226042ae8ec2e4.html",
+    "candidates": [
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/techfine-header-logo.jpg",
+        "label": "Techfine Group   ['logo-light'] ",
+        "link": "https://www.tech-fine.com/",
+        "score": 28
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/techfine-header-logo.jpg",
+        "label": "Techfine Group   ['logo-dark'] ",
+        "link": "https://www.tech-fine.com/",
+        "score": 28
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/techfine-header-logo.jpg",
+        "label": "Techfine Group   ['logo-mobile'] ",
+        "link": "https://www.tech-fine.com/",
+        "score": 28
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/techfine-header-logo.jpg",
+        "label": "  ['attachment-full', 'size-full'] ['elementor-widget-container'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+        "label": " techfine sliders 1 ['rev-slidebg', 'tp-rs-img', 'rs-lazyload']  ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+        "label": " techfine sliders 2 ['rev-slidebg', 'tp-rs-img', 'rs-lazyload']  ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+        "label": " sliders 3 techfine ['rev-slidebg', 'tp-rs-img', 'rs-lazyload']  ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/bh-series-pd1-1.jpg",
+        "label": "  ['attachment-large', 'size-large']  ",
+        "link": "https://www.tech-fine.com/hybrid-solar-inverters/",
+        "score": 8
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/jv-series-pd-1.jpg",
+        "label": "  ['attachment-large', 'size-large']  ",
+        "link": "https://www.tech-fine.com/off-grid-solar-inverters/",
+        "score": 8
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/hk-series-pd.jpg",
+        "label": "  ['attachment-large', 'size-large']  ",
+        "link": "https://www.tech-fine.com/grid-tie-solar-inverters/",
+        "score": 8
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/lb-series-pd-1.jpg",
+        "label": "  ['attachment-large', 'size-large']  ",
+        "link": "https://www.tech-fine.com/lifepo4-storage-batteries/",
+        "score": 8
+      },
+      {
+        "url": "https://www.tech-fine.com/wp-content/uploads/2026/01/la-series-pd-1.jpg",
+        "label": "  ['attachment-large', 'size-large']  ",
+        "link": "https://www.tech-fine.com/all-in-one-energy-storage/",
+        "score": 8
+      }
+    ]
+  },
+  "https://valfex.ru/": {
+    "brand": "VALFEX",
+    "source": "https://valfex.ru/",
+    "final_url": "https://valfex.ru/",
+    "title": "Инженерная сантехника VALFEX",
+    "cache_file": "6739ad3afc61847a.html",
+    "candidates": [
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/logo-newyear-2027.png",
+        "label": "VALFEX  ['header-logo__image']  ",
+        "link": "https://valfex.ru/",
+        "score": 33
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/footer-logo.png",
+        "label": "    ",
+        "link": "https://valfex.ru/",
+        "score": 24
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "label": "  ['header__city-icon', 'js-current-icon'] ['header__city-link', 'solid-underline', 'js-dropdown'] ",
+        "link": "javascript:void(0);",
+        "score": 9
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-vla.svg",
+        "label": "  ['header__dropdown-icon'] ['header__dropdown-link', 'js-select-city', 'current'] ",
+        "link": "https://valfex.ru/",
+        "score": 9
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-mos.svg",
+        "label": "  ['header__dropdown-icon'] ['header__dropdown-link', 'js-select-city'] ",
+        "link": "https://valfex.ru/",
+        "score": 9
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-nn.svg",
+        "label": "  ['header__dropdown-icon'] ['header__dropdown-link', 'js-select-city'] ",
+        "link": "https://valfex.ru/",
+        "score": 9
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-che.svg",
+        "label": "  ['header__dropdown-icon'] ['header__dropdown-link', 'js-select-city'] ",
+        "link": "https://valfex.ru/",
+        "score": 9
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/icon-city-pyat.svg",
+        "label": "  ['header__dropdown-icon'] ['header__dropdown-link', 'js-select-city'] ",
+        "link": "https://valfex.ru/",
+        "score": 9
+      },
+      {
+        "url": "https://valfex.ru/images/catalog/catalog-valfex-2026.jpg",
+        "label": "Каталог VALFEX 2026 Смотреть каталог товаров VALFEX  ['about__catalog-image'] ",
+        "link": "https://valfex.ru/upload/iblock/e86/KATALOG_2027_sayt-_1_.pdf",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.ru/upload/iblock/702/den_rozhdeniya_valfex_kak_rossiyskogo_brenda.jpg",
+        "label": "   ['main-press__item-image', 'main-press__item-image--news'] ",
+        "link": "https://valfex.ru/news/exhibition/den-rozhdeniya-valfex-kak-rossiyskogo-brenda/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/bg-video-ppr.mp4",
+        "label": "   ['video'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.ru/local/templates/tpl_valfex/images/bg-video-ppr.ogv",
+        "label": "   ['video'] ",
+        "link": "",
+        "score": 8
+      }
+    ]
+  },
+  "https://dvin-co.ru/": {
+    "brand": "ДВИН",
+    "source": "https://dvin-co.ru/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "https://santechouse.uz/ru/brands/wolftherm": {
+    "brand": "WOLFTERM",
+    "source": "https://santechouse.uz/ru/brands/wolftherm",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://santek.ru/": {
+    "brand": "SANTEK",
+    "source": "https://santek.ru/",
+    "final_url": "https://santek.ru/",
+    "title": "Santek - Официальный интернет-магазин в России. Полный каталог сантехники и аксессуаров для ванной от производителя",
+    "cache_file": "2ef0bf8a94a52bd5.html",
+    "candidates": [
+      {
+        "url": "https://santek.ru/upload/iblock/cd9/2yfo80nvb7s9lgw3oi4j7bo0exk1khsn.jpg",
+        "label": "Santek «Остин Торнадо»: пять вопросов о новинке Santek «Остин Торнадо»: пять вопросов о новинке ['lazyload', 'ui-card__img', 'img'] ['ui-card__image', 'image-rounded-x'] ",
+        "link": "https://santek.ru/news/new/santek-ostin-tornado-pyat-voprosov-o-novinke/",
+        "score": 8
+      },
+      {
+        "url": "https://santek.ru/upload/iblock/62f/rjvk2qlq1ikbit86n0t0h125am4lw3u1.png",
+        "label": "Детский унитаз Santek Каспер — удобная сантехника для ребёнка Детский унитаз Santek Каспер — удобная сантехника для ребёнка ['lazyload', 'ui-card__img', 'img'] ['ui-card__image', 'image-rounded-x'] ",
+        "link": "https://santek.ru/news/new/detskiy-unitaz-santek-kasper/",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.itap.it/en/": {
+    "brand": "ITAP",
+    "source": "https://www.itap.it/en/",
+    "final_url": "https://www.itap.it/en/",
+    "title": "ITAP | Producer of water heating and sanitary system components",
+    "cache_file": "331a4298cda52b5e.html",
+    "candidates": [
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "label": "Itap    ",
+        "link": "https://www.itap.it/en/",
+        "score": 28
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "label": "Itap  ['lazyload'] ['logo'] ",
+        "link": "https://www.itap.it/en/",
+        "score": 28
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Logo_iNEWS_bianco.svg",
+        "label": " Logo_iNEWS_bianco   ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/Logo_50°_Bianco_RGB.png",
+        "label": "Logo_50_Bianco Logo_50°_Bianco_RGB   ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/sample-cert.jpg",
+        "label": "CERTIFIED QUALITY  ['lazyload'] ['logo'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "label": "Itap    ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-logo-light.svg",
+        "label": "Itap  ['lazyload'] ['company'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://www.itap.it/wp-content/plugins/revslider/public/assets/svg/navigation/ic_expand_more_24px.svg",
+        "label": "    ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-valvola-europa-design-2.jpg",
+        "label": "EUROPA check valve ITAP itap-valvola-europa-design   ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/itap-valvole-green-design.jpg",
+        "label": " itap-valvole-green-design   ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/slider-bg-news.png",
+        "label": " slider-bg-news   ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://www.itap.it/wp-content/uploads/fiera-shk-essen.jpg",
+        "label": " fiera-shk-essen   ",
+        "link": "",
+        "score": 8
+      }
+    ]
+  },
+  "https://www.viega.com/en/homepage.html": {
+    "brand": "VIEGA",
+    "source": "https://www.viega.com/en/homepage.html",
+    "final_url": "https://www.viega.com/en/homepage.html",
+    "title": "Homepage Viega Group",
+    "cache_file": "04bece8007f258c9.html",
+    "candidates": [
+      {
+        "url": "https://www.viega.com/etc.clientlibs/viega-frontend/clientlibs/main/resources/icons/logo_w_border.svg",
+        "label": "  ['m-mainnav__logo'] ['m-mainnav__logo-container'] ",
+        "link": "https://www.viega.com/en/homepage.html",
+        "score": 24
+      },
+      {
+        "url": "https://web-assets.viega.com/is/image/viegaprod/VP_Purpose_Building_INT_2022_12%3Athumb-wide",
+        "label": "  ['a-image', 'o-carouselstage__image'] ['o-carouselstage__slide'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://web-assets.viega.com/is/image/viegaprod/Viega_Bild_Drinking%20water_220513%3Athumb-wide",
+        "label": "  ['a-image', 'lazyload', 'blur-up', 'o-carouselstage__image'] ['o-carouselstage__slide'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://web-assets.viega.com/is/image/viegaprod/DKR01_AdobeStock_733435580%3Athumb-wide",
+        "label": "  ['a-image', 'lazyload', 'blur-up', 'o-carouselstage__image'] ['o-carouselstage__slide'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://web-assets.viega.com/is/image/viegaprod/PR_Standort_DE_2026_03%3Athumb-square",
+        "label": "Viega has officially opened its new production facility in Kirkel, underscoring its commitment to Germany as a manufacturing location with an investment of around €150 million. Viega has officially opened its new product",
+        "link": "https://www.viega.com/en/media/Viega-opens-a-new-production-site-in-Kirkel.html",
+        "score": 8
+      },
+      {
+        "url": "https://web-assets.viega.com/is/image/viegaprod/Gebaeudebild_Nachhaltigkeit%3Athumb-square",
+        "label": "  ['a-image', 'lazyload', 'blur-up', 'm-teasertransition__image'] ['m-teasertransition', 'o-visignproductteaser__teaser', 'g-spacing-bottom--medium'] ",
+        "link": "https://www.viega.com/en/company/sustainability.html",
+        "score": 8
+      },
+      {
+        "url": "https://web-assets.viega.com/is/image/viegaprod/TWBM0149%3Athumb-square",
+        "label": "  ['a-image', 'lazyload', 'blur-up', 'm-teasertransition__image'] ['m-teasertransition', 'o-visignproductteaser__teaser', 'g-spacing-bottom--medium'] ",
+        "link": "https://www.viega.com/en/company/Viega-Foundation.html",
+        "score": 8
+      },
+      {
+        "url": "https://web-assets.viega.com/is/image/viegaprod/VP_Purpose_Building_INT_2022_10%3Athumb-square",
+        "label": "  ['a-image', 'lazyload', 'blur-up', 'm-teasertransition__image'] ['m-teasertransition', 'o-visignproductteaser__teaser', 'g-spacing-bottom--medium'] ",
+        "link": "https://www.viega.com/en/company/Our-purpose.html",
+        "score": 8
+      },
+      {
+        "url": "https://www.viega.com/etc.clientlibs/viega-frontend/clientlibs/main/resources/icons/svg-spritesheet.svg?v=5#icon--arrow_left",
+        "label": "   ['a-svgicon', 'a-svgicon--arrow_left', 'm-mainnav__arrow-left', 'a-svgicon--small'] ",
+        "link": "https://www.viega.com/en/homepage.html",
+        "score": 4
+      },
+      {
+        "url": "https://www.viega.com/etc.clientlibs/viega-frontend/clientlibs/main/resources/icons/svg-spritesheet.svg?v=5#icon--arrow_right",
+        "label": "   ['a-svgicon', 'a-svgicon--arrow_right', 'm-mainnav__arrow-right', 'a-svgicon--small'] ",
+        "link": "https://www.viega.com/en/homepage.html",
+        "score": 4
+      },
+      {
+        "url": "https://www.viega.com/etc.clientlibs/viega-frontend/clientlibs/main/resources/icons/svg-spritesheet.svg?v=5#icon--arrow_left",
+        "label": "   ['a-svgicon', 'a-svgicon--arrow_left', 'm-mainnav__arrow-left', 'a-svgicon--small'] ",
+        "link": "https://www.viega.com/en/homepage.html",
+        "score": 4
+      },
+      {
+        "url": "https://www.viega.com/etc.clientlibs/viega-frontend/clientlibs/main/resources/icons/svg-spritesheet.svg?v=5#icon--arrow_right",
+        "label": "   ['a-svgicon', 'a-svgicon--arrow_right', 'm-mainnav__arrow-right', 'a-svgicon--small'] ",
+        "link": "https://www.viega.com/en/homepage.html",
+        "score": 4
+      }
+    ]
+  },
+  "https://kan-therm.com/": {
+    "brand": "KAN",
+    "source": "https://kan-therm.com/",
+    "final_url": "https://kan-therm.com/pl",
+    "title": "KAN-therm - Innowacyjne systemy wodne i grzewcze - KAN-therm - Install your future",
+    "cache_file": "ea76e223313fe1f8.html",
+    "candidates": [
+      {
+        "url": "https://kan-therm.com/_next/static/media/kan-logo.ef116b1d.webp",
+        "label": "logo   ['flex', 'items-center', 'space-x-3', 'rtl:space-x-reverse'] ",
+        "link": "https://kan-therm.com/",
+        "score": 28
+      },
+      {
+        "url": "https://kan-therm.com/_next/static/media/kan-logo.ef116b1d.webp",
+        "label": "logo  ['w-full', 'h-full']  ",
+        "link": "https://kan-therm.com/pl",
+        "score": 28
+      },
+      {
+        "url": "https://kan-therm.com/media/2026/12/kan-therm-slider-www-pc-2880px-pl-26-12-08-akcept-strona-kan-szerszy-kadr_no_logo-scaled.jpg",
+        "label": "image  ['object-cover', '!h-full', 'min-h-[600px]'] ['swiper-slide', 'lg:!flex', 'min-h-[700px]', 'lg:min-h-[550px]', 'max-h-[600px]', 'h-full', '2xl:h-[1000px]', '2xl:max-h-[1000px]', 'relative', 'overflow-hidden'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://kan-therm.com/media/2024/10/kan-logo.webp",
+        "label": "image  ['w-[58px]', 'h-[58px]'] ['flex', 'flex-col', 'gap-2'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://kan-therm.com/_next/static/media/ico-menu-user.14efd8c9.png",
+        "label": "logo  ['flex']  ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://kan-therm.com/_next/static/media/ico-bt-close-menu.3c646bba.png",
+        "label": "logo  ['hidden', 'rotating-element']  ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://kan-therm.com/_next/static/media/burger-bt-menu.8fc51a40.png",
+        "label": "logo   ['inline-flex', 'items-center', 'p-2', 'w-10', 'h-10', 'justify-center', 'text-sm', 'text-gray-500', 'rounded-lg', 'focus:outline-none'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://kan-therm.com/media/2024/01/menu-ultraline.png",
+        "label": "image  ['h-[170px]', 'w-[190px]', 'object-fill'] ['w-[190px]', 'h-[170px]', 'overflow-hidden'] ",
+        "link": "https://kan-therm.com/pl/system/ultraline",
+        "score": 8
+      },
+      {
+        "url": "https://kan-therm.com/media/2024/01/menu-ultrapress.jpg",
+        "label": "image  ['h-[170px]', 'w-[190px]', 'object-fill'] ['w-[190px]', 'h-[170px]', 'overflow-hidden'] ",
+        "link": "https://kan-therm.com/pl/system/ultrapress",
+        "score": 8
+      },
+      {
+        "url": "https://kan-therm.com/media/2024/01/2a7436dccc491669568993ca6ed28e9f.jpg",
+        "label": "image  ['h-[170px]', 'w-[190px]', 'object-fill'] ['w-[190px]', 'h-[170px]', 'overflow-hidden'] ",
+        "link": "https://kan-therm.com/pl/system/pp",
+        "score": 8
+      },
+      {
+        "url": "https://kan-therm.com/media/2024/01/menu-steel.png",
+        "label": "image  ['h-[170px]', 'w-[190px]', 'object-fill'] ['w-[190px]', 'h-[170px]', 'overflow-hidden'] ",
+        "link": "https://kan-therm.com/pl/system/steel",
+        "score": 8
+      },
+      {
+        "url": "https://kan-therm.com/media/2024/01/menu-inox.png",
+        "label": "image  ['h-[170px]', 'w-[190px]', 'object-fill'] ['w-[190px]', 'h-[170px]', 'overflow-hidden'] ",
+        "link": "https://kan-therm.com/pl/system/inox",
+        "score": 8
+      }
+    ]
+  },
+  "https://santechouse.uz/ru/brands": {
+    "brand": "__SUPPLIERS__",
+    "source": "https://santechouse.uz/ru/brands",
+    "final_url": "https://santechouse.uz/ru/brands",
+    "title": "Бренды | Santechouse",
+    "cache_file": "2c689aa06f499503.html",
+    "candidates": [
+      {
+        "url": "https://cdn.santechouse.uz/akfa-logo-png_seeklogo-174434-01KQM1W6T302PZ2YEFBQDNV03Z.png",
+        "label": "Akfa  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/akfa",
+        "score": 20
+      },
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['inline-flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'hover:text-foreground'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 20
+      },
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['hidden', 'small:flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'whitespace-nowrap'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 16
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260602_171800-01KT44C9KWNV569HBRFCMGFCEB.png",
+        "label": "POWERMAN  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/powerman",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152320-01KQM3E1AB2NT5PRE17PVV8X5M.png",
+        "label": "Viessmann  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/viessmann",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-28-04-01KQM3PTPCY21PWM056XW4JKPF.jpg",
+        "label": "Wilo  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/wilo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152508-01KQM3H8RVMY3B4G5KNRAYFCWN.png",
+        "label": "Unicorn  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/unicorn",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_150021-01KQM23Z8YF87PB820WK21N92B.png",
+        "label": "Valfex  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/valfex",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_163832-01KQM7QTFABK7E8AXPPXYMCJX3.png",
+        "label": "Zat classic  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/zat-classic",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/istockphoto-1254112013-170667a-01KQM766Z8QAAC03XCDSPEVPTN.jpg",
+        "label": "Uzb  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/uzb",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_164425-01KQM82ECGYC0SVFF49TKMWNC3.png",
+        "label": "Sunval  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/sunval",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_164648-01KQM86SD82FA0768NFC1N41A2.png",
+        "label": "Sprint  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/sprint",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-18-29-01KQM35G4NSDWQ29TBSKXW6FTT.jpg",
+        "label": "Thermex  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/thermex",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/db2305af-f249-4f15-95cd-1510ff088c01-01KT1A868WVTYZ064GB0ZYVEVA.png",
+        "label": "Thermo tech  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/thermo-tech",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_163424-01KQM7G74T8S791CMXX220PZGJ.png",
+        "label": "Saturn  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/saturn",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_153116-01KQM3WKRTVW7FDD5NBK93T1JC.png",
+        "label": "Shimge  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/shimge",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152709-01KQM3ND4EN398YNBTTVM9ZB08.png",
+        "label": "Shivaki  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/shivaki",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_153244-01KQM3Z6A286NRF87VKDCK54ZR.png",
+        "label": "Shinhoo  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/shinhoo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-28-30-01KQM3QK7Q0Z74XETD9FGTFKY5.jpg",
+        "label": "Royal thermo  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/royal-thermo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152739-01KQM3P2543H8G3JKNSDS5N30A.png",
+        "label": "Royal  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/royal",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-29-10-01KQM3RQ7CVF7VTKYZV318H3EF.jpg",
+        "label": "ProAqua  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/proaqua",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_165954-01KQM8YP9RHMMDWSCAS4R1YW0C.png",
+        "label": "Prado  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/prado",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_17-01-24-01KQM91NT2871J9R8J946ADBMP.jpg",
+        "label": "Lider line  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/lider-line",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_170535-01KQM99KJRTH1KRSM405BT9FF9.png",
+        "label": "pollwon  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/pollwon",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_170850-01KQM9F2NJWMPAKNDS8NZE0W92.png",
+        "label": "KTM  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/ktm",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_171329-01KQM9QN8V9BBQWAPXQNZJ4ZWY.png",
+        "label": "Lubirum  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/lubirum",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_171802-01KQM9ZYR84QS7H627MJCBWTA8.png",
+        "label": "Rekord  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/rekord",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_172209-01KQMA7GHBCDH32KQXZ4VZBNNC.png",
+        "label": "Neo  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/neo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_20-22-36-01KQJ25D1J430T7EWZJXD8FSJ3.jpg",
+        "label": "GREENPRO  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/greenpro",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_172926-01KQMAMY35FTVVS0D4Q8N0X557.png",
+        "label": "IZO LYUKS  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/izo-lyuks",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_17-23-29-01KQMAA9J71EEVRC766ZNEA228.jpg",
+        "label": "Itap  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/itap",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_17-25-44-01KQMAE238SVWZREB03KSYXYKA.jpg",
+        "label": "K-flex  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/k-flex",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213418-01KQJ68DGKXNMX2201G4ZJHWAZ.png",
+        "label": "Hydro Plast  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/hydro-plast",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_20-48-22-01KQJ3ME69B45FXBNTYDERF429.jpg",
+        "label": "HEATRONIC  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/heatronic",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213542-01KQJ6B0JZNMDBM7QB1343XQR7.png",
+        "label": "Gidrox  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/gidrox",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213717-01KQJ6DX989TKGKGF7QQZRZQN5.png",
+        "label": "Grundfos  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/grundfos",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213120-01KQJ62ZC52ATWCHZET1G1589K.png",
+        "label": "Gapo  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/gapo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_214005-01KQJ6K5AE9S9TQ2VG5A5WRNFZ.png",
+        "label": "Frud  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/frud",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_212257-01KQJ5M0YXNRP0W0XXF4DHGPVD.png",
+        "label": "Fornello  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/fornello",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_20-57-55-01KQJ45VP0T7Y9JTM6V1AF5M7W.jpg",
+        "label": "Extra  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/extra",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_214207-01KQJ6PRQD9M34EF4BY3H1TEYD.png",
+        "label": "Eurohot  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/eurohot",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_212552-01KQJ5S10EE3A07C5CD73000HK.png",
+        "label": "Engel  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/engel",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/8278fc809c9744dde2f8719c6e0a8332_fullsize-01KQJ2JEB1EM202BECQ9BY8T28.jpg",
+        "label": "Dunyun  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/dunyun",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_21-20-26-01KQJ5F2DX2Z22WJCSM85159GK.jpg",
+        "label": "C-house  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/c-house",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/OIP%20(2)-01KQJ5ZNV7VDAQWMAJ844ZS3SW.webp",
+        "label": "China  ['object-contain', 'p-1.5'] ['relative', 'flex', 'h-16', 'w-full', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/china",
+        "score": 0
+      }
+    ]
+  },
+  "https://heatclimate.uz/brands/": {
+    "brand": "__SUPPLIERS__",
+    "source": "https://heatclimate.uz/brands/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "https://santechouse.uz/ru": {
+    "brand": "__SUPPLIERS__",
+    "source": "https://santechouse.uz/ru",
+    "final_url": "https://santechouse.uz/ru",
+    "title": "Santechouse - Интернет-магазин сантехники | Трубы, смесители и инструменты",
+    "cache_file": "dc70c3e486b21a0c.html",
+    "candidates": [
+      {
+        "url": "https://cdn.santechouse.uz/akfa-logo-png_seeklogo-174434-01KQM1W6T302PZ2YEFBQDNV03Z.png",
+        "label": "Akfa  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/akfa",
+        "score": 20
+      },
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['inline-flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'hover:text-foreground'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 20
+      },
+      {
+        "url": "https://santechouse.uz/logo.svg",
+        "label": "   ['hidden', 'small:flex', 'items-center', 'gap-2', 'text-lg', 'font-bold', 'tracking-[-0.04em]', 'text-foreground', 'whitespace-nowrap'] ",
+        "link": "https://santechouse.uz/ru",
+        "score": 16
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260602_171800-01KT44C9KWNV569HBRFCMGFCEB.png",
+        "label": "POWERMAN  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/powerman",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152320-01KQM3E1AB2NT5PRE17PVV8X5M.png",
+        "label": "Viessmann  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/viessmann",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-28-04-01KQM3PTPCY21PWM056XW4JKPF.jpg",
+        "label": "Wilo  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/wilo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152508-01KQM3H8RVMY3B4G5KNRAYFCWN.png",
+        "label": "Unicorn  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/unicorn",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_150021-01KQM23Z8YF87PB820WK21N92B.png",
+        "label": "Valfex  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/valfex",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_163832-01KQM7QTFABK7E8AXPPXYMCJX3.png",
+        "label": "Zat classic  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/zat-classic",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/istockphoto-1254112013-170667a-01KQM766Z8QAAC03XCDSPEVPTN.jpg",
+        "label": "Uzb  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/uzb",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_164425-01KQM82ECGYC0SVFF49TKMWNC3.png",
+        "label": "Sunval  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/sunval",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_164648-01KQM86SD82FA0768NFC1N41A2.png",
+        "label": "Sprint  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/sprint",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-18-29-01KQM35G4NSDWQ29TBSKXW6FTT.jpg",
+        "label": "Thermex  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/thermex",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/db2305af-f249-4f15-95cd-1510ff088c01-01KT1A868WVTYZ064GB0ZYVEVA.png",
+        "label": "Thermo tech  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/thermo-tech",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_163424-01KQM7G74T8S791CMXX220PZGJ.png",
+        "label": "Saturn  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/saturn",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_153116-01KQM3WKRTVW7FDD5NBK93T1JC.png",
+        "label": "Shimge  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/shimge",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152709-01KQM3ND4EN398YNBTTVM9ZB08.png",
+        "label": "Shivaki  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/shivaki",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_153244-01KQM3Z6A286NRF87VKDCK54ZR.png",
+        "label": "Shinhoo  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/shinhoo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-28-30-01KQM3QK7Q0Z74XETD9FGTFKY5.jpg",
+        "label": "Royal thermo  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/royal-thermo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_152739-01KQM3P2543H8G3JKNSDS5N30A.png",
+        "label": "Royal  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/royal",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_15-29-10-01KQM3RQ7CVF7VTKYZV318H3EF.jpg",
+        "label": "ProAqua  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/proaqua",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_165954-01KQM8YP9RHMMDWSCAS4R1YW0C.png",
+        "label": "Prado  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/prado",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_17-01-24-01KQM91NT2871J9R8J946ADBMP.jpg",
+        "label": "Lider line  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/lider-line",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_170535-01KQM99KJRTH1KRSM405BT9FF9.png",
+        "label": "pollwon  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/pollwon",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_170850-01KQM9F2NJWMPAKNDS8NZE0W92.png",
+        "label": "KTM  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/ktm",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_171329-01KQM9QN8V9BBQWAPXQNZJ4ZWY.png",
+        "label": "Lubirum  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/lubirum",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_171802-01KQM9ZYR84QS7H627MJCBWTA8.png",
+        "label": "Rekord  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/rekord",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_172209-01KQMA7GHBCDH32KQXZ4VZBNNC.png",
+        "label": "Neo  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/neo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_20-22-36-01KQJ25D1J430T7EWZJXD8FSJ3.jpg",
+        "label": "GREENPRO  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/greenpro",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260502_172926-01KQMAMY35FTVVS0D4Q8N0X557.png",
+        "label": "IZO LYUKS  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/izo-lyuks",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_17-23-29-01KQMAA9J71EEVRC766ZNEA228.jpg",
+        "label": "Itap  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/itap",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-02_17-25-44-01KQMAE238SVWZREB03KSYXYKA.jpg",
+        "label": "K-flex  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/k-flex",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213418-01KQJ68DGKXNMX2201G4ZJHWAZ.png",
+        "label": "Hydro Plast  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/hydro-plast",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_20-48-22-01KQJ3ME69B45FXBNTYDERF429.jpg",
+        "label": "HEATRONIC  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/heatronic",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213542-01KQJ6B0JZNMDBM7QB1343XQR7.png",
+        "label": "Gidrox  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/gidrox",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213717-01KQJ6DX989TKGKGF7QQZRZQN5.png",
+        "label": "Grundfos  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/grundfos",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_213120-01KQJ62ZC52ATWCHZET1G1589K.png",
+        "label": "Gapo  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/gapo",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_214005-01KQJ6K5AE9S9TQ2VG5A5WRNFZ.png",
+        "label": "Frud  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/frud",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_212257-01KQJ5M0YXNRP0W0XXF4DHGPVD.png",
+        "label": "Fornello  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/fornello",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_20-57-55-01KQJ45VP0T7Y9JTM6V1AF5M7W.jpg",
+        "label": "Extra  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/extra",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_214207-01KQJ6PRQD9M34EF4BY3H1TEYD.png",
+        "label": "Eurohot  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/eurohot",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/Copilot_20260501_212552-01KQJ5S10EE3A07C5CD73000HK.png",
+        "label": "Engel  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/engel",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/8278fc809c9744dde2f8719c6e0a8332_fullsize-01KQJ2JEB1EM202BECQ9BY8T28.jpg",
+        "label": "Dunyun  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/dunyun",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/photo_2026-05-01_21-20-26-01KQJ5F2DX2Z22WJCSM85159GK.jpg",
+        "label": "C-house  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/c-house",
+        "score": 0
+      },
+      {
+        "url": "https://cdn.santechouse.uz/OIP%20(2)-01KQJ5ZNV7VDAQWMAJ844ZS3SW.webp",
+        "label": "China  ['h-full', 'w-full', 'object-cover', 'object-center'] ['flex', 'h-10', 'w-10', 'items-center', 'justify-center', 'overflow-hidden', 'rounded-sm'] ",
+        "link": "https://santechouse.uz/ru/brands/china",
+        "score": 0
+      }
+    ]
+  },
+  "https://www.chinaventech.com/": {
+    "brand": "VENTECH",
+    "source": "https://www.chinaventech.com/",
+    "final_url": "https://www.chinaventech.com/",
+    "title": "\n    HVAC Diffuser & Air Diffuser Manufacturers & Suppliers | Ventech HVAC\n  ",
+    "cache_file": "6ba5111d67cc3202.html",
+    "candidates": [
+      {
+        "url": "https://img2448.weyesimg.com/uploads/chinaventech.com/images/15780128769923.png",
+        "label": "    ",
+        "link": "https://jb70rex0.lifisher.com.cn/?design=1&language_code=en",
+        "score": 8
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1732845198377-png/png70-t3-scale100.webp",
+        "label": "Ventech   ['base-image__img', 'img-fluid'] ['base-image__img'] ",
+        "link": "https://www.chinaventech.com/",
+        "score": 8
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1732845198377-png/png70-t3-scale100.webp",
+        "label": "Ventech   ['base-image__img', 'img-fluid'] ['base-image__img'] ",
+        "link": "https://www.chinaventech.com/",
+        "score": 8
+      },
+      {
+        "url": "https://img.yfisher.com/m6160/1732845198377-png/png70-t3-scale100.webp",
+        "label": "Ventech   ['base-image__img', 'img-fluid'] ['base-image__img'] ",
+        "link": "https://www.chinaventech.com/",
+        "score": 8
+      }
+    ]
+  },
+  "https://valfex.uz/": {
+    "brand": "__SUPPLIERS__",
+    "source": "https://valfex.uz/",
+    "final_url": "https://valfex.uz/",
+    "title": "Инженерная сантехника в Узбекистане | AQUAPRO · VALFEX",
+    "cache_file": "22f7ed1d816c0dc5.html",
+    "candidates": [
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/VALFEX-—-УТВЕРЖДЁННЫЙ-логотип-AQUAPRO-HEAT-SOLUTIONS-600x137.png",
+        "label": "VALFEX   ['brandlogo'] ",
+        "link": "https://valfex.uz/#top",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Загруженный-логотип-№1-600x255.jpg",
+        "label": "AQUAPRO HEAT SOLUTIONS   ['brandlogo', 'brandlogo-aqua'] ",
+        "link": "https://valfex.uz/#top",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/VALFEX-—-УТВЕРЖДЁННЫЙ-логотип-AQUAPRO-HEAT-SOLUTIONS-300x68.png",
+        "label": "VALFEX — AQUAPRO HEAT SOLUTIONS  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=valfex",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/TIEMME-—-фирменный-логотип.png",
+        "label": "Логотип TIEMME  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=tiemme",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/BARBERI.svg",
+        "label": "Логотип BARBERI  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=barberi",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/GRUNDFOS-—-фирменный-логотип-на-светлом-фоне-300x41.png",
+        "label": "Логотип GRUNDFOS  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=grundfos",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/SIME-—-фирменный-логотип-на-светлом-фоне.png",
+        "label": "Логотип SIME  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=sime",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/FERROLI.svg",
+        "label": "Логотип FERROLI  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=ferroli",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/ZOTA-1.svg",
+        "label": "Логотип ZOTA  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=zota",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/BAXI-—-фирменный-логотип.webp",
+        "label": "Логотип BAXI  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=baxi",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/FONDITAL.svg",
+        "label": "Логотип Fondital  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=fondital",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/GENERAL-FITTINGS-—-фирменный-логотип-300x134.png",
+        "label": "Логотип General Fittings  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=general-fittings",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/IVAR-—-фирменный-логотип-300x167.jpg",
+        "label": "Логотип IVAR  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=ivar",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/OSTENDORF-—-фирменный-логотип-300x92.webp",
+        "label": "Логотип OSTENDORF  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=ostendorf",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/RIFAR-—-фирменный-логотип-300x140.png",
+        "label": "Логотип RIFAR  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=rifar",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/UNICAL.svg",
+        "label": "Логотип Unical  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=unical",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/WATTS-—-фирменный-логотип-300x225.jpg",
+        "label": "Логотип WATTS  ['aqob-logo'] ['aqob-card'] ",
+        "link": "https://valfex.uz/?product_brand=watts",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Логотип-AQUAPRO-HEAT-SOLUTIONS-300x300.png",
+        "label": "AQUAPRO HEAT SOLUTIONS  ['aqob-logo'] ['aqob-card', 'aqob-company'] ",
+        "link": "https://valfex.uz/o-kompanii/",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-asg-300x103.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=asg",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-bathello-300x150.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=bathello",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-blansol-barbi.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=blansol-barbi",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-cimberio.svg",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=cimberio",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-climadens-300x89.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=climadens",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-coelbo-300x109.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=coelbo",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-cruwa-300x300.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=cruwa",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-energoflex-300x86.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=energoflex",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-eurohot-300x150.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=eurohot",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-fantini-cosmi-300x91.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=fantini-cosmi",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-henco-300x103.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=henco",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-imera-300x300.jpg",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=imera",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-imidi-300x105.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=imidi",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-imp-pumps-300x82.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=imp-pumps",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-instal-projekt-300x64.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=instal-projekt",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-itap-300x169.jpg",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=itap",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-judo-300x300.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=judo",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-keman.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=keman",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-kospel-300x49.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=kospel",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-lovato-300x300.jpg",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=lovato",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-nexus.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=nexus",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-nova-300x108.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=nova",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-platinum-wasser-300x47.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=platinum-wasser",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-protect.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=protect",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-rectam-300x300.jpg",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=rectam",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-rens.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=rens",
+        "score": 20
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/12/aq-home-brand-saswell.png",
+        "label": "  ['aqob-more-logo'] ['aqob-more-with-logo'] ",
+        "link": "https://valfex.uz/?product_brand=saswell",
+        "score": 20
+      }
+    ]
+  },
+  "https://www.grundfos.com/": {
+    "brand": "GRUNDFOS",
+    "source": "https://www.grundfos.com/",
+    "error": "The read operation timed out"
+  },
+  "https://www.imrita.com/": {
+    "brand": "IMRITA",
+    "source": "https://www.imrita.com/",
+    "final_url": "https://www.imrita.com/",
+    "title": "全屋净水系统官网_中央超滤净水系统-IMRITA爱玛特",
+    "cache_file": "780b39f9f1126c8f.html",
+    "candidates": [
+      {
+        "url": "https://www.imrita.com/Themes/Home/Default/Public/images/footer_logo.png",
+        "label": "logo   ['t_left'] ",
+        "link": "",
+        "score": 16
+      }
+    ]
+  },
+  "https://dveen.ru/": {
+    "brand": "ДВИН",
+    "source": "https://dveen.ru/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:997)>"
+  },
+  "https://bast.ru/": {
+    "brand": "TEPLOCOM",
+    "source": "https://bast.ru/",
+    "final_url": "https://bast.ru/",
+    "title": "Бастион | ИБП, UPS, стабилизаторы напряжения, источники бесперебойного питания",
+    "cache_file": "8b73eafbaa993da7.html",
+    "candidates": [
+      {
+        "url": "https://bast.ru/img/logos/bastion-logo.svg",
+        "label": "Бастион  ['site-logo', 'img-fluid']  ",
+        "link": "https://bast.ru/",
+        "score": 20
+      },
+      {
+        "url": "https://bast.ru/img/logos/bast-mobile-logo.svg",
+        "label": "Бастион  ['site-logo-mobile', 'img-fluid']  ",
+        "link": "https://bast.ru/",
+        "score": 20
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/apple-logo-white.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://apps.apple.com/us/developer/%D0%B1%D0%B0%D1%81%D1%82%D0%B8%D0%BE%D0%BD/id1169050232",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/rustore-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://www.rustore.ru/catalog/developer/408658b0",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/google-play-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://play.google.com/store/apps/dev?id=4838353843407887314&hl=ru",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/apple-logo-white.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://apps.apple.com/us/developer/%D0%B1%D0%B0%D1%81%D1%82%D0%B8%D0%BE%D0%BD/id1169050232",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/rustore-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://www.rustore.ru/catalog/developer/408658b0",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/google-play-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://play.google.com/store/apps/dev?id=4838353843407887314&hl=ru",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/logos/bastion-logo-white.svg",
+        "label": "Бастион  ['footer-site-logo']  ",
+        "link": "https://bast.ru/",
+        "score": 16
+      }
+    ]
+  },
+  "https://polytron-pipe.ru/": {
+    "brand": "POLITRON",
+    "source": "https://polytron-pipe.ru/",
+    "final_url": "https://polytron-pipe.ru/",
+    "title": "ПОЛИТРОН | канализационные трубы производства РФ",
+    "cache_file": "1c1b131e5c5abb00.html",
+    "candidates": [
+      {
+        "url": "https://polytron-pipe.ru/wp-content/uploads/logo_gray.svg",
+        "label": "  ['nav-brand-img'] ['nav__brand-wrapper', 'w-clearfix'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://polytron-pipe.ru/wp-content/uploads/logo_gray.svg",
+        "label": "  ['nav-brand-img'] ['nav__brand-wrapper', 'w-clearfix'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://polytron-pipe.ru/wp-content/uploads/pascal_trade_et_id_logo_bw.svg",
+        "label": "  ['footer-org-img'] ['footer-org-link', 'w-inline-block'] ",
+        "link": "https://pascal-trade.ru/",
+        "score": 16
+      },
+      {
+        "url": "https://polytron-pipe.ru/wp-content/uploads/logo_gray.svg",
+        "label": "  ['footer-brand-img'] ['footer__brand-wrapper'] ",
+        "link": "",
+        "score": 16
+      }
+    ]
+  },
+  "https://www.teplograd.ru/brands/fusitek/": {
+    "brand": "FUSITEK",
+    "source": "https://www.teplograd.ru/brands/fusitek/",
+    "final_url": "https://www.teplograd.ru/brands/fusitek/",
+    "title": "Fusitek - полипропиленовые трубы и фитинги отечественного производителя",
+    "cache_file": "2171c3d3126997df.html",
+    "candidates": [
+      {
+        "url": "https://www.teplograd.ru/upload/resize_cache/iblock/bae/120_120_2/baedb375f8602a98f719a0062188e285.jpg",
+        "label": "Полиэтиленовые трубы Fusitek Полиэтиленовые трубы Fusitek ['lazy'] ['thumb'] ",
+        "link": "https://www.teplograd.ru/catalog/sshityj_polijetilen/fusitek",
+        "score": 8
+      },
+      {
+        "url": "https://www.teplograd.ru/upload/resize_cache/iblock/3c1/120_120_2/3c12a0bbef0a5e6e7b3e35a8f237df3c.jpg",
+        "label": "Полипропиленовые трубы Fusitek Полипропиленовые трубы Fusitek ['lazy'] ['thumb'] ",
+        "link": "https://www.teplograd.ru/catalog/polipropilenovye_truby/fusitek",
+        "score": 8
+      },
+      {
+        "url": "https://www.teplograd.ru/upload/iblock/87d/87de2f780e0c049325937baf5317bbd0.jpg",
+        "label": "Полипропиленовые фитинги Fusitek Полипропиленовые фитинги Fusitek ['lazy'] ['thumb'] ",
+        "link": "https://www.teplograd.ru/catalog/polipropilenovye_fitingi/fusitek",
+        "score": 8
+      },
+      {
+        "url": "https://www.teplograd.ru/upload/iblock/6a2/6a25dd50cf0cdbfe0119b6fcb24621d1.jpg",
+        "label": "Fusitek Fusitek ['img-responsive', 'lazy'] ['fancy'] ",
+        "link": "https://www.teplograd.ru/upload/iblock/6a2/6a25dd50cf0cdbfe0119b6fcb24621d1.jpg",
+        "score": 8
+      }
+    ]
+  },
+  "https://onlinethermo.ru/brands/99/": {
+    "brand": "FUSITEK",
+    "source": "https://onlinethermo.ru/brands/99/",
+    "final_url": "https://onlinethermo.ru/brands/99/",
+    "title": "Продукция Fusitek в интернет-магазине OnlineThermo",
+    "cache_file": "6ca0ecfcf90517a0.html",
+    "candidates": [
+      {
+        "url": "https://onlinethermo.ru/upload/iblock/0d2/s3cdyam2q73tgc5i1sm11fbb43b2gnbi.png",
+        "label": "Fusitek Fusitek ['img-responsive', 'outer-rounded-x'] ['fancybox', 'flexbox'] ",
+        "link": "https://onlinethermo.ru/upload/iblock/0d2/s3cdyam2q73tgc5i1sm11fbb43b2gnbi.png",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/0d2/112_48_0/s3cdyam2q73tgc5i1sm11fbb43b2gnbi.png",
+        "label": "Fusitek Fusitek ['lazyload'] ['partner-detail__image', 'image-rounded-x', 'flexbox', 'flexbox--justify-center', 'm', 'm--40'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00401 SDR7.4 20 мм, армированная стекловолокном, для гвс, хвс и отопления  Трубы ППР Fusitek FT00401 FT004 ['lazyload', 'img-responsive', 'js-replace-img'] ['section-",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/690/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00401 SDR7.4 20 мм, армированная стекловолокном, для гвс, хвс и отопления  Трубы ППР Fusitek FT00401 FT004 ['lazyload', 'img-responsive', 'js-replace-img'] ['section-",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/690/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00402 SDR7.4 25 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00402 SDR7.4 25 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/691/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00402 SDR7.4 25 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00402 SDR7.4 25 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/691/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00403 SDR7.4 32 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00403 SDR7.4 32 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/692/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00403 SDR7.4 32 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00403 SDR7.4 32 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/692/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00404 SDR7.4 40 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00404 SDR7.4 40 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/693/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00404 SDR7.4 40 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00404 SDR7.4 40 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/693/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00405 SDR7.4 50 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00405 SDR7.4 50 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/694/",
+        "score": 8
+      },
+      {
+        "url": "https://onlinethermo.ru/upload/resize_cache/iblock/e90/500_500_140cd750bba9870f18aada2478b24840a/z3cxkf92x3gv04hwbs5iqz3f8givkfl1.jpg",
+        "label": "Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00405 SDR7.4 50 мм, армированная стекловолокном, для гвс, хвс и отопления  Труба полипропиленовая PPR/PPR+GF/PPR Fusitek Faser FT00405 SDR7.4 50 мм, армированная стек",
+        "link": "https://onlinethermo.ru/catalog/truby-i-fitingi/polipropilenovye-truby-i-fitingi/truby/694/",
+        "score": 8
+      }
+    ]
+  },
+  "https://valfex.uz/?product_brand=grundfos": {
+    "brand": "GRUNDFOS",
+    "source": "https://valfex.uz/?product_brand=grundfos",
+    "final_url": "https://valfex.uz/%D0%B1%D1%80%D0%B5%D0%BD%D0%B4/grundfos/",
+    "title": "Насосы GRUNDFOS — каталог и цены в Ташкенте",
+    "cache_file": "7a1b65c08e4e5298.html",
+    "candidates": [
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-UPS-—-фото-насоса.jpg",
+        "label": "Grundfos UPS — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-ups-12-60-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-UP15-—-фото-насоса.jpg",
+        "label": "Grundfos UP15 — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-up-15-14-b-pm-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-UPS-—-фото-насоса.jpg",
+        "label": "Grundfos UPS — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-ups-25-40-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-ALPHA2-—-фото-насоса.jpg",
+        "label": "Grundfos ALPHA2 — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-alpha2-25-60-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-ALPHA2-GO-—-фото-насоса.jpg",
+        "label": "Циркуляционный насос Grundfos ALPHA2 GO — вид спереди  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-alpha2-go-25-60-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-UPS-—-фото-насоса.jpg",
+        "label": "Grundfos UPS — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-ups-25-60-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-UPS-—-фото-насоса.jpg",
+        "label": "Grundfos UPS — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-ups-25-70-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-ALPHA2-GO-—-фото-насоса.jpg",
+        "label": "Циркуляционный насос Grundfos ALPHA2 GO — вид спереди  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-alpha2-go-25-75-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-ALPHA2-—-фото-насоса.jpg",
+        "label": "Grundfos ALPHA2 — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-alpha2-25-80-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-UPS-—-фото-насоса.jpg",
+        "label": "Grundfos UPS — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-ups-25-80-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-MAGNA3-—-фото-насоса.jpg",
+        "label": "Grundfos MAGNA3 — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-magna3-32-60-cirkulyacionnyj-nasos/",
+        "score": 8
+      },
+      {
+        "url": "https://valfex.uz/wp-content/uploads/2026/10/Grundfos-UPS-—-фото-насоса.jpg",
+        "label": "Grundfos UPS — насос, универсальное изображение серии  ['attachment-large', 'size-large']  ",
+        "link": "https://valfex.uz/product/grundfos-ups-32-70-cirkulyacionnyj-nasos/",
+        "score": 8
+      }
+    ]
+  },
+  "https://teservice.uz/": {
+    "brand": "WOLFTERM",
+    "source": "https://teservice.uz/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:997)>"
+  },
+  "https://xn--h1aai0ad.xn--p1ai/": {
+    "brand": "TILIT",
+    "source": "https://xn--h1aai0ad.xn--p1ai/",
+    "final_url": "https://xn--h1aai0ad.xn--p1ai/",
+    "title": "ТИЛИТ - теплоизоляция из вспененного полиэтилена",
+    "cache_file": "ce766706777e1fa9.html",
+    "candidates": [
+      {
+        "url": "https://xn--h1aai0ad.xn--p1ai/wp-content/uploads/2018/07/logo1.png",
+        "label": "    ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://xn--h1aai0ad.xn--p1ai/wp-content/uploads/2018/07/logo1.png",
+        "label": "  ['lazyload'] ['col', 'contacts__logo'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://xn--h1aai0ad.xn--p1ai/wp-content/themes/lit/images/header.jpg",
+        "label": "  ['header__bg'] ['container'] ",
+        "link": "",
+        "score": 5
+      }
+    ]
+  },
+  "https://www.besterm.net/": {
+    "brand": "BESTERM",
+    "source": "https://www.besterm.net/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.besterm.net'. (_ssl.c:997)>"
+  },
+  "https://iconlogovector.com/logo/ridgid": {
+    "brand": "RIDGID",
+    "source": "https://iconlogovector.com/logo/ridgid",
+    "final_url": "https://iconlogovector.com/logo/ridgid",
+    "title": "RIDGID Logo PNG,  Vector (AI, EPS, CDR, PDF, SVG) - iconLogoVector",
+    "cache_file": "0359c04a685fc256.html",
+    "candidates": [
+      {
+        "url": "https://iconlogovector.com/uploads/images/2024/10/lg-671c381d53eb8-RIDGID.webp",
+        "label": "RIDGID Logo PNG,  Vector (AI, EPS, CDR, PDF, SVG)  ['img-fluid']  primaryImage",
+        "link": "https://iconlogovector.com/uploads/images/2024/10/lg-671c381d53eb8-RIDGID.webp",
+        "score": 24
+      },
+      {
+        "url": "https://iconlogovector.com/theme/default/img/logo-lg.svg",
+        "label": "Logo   ['auth-logo-dark', 'logo-dark'] ",
+        "link": "https://iconlogovector.com/",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2026/12/sm-6b246a51ea352-National-Center-for-State-Cour.webp",
+        "label": "National Center for State Courts logo    ",
+        "link": "https://iconlogovector.com/logo/national-center-for-state-courts",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2026/12/sm-6b24f1bdd7790-Ideogram.webp",
+        "label": "Ideogram logo    ",
+        "link": "https://iconlogovector.com/logo/ideogram",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2026/12/sm-6b23b3ff111a9-iCivics.webp",
+        "label": "iCivics logo    ",
+        "link": "https://iconlogovector.com/logo/icivics",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2026/12/sm-6b23b2144a5b7-Rockefeller-Brothers-Fund.webp",
+        "label": "Rockefeller Brothers Fund logo    ",
+        "link": "https://iconlogovector.com/logo/rockefeller-brothers-fund",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2026/12/sm-6b23ae2231e81-Democratic-Party.webp",
+        "label": "Democratic Party (United States) logo    ",
+        "link": "https://iconlogovector.com/logo/democratic-party-united-states",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2026/12/sm-6b231da99517d-Chartered-Governance-Institute.webp",
+        "label": "Chartered Governance Institute (CGI) logo    ",
+        "link": "https://iconlogovector.com/logo/chartered-governance-institute-cgi",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2026/09/sm-6aa1e8f186476-GNOME.webp",
+        "label": "GNOME logo    ",
+        "link": "https://iconlogovector.com/logo/gnome",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2024/09/sm-66d4e01a38813-Snapseed-Photo-Editor.webp",
+        "label": "Snapseed (Photo Editor) Logo    ",
+        "link": "https://iconlogovector.com/logo/snapseed-photo-editor",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2025/10/sm-68eaf4eb52a49-Spreetail.webp",
+        "label": "Spreetail logo    ",
+        "link": "https://iconlogovector.com/logo/spreetail",
+        "score": 16
+      },
+      {
+        "url": "https://iconlogovector.com/uploads/images/2024/10/sm-6703893fea69a-Customer-io.webp",
+        "label": "Customer.io Logo PNG,  Vector (AI, EPS, CDR, PDF, SVG)    ",
+        "link": "https://iconlogovector.com/logo/customer-io",
+        "score": 16
+      }
+    ]
+  },
+  "https://energoflex.ru/": {
+    "brand": "ENERGOFLEX",
+    "source": "https://energoflex.ru/",
+    "final_url": "https://rols-isomarket.ru/",
+    "title": "ROLS ISOMARKET - лидер рынка и эксперт в технической теплоизоляции. Energomax<sup class=\"reg\">®</sup> (Энергомакс), Energoflex&amp;reg; (Энергофлекс), Energopack<sup class=\"reg\">®</sup> (Энергопак), Energofloor<sup class=\"reg\">®</sup> (Энергофлор)",
+    "cache_file": "18fff7149b062518.html",
+    "candidates": []
+  },
+  "https://www.armacell.com/en-GB/afarmaflex": {
+    "brand": "ARMAFLEX",
+    "source": "https://www.armacell.com/en-GB/afarmaflex",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.misot-flex.kz/": {
+    "brand": "MISOTFLEX",
+    "source": "https://www.misot-flex.kz/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "https://dveen-spb.ru/dvin1": {
+    "brand": "ДВИН",
+    "source": "https://dveen-spb.ru/dvin1",
+    "final_url": "https://dveen-spb.ru/dvin1",
+    "title": "ДВИН",
+    "cache_file": "aa77b879b1d1c303.html",
+    "candidates": [
+      {
+        "url": "https://dveen-spb.ru/image/catalog/logotipi/logo_dveen_gr_bl5.jpg",
+        "label": "Полотенцесушители Двин в Санкт-Петербурге от производителя Полотенцесушители Двин в Санкт-Петербурге от производителя  ['header__logo'] ",
+        "link": "https://dveen-spb.ru/",
+        "score": 33
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/xjxi2Bfyxaw.jpg-223.jpg-228-auto_width_250-2-auto_width_250.jpg",
+        "label": "Купить полотенцесушитель ДВИН в Санкт-Петербурге стало еще проще.   ['home-text__img'] ",
+        "link": "",
+        "score": 28
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/PromoBlok/DSC_0457-2-auto_width_700.jpg",
+        "label": "  ['src-img'] ['main-slider__img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/bannerplaza_gold-22-auto_width_700.jpg",
+        "label": "Квадратный профиль  ['src-img'] ['main-slider__img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/PlazaBlel2-auto_width_700.jpg",
+        "label": "Серия Plaza  ['src-img'] ['main-slider__img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/DSC_1322.jpg223BR.jpgGLAV-auto_width_700.jpg",
+        "label": "Классические полотенцесушители Bubble   ['src-img'] ['main-slider__img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/Foto1-auto_width_700.jpg",
+        "label": "Стиль барокко  ['src-img'] ['main-slider__img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/Foto2-auto_width_700.jpg",
+        "label": "Модель Q BRAID  ['src-img'] ['main-slider__img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/vod1-auto_width_700.jpg",
+        "label": "  ['src-img'] ['main-slider__img'] ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/nikel2-800x494.jpg",
+        "label": "111    ",
+        "link": "https://dveen-spb.ru/vod-dven",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/PromoBlok/banerbubble2400300-400x300.jpg",
+        "label": "Классический бронзовый полотенцесушитель    ",
+        "link": "https://dveen-spb.ru/search?search=Bubble",
+        "score": 20
+      },
+      {
+        "url": "https://dveen-spb.ru/image/cache/catalog/logotipi/PromoBlok/baner400300fe2-400x300.jpg",
+        "label": "Черный полотенцесушитель с полочкой    ",
+        "link": "https://dveen-spb.ru/vod-dven/model-e-vod/chernyj-vodyanoj-polotencesushitel-s-polochkoj-dvin-fe",
+        "score": 20
+      }
+    ]
+  },
+  "https://www.far.eu/": {
+    "brand": "FAR",
+    "source": "https://www.far.eu/",
+    "final_url": "https://far.eu/",
+    "title": "FAR Rubinetterie S.p.A.",
+    "cache_file": "23359770e9586452.html",
+    "candidates": [
+      {
+        "url": "https://far.eu/img_menu/logo_far.png",
+        "label": "FAR    ",
+        "link": "https://far.eu/index.php",
+        "score": 28
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/25 Angel mobile ITA.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item', 'active'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/30 Far Multifar ITA Q.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/40 FAR-beauty ita.gif",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/50 Far POCKET FAR italiano Q.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/60 Far PRESSFAR italiano Q.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/70 Far MISCELATORI italiano Q.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/80 Far Compact italiano Q.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_mobile/it/90 TOPFAR mobile ITA.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_desktop/it/25 Banner Angel ITA.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item', 'active'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_desktop/it/30 Multifar.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      },
+      {
+        "url": "https://far.eu/_download_far/banner/banner_desktop/it/40 Far POCKET italiano.jpg",
+        "label": "...  ['d-block', 'w-100'] ['carousel-item'] ",
+        "link": "",
+        "score": 8
+      }
+    ]
+  },
+  "https://bast.ru/news/rebrending": {
+    "brand": "SKAT",
+    "source": "https://bast.ru/news/rebrending",
+    "final_url": "https://bast.ru/news/rebrending",
+    "title": "Ребрендинг компании «Бастион» и торговой марки SKAT",
+    "cache_file": "5972ff4b2e223345.html",
+    "candidates": [
+      {
+        "url": "https://bast.ru/img/logos/bastion-logo.svg",
+        "label": "Бастион  ['site-logo', 'img-fluid']  ",
+        "link": "https://bast.ru/",
+        "score": 20
+      },
+      {
+        "url": "https://bast.ru/img/logos/bast-mobile-logo.svg",
+        "label": "Бастион  ['site-logo-mobile', 'img-fluid']  ",
+        "link": "https://bast.ru/",
+        "score": 20
+      },
+      {
+        "url": "https://bastru-media.storage.yandexcloud.net/media/logo_rebrending_5941e9686f.png",
+        "label": "    ",
+        "link": "",
+        "score": 20
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/apple-logo-white.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://apps.apple.com/us/developer/%D0%B1%D0%B0%D1%81%D1%82%D0%B8%D0%BE%D0%BD/id1169050232",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/rustore-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://www.rustore.ru/catalog/developer/408658b0",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/google-play-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://play.google.com/store/apps/dev?id=4838353843407887314&hl=ru",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/apple-logo-white.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://apps.apple.com/us/developer/%D0%B1%D0%B0%D1%81%D1%82%D0%B8%D0%BE%D0%BD/id1169050232",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/rustore-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://www.rustore.ru/catalog/developer/408658b0",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/mobile-apps-widget/google-play-logo.svg",
+        "label": "  ['widget-img', 'img-fluid'] ['app-icon-link'] ",
+        "link": "https://play.google.com/store/apps/dev?id=4838353843407887314&hl=ru",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/img/logos/bastion-logo-white.svg",
+        "label": "Бастион  ['footer-site-logo']  ",
+        "link": "https://bast.ru/",
+        "score": 16
+      },
+      {
+        "url": "https://bast.ru/_next/image?url=https%3A%2F%2Fbastru-media.storage.yandexcloud.net%2Fmedia%2FBanner_SNMP_moduli_SKAT_NM_vneseny_v_reestr_Minpromtorga_1755x338_1_cca1bd5d57.jpg&w=3840&q=100",
+        "label": "SKAT в МПТ  ['d-block', 'img-fluid']  ",
+        "link": "https://bast.ru/articles/kompleksnye-resheniya-skat",
+        "score": 8
+      },
+      {
+        "url": "https://bast.ru/_next/image?url=https%3A%2F%2Fbastru-media.storage.yandexcloud.net%2Fmedia%2FZadacha_RM_17309_Banner_na_sajt_SKAT_ST_S_P_i_SKAT_ST_S_L_2_64dec0d80f.jpg&w=3840&q=100",
+        "label": "04 Стабилизаторы SKAT ST S-P и SKAT ST S-L  ['d-block', 'img-fluid']  ",
+        "link": "https://bast.ru/products/stabilizers/stabilizatory-napryazheniya-bolee-10-000-va#stabilizatory-napryazheniya-skat-st-s-p",
+        "score": 8
+      }
+    ]
+  }
+}

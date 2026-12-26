@@ -1,0 +1,1 @@
+V34: 15 new references; 9 direct type-example links, 6 reference-only, 13 excluded candidates. 555 direct URLs; 939 references without images; 2293 unmapped. No image bytes downloaded (DNS unavailable). Old matches retained.

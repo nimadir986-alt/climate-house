@@ -1,0 +1,2 @@
+V104: 3787 products; 956 local assignments; 1303 remote-only; 1528 without image URL. 13 product-level review records, 4 supplier leads, 293 products queued for future supplier comparison (not verified). New approved images and direct image links: 0. Network DNS lookup failed; product page and PDF image extraction not completed. Previous product data, images and photo metadata unchanged.
+Open catalog_review_v104.html.

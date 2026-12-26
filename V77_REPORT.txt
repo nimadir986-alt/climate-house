@@ -1,0 +1,1 @@
+V77: 3787 products, 948 local photos preserved, 10 new same-brand type examples, 2 image URLs (one reused from earlier version), 949 remote-only, 1890 without image. 8 review candidates. Exact image model not verified. DNS failure on direct download. No new local photos. CAPA, VIMA and CLIMATE HOUSE not assigned.

@@ -1,0 +1,1 @@
+V68: 3787 products; 948 local photos unchanged; 6 new remote assignments (1 base model match with variant unverified, 5 examples including 2 different Electrolux series and 1 retailer user photo); 6 distinct URLs. Remote only: 856; missing URL: 1983. Four review candidates. DNS resolution failed for download; remote load unverified. No cross-brand substitutions.

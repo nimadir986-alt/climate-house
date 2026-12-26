@@ -1,0 +1,5 @@
+V59: 3787 products. 948 embedded local photos (unchanged).
+New remote image URL candidates: 5 ZONT exact-article listings, 4 small thumbnails and 1 named photo download. No binary or visual verification: DNS failed in the working environment.
+Remote-only assignments: 741 (includes unverified candidates).
+Neither local photo nor remote URL: 2098.
+No new local images. Original products, local images and other source records preserved. No prices imported.

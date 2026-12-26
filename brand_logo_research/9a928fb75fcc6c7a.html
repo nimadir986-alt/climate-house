@@ -1,0 +1,734 @@
+
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="google-site-verification" content="8-4NcWpRQ4_eGR638uzyD-Ekeq_GLG_M66oUUp2b3vA" />
+    <link rel="apple-touch-icon" sizes="57x57" href="/Content/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="/Content/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/Content/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="/Content/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/Content/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="/Content/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="/Content/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="/Content/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/Content/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/Content/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Content/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/Content/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Content/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/Content/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="/Content/favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+        <title>Homepage - Ecostar</title>
+    <link rel="preconnect" href="https://use.typekit.net">
+    <link rel="stylesheet" href="https://use.typekit.net/zdj3hpb.css">
+    <link href="/Content/css/main?v=dFvtt3YtQLmkDPDIw7sqInzAWILN8jUnlaoMpcm0VWs1" rel="stylesheet"/>
+
+
+    
+    <link rel="preload" href="/Content/videos/promo-video.mp4" as="video" type="video/mp4">
+    <link rel="stylesheet" href="/Content/css/aos.css">
+    <link rel="stylesheet" href="/Content/css/homepage.min.css?v=1.4">
+
+    <style type="text/css">
+
+        .modal-gri {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgb(0,0,0);
+            background-color: rgba(0,0,0,0.7);
+        }
+
+
+            .modal-gri video {
+                width: 100%;
+                max-width: 660px;
+            }
+
+
+        @-webkit-keyframes zoom {
+            from {
+                -webkit-transform: scale(0)
+            }
+
+            to {
+                -webkit-transform: scale(1)
+            }
+        }
+
+        @keyframes zoom {
+            from {
+                transform: scale(0)
+            }
+
+            to {
+                transform: scale(1)
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            transition: 0.3s;
+            font-weight: 300;
+        }
+
+            .modal-close:hover,
+            .modal-close:focus {
+                color: #bbb;
+                text-decoration: none;
+                cursor: pointer;
+            }
+
+        @media screen and (max-width: 768px) {
+            .modal-close {
+                top: 62px;
+                right: 21px;
+            }
+        }
+    </style>
+
+    <link href="/Content/css/w3.min.css" rel="stylesheet" />
+    <style>
+        .mySlides {
+            display: none;
+        }
+    </style>
+
+
+    <!-- End Google Tag Manager -->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-1005362752"></script>
+    <script>
+        window.dataLayer = window.dataLayer || []; function gtag() {
+            dataLayer.push(arguments);
+        } gtag('js', new Date());
+        gtag('config', 'AW-1005362752');
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-542DJFX');</script>
+</head>
+<body>
+
+    
+
+<nav class="navbar navbar--home">
+    <div class="container-fluid navbar__container">
+        <div class="navbar__header">
+            <div class="navbar__logo">
+                <a href="/en">
+                    <img class="navbar__logo-light" src="/Content/images/ecostar-logo-light.png" srcset="/Content/images/ecostar-logo-light@2x.png 2x" alt="Ecostar" />
+                    <img class="navbar__logo-dark" src="/Content/images/ecostar-logo-dark.png" srcset="/Content/images/ecostar-logo-dark@2x.png 2x" alt="Ecostar" />
+                </a>
+                <span class="navbar__logo-seperator"></span>
+                <a href="#">
+                    <img class="navbar__logo-light" src="/Content/images/ecodense-logo-light.png" srcset="/Content/images/ecodense-logo-light@2x.png 2x" alt="Ecostar" />
+                    <img class="navbar__logo-dark" src="/Content/images/ecodense-logo-dark.png" srcset="/Content/images/ecodense-logo-dark@2x.png 2x" alt="Ecostar" />
+                </a>
+            </div>
+            <div class="nav-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="navbar__collapse">
+            <ul class="navbar-nav">
+                    <li class="navbar-nav__item navbar-nav__item--dropdown">
+                        <a class="navbar-nav__link navbar-nav__link--dropdown" href="#">Corporate</a>
+                            <ul class="navbar-nav__dropdown ">
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link " href="#">About Us</a>
+                                            <ul class="subnav">
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/about-us/company-profile">Company Profile</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/about-us/background">Background</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/about-us/mission-vision">Mission &amp; Vision</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/about-us/our-principles-and-values">Our Principles And Values</a></li>
+                                            </ul>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link " href="#">Quality Management Systems</a>
+                                            <ul class="subnav">
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/quality-management-systems/quality-policy">Quality Policy</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/quality-management-systems/certificates">Certificates</a></li>
+                                            </ul>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link " href="#">Career</a>
+                                            <ul class="subnav">
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/career/our-human-resources-policy">Our Human Resources Policy</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/career/application">Application</a></li>
+                                            </ul>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link " href="#">Media</a>
+                                            <ul class="subnav">
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/media/events">Events</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/media/news">News</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/media/classifieds"> Classifieds</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/media/videos">Videos</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/media/gallery">Gallery</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/corporate/media/corporate-identity">Corporate identity</a></li>
+                                            </ul>
+                                    </li>
+                            </ul>
+                    </li>
+                    <li class="navbar-nav__item navbar-nav__item--dropdown">
+                        <a class="navbar-nav__link navbar-nav__link--dropdown" href="#">Products</a>
+                            <ul class="navbar-nav__dropdown navbar-nav__dropdown--two-col">
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link " href="#">Ecostar</a>
+                                            <ul class="subnav">
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/monoblock-burners">Monoblock Burners</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/industrial-burners/process">Process Burners</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/industrial-burners/industry">Industry Burners</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/industrial-burners/hot-air-generators">Direct - Indirect Type Hot Air Generator </a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/industrial-burners/burner-system-equipment">Burner System Equipment</a></li>
+                                            </ul>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link " href="#">Ecodense</a>
+                                            <ul class="subnav">
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/condensing-boilers/wall-type-condensing-boilers">Wall Type Condensing Boilers</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/condensing-boilers/floor-type-condensing-boilers">Floor Type Condensing Boilers</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/condensing-boilers/heat-pump">Heat Pump</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/condensing-boilers/boiler">Water Storage Tank</a></li>
+                                                    <li class="subnav__item"><a class="subnav__link" href="/en/products/condensing-boilers/optional-accessories"> Optional Accessories</a></li>
+                                            </ul>
+                                    </li>
+                            </ul>
+                    </li>
+                    <li class="navbar-nav__item navbar-nav__item--dropdown">
+                        <a class="navbar-nav__link navbar-nav__link--dropdown" href="#">After-Sales Services</a>
+                            <ul class="navbar-nav__dropdown ">
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/service-commissioning-request"> Service Commissioning Request</a>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/service-failure-complaint-notification">Service Failure/Complaint Notification</a>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/call-center"> Call Center</a>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/we-are-listening-to-you">We Are Listening To You</a>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/warranty-conditions">Warranty Conditions</a>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/maintenance-services">Maintenance Services</a>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/authorized-services-stations">Authorized Service Stations</a>
+                                    </li>
+                                    <li class="navbar-nav__dropdown-item">
+                                        <a class="navbar-nav__dropdown-link navbar-nav__dropdown-link--single" href="/en/after-sales-services/authorized-service-application-form"> Authorized Service Application Form</a>
+                                    </li>
+                            </ul>
+                    </li>
+                    <li class="navbar-nav__item ">
+                        <a class="navbar-nav__link " href="/en/corporate/media/ecoblog">EcoBlog</a>
+                    </li>
+                    <li class="navbar-nav__item ">
+                        <a class="navbar-nav__link " href="/en/contact">Contact</a>
+                    </li>
+            </ul>
+            <ul class="search-menu">
+                <li class="search-menu__item search-menu__item--search"><a class="search-menu__link search-menu__link--search-btn" href="#"><i class="icon-search"></i></a></li>
+                <li class="search-menu__item navbar-nav__item--dropdown">
+                    <a class="search-menu__link navbar-nav__link--dropdown" href="#">Follow Us <span class="icon-caret-down"></span></a>
+                    <ul class="navbar-nav__dropdown navbar-nav__dropdown--alt">
+                        <li class="navbar-nav__dropdown-item"><a class="navbar-nav__dropdown-link" href="https://www.linkedin.com/company/ecostarecodense/" target="_blank"><span class="icon-linkedin"></span> Linkedin</a></li>
+                        <li class="navbar-nav__dropdown-item"><a class="navbar-nav__dropdown-link" href="https://www.instagram.com/ecostarecodense/" target="_blank"><span class="icon-instagram"></span> Instagram</a></li>
+                        <li class="navbar-nav__dropdown-item"><a class="navbar-nav__dropdown-link" href="https://www.facebook.com/ecostarecodense/" target="_blank"><span class="icon-facebook"></span> Facebook</a></li>
+                        <li class="navbar-nav__dropdown-item"><a class="navbar-nav__dropdown-link" href="https://www.youtube.com/channel/UCQdeluajkwcs4FreYsPSONg" target="_blank"><span class="icon-youtube"></span> Youtube</a></li>
+                    </ul>
+                </li>
+                    <li class="search-menu__item navbar-nav__item--dropdown">
+                        <a class="search-menu__link navbar-nav__link--dropdown" href="#"><img src="/Content/images/flags/en.svg" alt="English" /> <span class="icon-caret-down"></span></a>
+                        <ul class="navbar-nav__dropdown navbar-nav__dropdown--alt">
+                            <li class="navbar-nav__dropdown-item"><a class="navbar-nav__dropdown-link" href="/ru"><img src="/Content/images/flags/ru.svg" alt="Russian" /></a></li>
+                            <li class="navbar-nav__dropdown-item"><a class="navbar-nav__dropdown-link" href="/"><img src="/Content/images/flags/tr.svg" alt="Turkish" /></a></li>
+                        </ul>
+                    </li>
+
+            </ul>
+            <div class="search-bar search-bar--home">
+                <div class="container">
+                    <form class="search-bar__form" method="get" action="/en/search-results">
+                        <input type="search" placeholder="Please enter search keywords" name="q" />
+                        <button type="submit" class="btn btn-default">Search</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+
+    
+
+
+
+<div class="promo">
+                <a href="/en/corporate/about-us/company-profile" class="promo__item" style="background-image:url(/content/images/uploads/originals/promo-1,2305.jpg)">
+                    <video autoplay="" muted="" loop="" id="promoVideo">
+                        <source src="/Content/videos/promo-video.mp4" type="video/mp4">
+                    </video>
+                    <div class="container promo__container">
+                        <div class="promo__item-content">
+                            <h1 class="promo__title">
+                                <span>ENERGIZING THE WORLD</span> <br />WITH OUR FLAME
+                            </h1>
+                        </div>
+                    </div>
+                </a>
+                <a href="/en/products/condensing-boilers" class="promo__item" style="background-image:url(/content/images/uploads/originals/banner-2-2,2306.jpg)">
+                    <div class="container promo__container">
+                        <div class="promo__item-content">
+                            <h1 class="promo__title">
+                                <span>THE RIGHT PRODUCT</span><br /> THE PERFECT EXPERIENCE
+                            </h1>
+                        </div>
+                    </div>
+                </a>
+                <a href="/en/corporate/about-us/background" class="promo__item" style="background-image:url(/content/images/uploads/originals/banner-3,2307.jpg)">
+                    <div class="container promo__container">
+                        <div class="promo__item-content">
+                            <h1 class="promo__title">
+                                EXPORT TO MORE THAN 50 COUNTRIES<br /> <span>WITH OVER HALF A CENTURY EXPERIENCE</span>
+                            </h1>
+                        </div>
+                    </div>
+                </a>
+                <a href="/en/products/project-commitment" class="promo__item" style="background-image:url(/content/images/uploads/originals/banner-4-2,2308.jpg)">
+                    <div class="container promo__container">
+                        <div class="promo__item-content">
+                            <h1 class="promo__title">
+                                INNOVATIVE SOLUTIONS<br /><span>FOR YOUR PROJECTS</span>
+                            </h1>
+                        </div>
+                    </div>
+                </a>
+
+    <!--<a href="/en/corporate/about-us/company-profile" class="promo__item" style="background-image:url(/Content/images/promo-1.jpg)">
+        <video autoplay="" muted="" loop="" id="promoVideo">
+            <source src="/Content/videos/promo-video.mp4" type="video/mp4">
+        </video>
+        <div class="container promo__container">
+            <div class="promo__item-content">
+                <h1 class="promo__title"><span>ENERGIZING THE WORLD</span> <br />WITH OUR FLAME</h1>-->
+    
+    <!--</div>
+        </div>
+    </a>
+    <a href="/en/products/condensing-boilers" class="promo__item" style="background-image:url(/Content/images/banners/banner-2-2.jpg)">
+        <div class="container promo__container">
+            <div class="promo__item-content">
+                <h1 class="promo__title">
+                    <span>THE RIGHT PRODUCT</span><br />
+                    THE PERFECT EXPERIENCE
+                </h1>
+            </div>
+        </div>
+    </a>
+    <a href="/en/corporate/about-us/background" class="promo__item" style="background-image:url(/Content/images/banners/banner-3.jpg)">
+        <div class="container promo__container">
+            <div class="promo__item-content">
+                <h1 class="promo__title">
+                    EXPORT TO MORE THAN 50 COUNTRIES<br />
+                    <span>WITH OVER HALF A CENTURY EXPERIENCE</span>
+                </h1>
+            </div>
+        </div>
+    </a>
+    <a href="/en/products/project-commitment" class="promo__item" style="background-image:url(/Content/images/banners/banner-4-2.jpg)">
+        <div class="container promo__container">
+            <div class="promo__item-content">
+                <h1 class="promo__title">INNOVATIVE SOLUTIONS<br /><span>FOR YOUR PROJECTS</span></h1>
+            </div>
+        </div>
+    </a>-->
+</div>
+<a class="get-offer hidden-xs" href="/en/proposal-form">
+    <span class="icon-hand-shake"></span>
+    <p class="get-offer__title">
+        Fill in the form and we will send you the most suitable offer.
+    </p>
+    <span class="btn btn-default">Inquire</span>
+</a>
+<div class="promo-nav">
+    <div class="container promo-nav__container">
+        <div class="promo-nav__arrows"></div>
+        <div class="promo-nav__dots"></div>
+    </div>
+</div>
+<section class="product-categories">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-6">
+                <a href="/en/products/monoblock-burners" class="product-categories__item" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">
+                    <img src="/Content/images/product-categories/monoblok-brulorler.png" srcset="/Content/images/product-categories/monoblok-brulorler@2x.png 2x" alt="Monoblok Brülörler" />
+                    <h3 class="product-categories__title">
+                        MONOBLOCK<br />
+                        BURNERS
+                    </h3>
+                    
+                    <span class="btn btn-primary">View Products</span>
+                </a>
+            </div>
+            <div class="col-md-3 col-6">
+                <a href="/en/products/industrial-burners" class="product-categories__item" data-aos="fade-up" data-aos-delay="600" data-aos-duration="800">
+                    <img src="/Content/images/product-categories/endustriyel-brulorler.png" srcset="/Content/images/product-categories/endustriyel-brulorler@2x.png 2x" alt="Endüstriyel Brülörler" />
+                    <h3 class="product-categories__title">
+                        INDUSTRIAL<br />
+                        BURNERS
+                    </h3>
+                    
+                    <span class="btn btn-primary">View Products</span>
+                </a>
+            </div>
+            <div class="col-md-3 col-6">
+                <a href="/en/products/project-commitment" class="product-categories__item" data-aos="fade-up" data-aos-delay="900" data-aos-duration="800">
+                    <img src="/Content/images/product-categories/proje-taahh%c3%bct.png" srcset="/Content/images/product-categories/proje-taahhüt@2x.png 2x" alt="Proje Taahhüt" />
+                    <h3 class="product-categories__title">
+                        PROJECT<br />
+                        COMMITMENT
+                    </h3>
+                    
+                    <span class="btn btn-primary">View Products</span>
+                </a>
+            </div>
+            <div class="col-md-3 col-6">
+                <a href="/en/products/condensing-boilers" class="product-categories__item" data-aos="fade-up" data-aos-delay="1200" data-aos-duration="800">
+                    <img src="/Content/images/product-categories/ecodense-isitma-sistemleri.png" srcset="/Content/images/product-categories/ecodense-isitma-sistemleri@2x.png 2x" alt="Ecodense Isıtma Sistemleri" />
+                    <h3 class="product-categories__title">
+                        <img src="/Content/images/ecodense-logo-white.svg" alt="Ecodense" class="img-fluid" />
+                        HEATING SYSTEMS
+                    </h3>
+                    
+                    <span class="btn btn-primary">View Products</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="company" data-aos="fade-in" data-aos-duration="1000">
+    <div class="container company__container">
+        <div class="company__txt">
+            <h3 class="company__title">About Us</h3>
+            <h4 class="company__spot">
+                From 1967 to the Future...
+            </h4>
+            <p class="company__desc">
+                55 Years of Experience...<br />
+                Established in Istanbul in 1967, Termo Isı Sistemleri Ticaret ve Sanayi A.Ş. has become one of the leading companies in the heating sector today with its Ecostar and Ecodense brands.
+            </p>
+            <a href="/en/corporate/about-us/company-profile" class="company__link">Read More <span class="icon-arrow-right"></span></a>
+        </div>
+    </div>
+</section>
+<section class="support">
+    <div class="container support__container">
+        <h3 class="title-1" data-aos="fade-in">After-<span>Sales</span></h3>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="support__item" data-aos="fade-in" data-aos-duration="800">
+                    <div class="support__item-icon">
+                        <span class="icon-truck"></span>
+                    </div>
+                    <h4 class="support__item-title">Service Commissioning<br />Request</h4>
+                    <p class="support__item-desc">You can request service for the first start-up of your device by filling out the relevant form.</p>
+                    <a class="btn btn-secondary" href="/en/after-sales-services/service-commissioning-request">Complete the Form</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="support__item" data-aos="fade-in" data-aos-delay="200" data-aos-duration="800">
+                    <div class="support__item-icon">
+                        <span class="icon-warning"></span>
+                    </div>
+                    <h4 class="support__item-title">Service Failure/Complaint<br />Notification</h4>
+                    <p class="support__item-desc">By filling out the relevant form, you can report a malfunction or complaint for your devices.</p>
+                    <a class="btn btn-secondary" href="/en/after-sales-services/service-failure-complaint-notification">Complete the Form</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="support__item" data-aos="fade-in" data-aos-delay="400" data-aos-duration="800">
+                    <div class="support__item-icon">
+                        <span class="icon-service"></span>
+                    </div>
+                    <h4 class="support__item-title">Authorized<br />Services</h4>
+                    <p class="support__item-desc">Our Authorized Services provide service<br /> all around Turkey.</p>
+                    <a class="btn btn-secondary" href="/en/after-sales-services/authorized-services-stations">Service Locations</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="media">
+    <div class="container media__container">
+        <h3 class="title-1" data-aos="fade-in">Media</h3>
+        <div class="row">
+                    <div class="col-md-6">
+                        <a href="/en/corporate/media/news/ecostar-and-ecodense-took-their-place-at-boiler-summit-2026" class="media__item" data-aos="fade-in" data-aos-duration="800">
+                            <img class="media__item-img" src="/content/images/uploads/ecostar-and-ecodense-took-their-place-at-boiler-su,8944_medium.jpg" alt="Ecostar and Ecodense Took Their Place at Boiler Summit 2026" />
+                            <span class="media__item-tag">Haberler</span>
+                            <div class="media__item-content">
+                                <h4 class="media__item-title">Ecostar and Ecodense Took Their Place at Boiler Summit 2026</h4>
+                                <span class="media__item-link">Read more <span class="icon-arrow-right"></span></span>
+                            </div>
+                        </a>
+                    </div>
+
+            <div class="col-md-3">
+                <a href="/en/corporate/media/gallery" class="media__item" data-aos="fade-in" data-aos-delay="300" data-aos-duration="800">
+                    
+                    <img class="media__item-img" src="/Content/images/media/gallery-img.jpg" srcset="/Content/images/media/gallery-img@2x.jpg 2x" alt="" />
+                    <span class="media__item-tag">Gallery</span>
+                    <div class="media__item-content">
+                        
+                        <span class="media__item-link">Details <span class="icon-arrow-right"></span></span>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-3">
+                <a href="/kurumsal/medya/etkinlikler" class="media__item" data-aos="fade-in" data-aos-delay="400" data-aos-duration="800">
+                    <img class="media__item-img" src="/Content/images/media/events-img-2.jpg" srcset="/Content/images/media/events-img-2@2x.jpg 2x" alt="" />
+                    <span class="media__item-tag">Events</span>
+                    <div class="media__item-content">
+                        
+                        <span class="media__item-link">Details <span class="icon-arrow-right"></span></span>
+                    </div>
+                </a>
+            </div>
+                    <div class="col-md-3">
+                        <a href="/en/corporate/media/news/ecostar-and-ecodense-evaluated-new-business-opportunities-in-poland-within-the-scope-of-the-efsiad-b2b-business-meetings-program" class="media__item" data-aos="fade-in" data-aos-delay="500" data-aos-duration="800">
+                            <img class="media__item-img" src="/content/images/uploads/ecostar-and-ecodense-evaluated-new-business-opport,8938_medium.jpg" alt="Ecostar and Ecodense Evaluated New Business Opportunities in Poland Within the Scope of the EFSİAD B2B Business Meetings Program" />
+                            <span class="media__item-tag">News</span>
+                            <div class="media__item-content">
+                                <h4 class="media__item-title">
+                                    Ecostar and Ecodense Evaluated New Business Opportunities in Poland Within the Scope of the EFSİAD B2B Business Meetings Program
+                                </h4>
+                                <span class="media__item-link">Details <span class="icon-arrow-right"></span></span>
+                            </div>
+                        </a>
+                    </div>
+
+            <div class="col-md-3">
+                <a href="/en/corporate/media/classifieds" class="media__item" data-aos="fade-in" data-aos-delay="600" data-aos-duration="800">
+                    <img class="media__item-img" src="/Content/images/media/ads-img.jpg" srcset="/Content/images/media/ads-img@2x.jpg 2x" alt="" />
+                    <span class="media__item-tag">Classifieds</span>
+                    <div class="media__item-content">
+                        
+                        <span class="media__item-link">Details <span class="icon-arrow-right"></span></span>
+                    </div>
+                </a>
+            </div>
+                    <div class="col-md-6">
+                        <a href="/en/corporate/media/news/ecostar-and-ecodense-2024-sustainability-report-has-been-published" class="media__item" data-aos="fade-in" data-aos-duration="800">
+                            <img class="media__item-img" src="/content/images/uploads/ecostar-and-ecodense-2024-sustainability-report-ha,8942_medium.jpg" alt="Ecostar and Ecodense 2024 Sustainability Report Has Been Published" />
+                            <span class="media__item-tag">News</span>
+                            <div class="media__item-content">
+                                <h4 class="media__item-title">Ecostar and Ecodense 2024 Sustainability Report Has Been Published</h4>
+                                <span class="media__item-link">Read more <span class="icon-arrow-right"></span></span>
+                            </div>
+                        </a>
+                    </div>
+        </div>
+    </div>
+</section>
+
+<section class="catalog-bar" data-aos="fade-in" data-aos-duration="800">
+    <div class="catalog-bar__container container">
+        <h4 class="catalog-bar__title"><span>Current</span> Catalogs & Brochures</h4>
+        <img src="/Content/images/catalog-icon.png" srcset="/Content/images/catalog-icon@2x.png 2x" class="catalog-bar__img" alt="Current Catalogs & Brochures" />
+        <a class="btn btn-default" href="/en/catalogs-and-brochures">View</a>
+    </div>
+</section>
+
+
+
+
+    
+<footer class="footer mt-auto">
+    <div class="footer__top">
+        <div class="footer__container container">
+            <div class="row">
+                <div class="col-lg-2 col-md-12">
+                    <div class="footer__logos">
+                        <a href="/"><img src="/Content/images/ecostar-logo-dark.png" srcset="/Content/images/ecostar-logo-dark@2x.png 2x" class="img-fluid" alt="Ecostar" /></a>
+                        <a href="/urunler/ecodense-isitma-sistemleri"><img src="/Content/images/ecodense-logo-dark.png" srcset="/Content/images/ecodense-logo-dark@2x.png 2x" class="img-fluid" alt="Ecodense" /></a>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="footer__nav">
+
+                            <div class="footer__nav-col">
+                                <h5 class="footer__nav-title">Corporate</h5>
+                                <ul class="footer__subnav">
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/corporate/about-us">About Us</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/corporate/quality-management-systems">Quality Management Systems</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/corporate/career">Career</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/corporate/media">Media</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="footer__nav-col">
+                                <h5 class="footer__nav-title">Products</h5>
+                                <ul class="footer__subnav">
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="#">Ecostar</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="#">Ecodense</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="footer__nav-col">
+                                <h5 class="footer__nav-title">After-Sales Services</h5>
+                                <ul class="footer__subnav">
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/service-commissioning-request"> Service Commissioning Request</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/service-failure-complaint-notification">Service Failure/Complaint Notification</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/call-center"> Call Center</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/we-are-listening-to-you">We Are Listening To You</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/warranty-conditions">Warranty Conditions</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/maintenance-services">Maintenance Services</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/authorized-services-stations">Authorized Service Stations</a></li>
+                                        <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/after-sales-services/authorized-service-application-form"> Authorized Service Application Form</a></li>
+                                </ul>
+                            </div>
+                        <div class="footer__nav-col">
+
+                                <a href="/en/contact" class="footer__nav-title">Contact</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <div class="footer__right">
+                        <h5 class="footer__nav-title">Follow Us</h5>
+                        <ul class="social-nav">
+                            <li class="social-nav__item"><a class="social-nav__link" href="https://www.linkedin.com/company/ecostarecodense/" target="_blank"><span class="icon-linkedin"></span></a></li>
+                            <li class="social-nav__item"><a class="social-nav__link" href="https://www.instagram.com/ecostarecodense/" target="_blank"><span class="icon-instagram"></span></a></li>
+                            <li class="social-nav__item"><a class="social-nav__link" href="https://www.facebook.com/ecostarecodense/" target="_blank"><span class="icon-facebook"></span></a></li>
+                            <li class="social-nav__item"><a class="social-nav__link" href="https://www.youtube.com/channel/UCQdeluajkwcs4FreYsPSONg" target="_blank"><span class="icon-youtube"></span></a></li>
+                        </ul>
+                        <h5 class="footer__nav-title">CALL CENTER</h5>
+                        <a href="tel:4448326" class="footer__phone">444 <span>8</span> 326</a>
+                        <ul class="footer__subnav footer__subnav--alt">
+                                <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/pdpl/pdpl-clarification-text">PDPL Clarification Text</a></li>
+                                <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/kvkk/kvkk-application-form">PDPL Application Form</a></li>
+                                <li class="footer__subnav-item"><a class="footer__subnav-link" href="/en/kvkk/cookie-policy"> Cookie Policy</a></li>
+                            <li class="footer__subnav-item">
+                                <a class="footer__subnav-link" target="_blank" href="https://mths.ttr.com.tr/firmabilgileri.aspx?mersis=0752000876900015 ">
+                                    Information Society Services
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer__bottom">
+        <span class="footer__bottom-txt">Copyright © 2026 Ecostar | Ecodense</span>
+    </div>
+</footer>
+
+            <div class="cookie-band">
+                <div>
+                    <p>We make use of candies to benefit from a user of good size, and from those who will save data to benefit from a better user with our website. Please view our Cookie Policy for more information. You will enjoy logging into our site.</p>
+                </div>
+                <div>
+                    <a href="javascript:;" class="btn btn-sm btn-default">I Agree</a>
+                </div>
+            </div>
+    <script type="text/javascript">
+        var lang = 'en';
+    </script>
+    <script src="/bundles/scripts?v=VivasxcvShQgU8ULrbhYOVQ2fSl7Y9IyV-n0gE3D6Qo1"></script>
+
+    
+    <script type="text/javascript">
+        var modal = document.querySelector("[data-modal-video]");
+        var close = document.querySelector("[data-modal-video-close]");
+        var video = document.querySelector("[data-video]");
+        close.addEventListener("click", function () {
+            modal.style.display = "none";
+            video.remove();
+        });
+    </script>
+    <script>
+        var slideIndex = 1;
+        showDivs(slideIndex);
+
+        function plusDivs(n) {
+            showDivs(slideIndex += n);
+        }
+
+        function showDivs(n) {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            if (n > x.length) { slideIndex = 1 }
+            if (n < 1) { slideIndex = x.length }
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            x[slideIndex - 1].style.display = "block";
+        }
+
+        setInterval(function () {
+            if (!isCurrentSlideIframe()) {
+                plusDivs(1);
+            }
+        }, 5000);
+
+        function isCurrentSlideIframe() {
+            var currentSlide = document.getElementsByClassName("mySlides")[slideIndex - 1];
+            return currentSlide.tagName.toLowerCase() === 'iframe';
+        }
+    </script>
+
+    <script type="text/javascript" src="/Scripts/slick.min.js"></script>
+    <script type="text/javascript" src="/Scripts/templates/homepage.js"></script>
+    <script type="text/javascript" src="/Scripts/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+    <script type="text/javascript">
+        window.ParsleyValidator.setLocale('en');
+
+    </script>
+	<script type="module" src="https://api.ecostar.com.tr:8443/widget/ecostar-ssh.js"></script>
+<ecostar-ssh-widget
+  brand="Ecostar"
+  fault-form-url="https://ecostar.com.tr/satis-sonrasi-hizmetler/servis-ariza-sikayet-bildirimi"
+  commissioning-form-url="https://ecostar.com.tr/satis-sonrasi-hizmetler/servis-devreye-alma-talebi">
+</ecostar-ssh-widget>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"5790231cb3fa479b9375d8c9bb6aafcb","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

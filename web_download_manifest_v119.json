@@ -1,0 +1,13 @@
+{
+  "EL-00002": {
+    "code": "EL-00002",
+    "image_url": "https://zont.online/wp-content/uploads/2022/07/H1v-02.png",
+    "source": "https://zont.online/product/zont-h-1v-02/",
+    "source_status": "manufacturer_page_exact_v119",
+    "type_example": false,
+    "file": "web_images/v119_zont_h1v02.png",
+    "sha256": "bd464357d6f8681691cb696b2c7e4396950b40d3ec198a3bddb1a9c616568145",
+    "result": "downloaded",
+    "error": ""
+  }
+}

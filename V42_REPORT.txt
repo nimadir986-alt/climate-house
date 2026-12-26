@@ -1,0 +1,1 @@
+3787 products; 568 direct image assignments (215 unique URLs), 1115 source-only, 2104 unmapped. 9 new PUMPMAN matches: 2 model photo links, 1 family photo link, 6 source-only. No downloaded binaries; DNS failure. BATHELLO, CLIMATE HOUSE, CAPA, VIMA exact matches not found in this pass. NEWSTAR power mismatch and STAR suffix uncertainty flagged. Previous entries preserved.

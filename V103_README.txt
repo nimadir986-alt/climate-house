@@ -1,0 +1,1 @@
+V103: 3787 products; 956 local assignments; 1303 remote-only; 1528 without URL. 17 source review rows for 13 products. Group search and unsearched queue separated. No new approved photo or URL. DNS lookup failed. Existing data and images preserved. Open catalog_review_v103.html.

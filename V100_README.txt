@@ -1,0 +1,1 @@
+V100: 3787 products; 953 local assignments (+1 reused catalog-series image, not individual); 1302 remote-only; 1532 no image URL. 22 review rows. DNS failed; zero new internet image binaries. Existing product data and images preserved. Open index.html or catalog_review_v100.html. START_DOWNLOAD_V100.bat downloads known URLs on a network-enabled PC.

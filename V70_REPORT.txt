@@ -1,0 +1,1 @@
+V70: 3787 products; 948 local photos unchanged; 11 new remote assignments (7 named model/product matches, 4 examples); remote only: 886; missing URL: 1953. DNS failed; browser load unverified. BESTERM label preserved; named packaging differs. 18 candidates separately listed.

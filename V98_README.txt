@@ -1,0 +1,1 @@
+V98: 10 product codes, 14 source records (including rejected other-brand results). 4 brand-level source records. No new verified photo or direct image URL. DNS blocks image download in current environment. See catalog_review_v98.html. Original products and image files unchanged. START_DOWNLOAD_V98.bat downloads existing URLs on internet-connected computer.

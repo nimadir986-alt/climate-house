@@ -1,0 +1,2 @@
+V93: 3787 products; 948 original local; 1300 remote-only (520 unique URLs); 1539 missing URLs.
+New: 1 same-brand reference URL (not exact or downloaded), 3 new family-page entries, 13 existing boiler page matches reconfirmed, 7 review/rejected entries. No verified Yula images. Direct HTTP DNS failed. Existing product identity and local photos unchanged.

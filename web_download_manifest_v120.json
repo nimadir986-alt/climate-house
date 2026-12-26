@@ -1,0 +1,24 @@
+{
+  "NS-01647": {
+    "code": "NS-01647",
+    "image_url": "",
+    "source": "https://www.duim24.ru/catalog/gayki_dlya_nasosa_pumpman_25_komplekt/",
+    "source_status": "user_given_page_v120",
+    "type_example": false,
+    "file": "web_images/v120_gayki_nasos.png",
+    "sha256": "5bd06e7b593f0305f759b41ac31289f2537c881544a6df519383e7848dcd65cc",
+    "result": "downloaded",
+    "error": ""
+  },
+  "NS-01648": {
+    "code": "NS-01648",
+    "image_url": "",
+    "source": "https://www.duim24.ru/catalog/gayki_dlya_nasosa_pumpman_25_komplekt/",
+    "source_status": "user_given_page_v120",
+    "type_example": true,
+    "file": "web_images/v120_gayki_nasos.png",
+    "sha256": "5bd06e7b593f0305f759b41ac31289f2537c881544a6df519383e7848dcd65cc",
+    "result": "downloaded",
+    "error": ""
+  }
+}

@@ -1,0 +1,1 @@
+3787 products; 565 direct image assignments (212 unique URLs), 1091 source-only, 2131 unmapped. 8 new TE-SA matches, 1 article-specific image URL, 7 reference-only (3 article matches, 4 family matches). No new image binaries; DNS and direct download failed. Other-brand pump and ambiguous BATHELLO listings excluded. Existing records preserved.

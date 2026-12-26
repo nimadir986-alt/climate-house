@@ -1,0 +1,57 @@
+{
+  "TS-03576": {
+    "code": "TS-03576",
+    "image_url": "",
+    "source": "Термостат продукт_24.02.2026.pdf p.5",
+    "source_status": "supplier_pricelist_v117",
+    "type_example": false,
+    "file": "web_images/v117_TS-03576__25183611.png",
+    "sha256": "e7f4dd9e52105b2d0b62128c3c8d83ee56c679e0528e0b73acd492f800ac62e4",
+    "result": "downloaded",
+    "error": ""
+  },
+  "TS-03577": {
+    "code": "TS-03577",
+    "image_url": "",
+    "source": "Термостат продукт_24.02.2026.pdf p.5",
+    "source_status": "supplier_pricelist_v117",
+    "type_example": false,
+    "file": "web_images/v117_TS-03577__27303511.png",
+    "sha256": "18cda73a7b970dc54e7e4f5abc55870cbc1464ff708c3023906d1942132244e5",
+    "result": "downloaded",
+    "error": ""
+  },
+  "TS-03557": {
+    "code": "TS-03557",
+    "image_url": "",
+    "source": "Термостат продукт_24.02.2026.pdf p.6",
+    "source_status": "supplier_pricelist_v117",
+    "type_example": true,
+    "file": "web_images/v117_TS-03557__44260958.png",
+    "sha256": "b2e131292f676cf5e6298bd9ca7d42b704ea2a3c32eaef6b69f1a7e7deff58eb",
+    "result": "downloaded",
+    "error": ""
+  },
+  "TS-03578": {
+    "code": "TS-03578",
+    "image_url": "",
+    "source": "Термостат продукт_24.02.2026.pdf p.9",
+    "source_status": "supplier_pricelist_v117",
+    "type_example": false,
+    "file": "web_images/v117_TS-03578__93528787.png",
+    "sha256": "75762d5637f5e053f6555d97ecb24d449f10a86bbc6ee9f6f3f589633b4e2f0d",
+    "result": "downloaded",
+    "error": ""
+  },
+  "TS-03579": {
+    "code": "TS-03579",
+    "image_url": "",
+    "source": "Термостат продукт_24.02.2026.pdf p.9",
+    "source_status": "supplier_pricelist_v117",
+    "type_example": true,
+    "file": "web_images/v117_TS-03579__93528787.png",
+    "sha256": "75762d5637f5e053f6555d97ecb24d449f10a86bbc6ee9f6f3f589633b4e2f0d",
+    "result": "downloaded",
+    "error": ""
+  }
+}

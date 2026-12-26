@@ -1,0 +1,6 @@
+V58: 3787 products. 948 embedded local photos (unchanged).
+New web image assignments: 69 (23 URLs); model, family or illustrative images.
+Type examples: 69; model/family images: 0.
+Remote-only photo assignments: 736.
+Neither local photo nor remote URL: 2103.
+Internet downloads failed in this environment; no new image binaries. No prices imported. Original V57 local images and data preserved. Type examples excluded from automatic downloader to prevent misrepresentation.

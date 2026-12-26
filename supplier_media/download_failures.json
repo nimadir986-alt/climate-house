@@ -1,0 +1,40 @@
+[
+  {
+    "url": "https://www.itap.it/cat_files/images/itap487.jpg",
+    "codes": [
+      "WH-01006",
+      "WH-01007"
+    ],
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.itap.it/cat_files/images/itap994.jpg",
+    "codes": [
+      "WH-01013",
+      "WH-01014"
+    ],
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.itap.it/cat_files/images/itap489.jpg",
+    "codes": [
+      "WH-01021",
+      "WH-01022"
+    ],
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.itap.it/cat_files/images/itap894.jpg",
+    "codes": [
+      "WH-01026"
+    ],
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.itap.it/cat_files/images/itap915.jpg",
+    "codes": [
+      "WH-01027"
+    ],
+    "error": "HTTP Error 404: Not Found"
+  }
+]

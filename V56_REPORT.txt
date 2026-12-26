@@ -1,0 +1,6 @@
+V56: 3787 products. 948 embedded local photos (unchanged).
+New web image assignments: 21 (11 URLs); model, family or illustrative images.
+Type examples: 13; model/family images: 8.
+Remote-only photo assignments: 625.
+Neither local photo nor remote URL: 2214.
+Internet downloads failed in this environment; no new image binaries. No prices imported. Original V55 local images and data preserved. Type examples excluded from automatic downloader to prevent misrepresentation.

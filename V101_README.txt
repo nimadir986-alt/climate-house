@@ -1,0 +1,1 @@
+V101: 3787 products; 954 local assignments (+1 reused series image, not individual); 1302 remote-only; 1531 no image URL; 26 review rows. No new internet binaries. DNS and PDF screenshots failed. Open index.html or catalog_review_v101.html. START_DOWNLOAD_V101.bat downloads known URLs on a network-enabled PC.

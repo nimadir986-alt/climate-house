@@ -1,0 +1,3 @@
+V29: 1375 mapped, 484 direct URLs.
+V30: 1399 mapped, 508 direct URLs.
+New: 24 example records; not exact stock photos. 6 manufacturer pipe image URLs are not verified as loading. No image files embedded in supplied ZIP; DNS blocked direct downloads in this environment. Remaining unmapped: 2388. Previous offline HTML not supplied.

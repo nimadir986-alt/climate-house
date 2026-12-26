@@ -1,0 +1,3 @@
+V97: 3787 products; 948 original local; 1302 remote-only; 1537 without photo URL.
+22 catalog candidate records for 13 products; 5 PDF page targets. No new image URLs or downloaded photos. Network DNS and web PDF screenshot failures. New candidates are unapproved.
+Open catalog_review_v97.html. Optional START_CATALOG_PAGES_V97.bat renders PDF pages on a connected PC with PyMuPDF. No main image assigned automatically.

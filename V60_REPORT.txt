@@ -1,0 +1,7 @@
+V60: 3787 products; 948 embedded local photos unchanged.
+Added 17 illustrative same-brand remote assignments (PUMPMAN 11; BATHELLO 6), 6 unique image URLs; exact model or regional specification not confirmed.
+16 BATHELLO exact-model catalogue page records stored separately; these are not counted as image links.
+CAPA: no trustworthy same-brand images found; no substitutions made.
+Remote-only assignments: 758. No local or remote image URL: 2081.
+Image search previews inspected; binary download unavailable (DNS resolution failed); no new local photos.
+Original products and existing images/sources preserved. No prices imported.

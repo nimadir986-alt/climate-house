@@ -1,0 +1,1602 @@
+{
+  "WH-00618": {
+    "code": "WH-00618",
+    "file": "web_images/v128_410e19b7d9648df29b1d.jpg",
+    "sha256": "410e19b7d9648df29b1d166d6a0ee605f3ad1f4e0bf86752cb255bb70c86932c",
+    "source": "https://e-vipo.com/pages/products",
+    "image_url": "https://e-vipo.com/cdn/shop/files/CS_EVO_Series.jpg?v=1703228212&width=1200",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-00622": {
+    "code": "WH-00622",
+    "file": "web_images/v128_40c5c8015c6cbcd729a2.jpg",
+    "sha256": "40c5c8015c6cbcd729a2fd50e3eb750793eeb4debace7b4a58dfdc3a452e1a70",
+    "source": "https://e-vipo.com/pages/products",
+    "image_url": "https://e-vipo.com/cdn/shop/files/VK8_WHITE_BKG_1200.jpg?v=1752480732&width=1200",
+    "kind": "model",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00620": {
+    "code": "WH-00620",
+    "file": "web_images/v128_640c8a53ba1587573ac9.jpg",
+    "sha256": "640c8a53ba1587573ac97edc9d41f545adbf2b7ef8b268e28354f6f4dc333764",
+    "source": "https://e-vipo.com/pages/products",
+    "image_url": "https://e-vipo.com/cdn/shop/files/SY500_26914d50-14c8-47f5-ace9-fa335c9e73e0.png?v=1781083481&width=1200",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00626": {
+    "code": "WH-00626",
+    "file": "web_images/v128_5c0c490dd61a7456d00d.jpg",
+    "sha256": "5c0c490dd61a7456d00de4d76464255f2bafea70111d2525da40e4b2ad8689af",
+    "source": "https://e-vipo.com/pages/products",
+    "image_url": "https://e-vipo.com/cdn/shop/files/ext_boost_switch.jpg?v=1752502812&width=1200",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00625": {
+    "code": "WH-00625",
+    "file": "web_images/v128_39c2fe2ca299e9607620.jpg",
+    "sha256": "39c2fe2ca299e9607620e8352d677cb1150f3c655bd15b8a5440d4304a600342",
+    "source": "https://e-vipo.com/pages/products",
+    "image_url": "https://e-vipo.com/cdn/shop/files/ext_co2_RH_Temp.jpg?v=1752502813&width=1200",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-00034": {
+    "code": "WH-00034",
+    "file": "web_images/v128_84062943b229dd9155a0.png",
+    "sha256": "84062943b229dd9155a0b1fa3fd4daa9ae77ffb6aef95e0ba985f9ff4a7592d5",
+    "source": "https://www.teremonline.ru/product/istochnik-bespereboynogo-pitaniya-skat-ups-300t/",
+    "image_url": "https://www.teremonline.ru/upload/resize_cache/iblock/042/rbh1yntww770zzzz5sooc931sj2xtjyv/1024_1024_0/RG0093NIP4SN6B_2.png",
+    "kind": "model",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00971": {
+    "code": "WH-00971",
+    "file": "web_images/v128_a5a5d3b9c3565754c215.jpg",
+    "sha256": "a5a5d3b9c3565754c2158d018bc91a198778c4db7287281ebb93790d22378206",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap116.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00972": {
+    "code": "WH-00972",
+    "file": "web_images/v128_a5a5d3b9c3565754c215.jpg",
+    "sha256": "a5a5d3b9c3565754c2158d018bc91a198778c4db7287281ebb93790d22378206",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap116.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00973": {
+    "code": "WH-00973",
+    "file": "web_images/v128_aedcf56edbca94f26a8f.jpg",
+    "sha256": "aedcf56edbca94f26a8f2216bd1277c846800ea245eb67f6182a5069be4b077d",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap130.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00974": {
+    "code": "WH-00974",
+    "file": "web_images/v128_aedcf56edbca94f26a8f.jpg",
+    "sha256": "aedcf56edbca94f26a8f2216bd1277c846800ea245eb67f6182a5069be4b077d",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap130.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00975": {
+    "code": "WH-00975",
+    "file": "web_images/v128_aedcf56edbca94f26a8f.jpg",
+    "sha256": "aedcf56edbca94f26a8f2216bd1277c846800ea245eb67f6182a5069be4b077d",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap130.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00976": {
+    "code": "WH-00976",
+    "file": "web_images/v128_aedcf56edbca94f26a8f.jpg",
+    "sha256": "aedcf56edbca94f26a8f2216bd1277c846800ea245eb67f6182a5069be4b077d",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap130.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00977": {
+    "code": "WH-00977",
+    "file": "web_images/v128_fdfdc326be6b2178187f.jpg",
+    "sha256": "fdfdc326be6b2178187f05abe6bd9238a064dc72b42546928f6fa1bcc549f833",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap151.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00978": {
+    "code": "WH-00978",
+    "file": "web_images/v128_fdfdc326be6b2178187f.jpg",
+    "sha256": "fdfdc326be6b2178187f05abe6bd9238a064dc72b42546928f6fa1bcc549f833",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap151.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00979": {
+    "code": "WH-00979",
+    "file": "web_images/v128_fdfdc326be6b2178187f.jpg",
+    "sha256": "fdfdc326be6b2178187f05abe6bd9238a064dc72b42546928f6fa1bcc549f833",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap151.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00980": {
+    "code": "WH-00980",
+    "file": "web_images/v128_d2e1fe1d73f322a0e003.jpg",
+    "sha256": "d2e1fe1d73f322a0e0036efbdfdffbef22297254275fce3918e7a12d4fffc6f1",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap152.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00981": {
+    "code": "WH-00981",
+    "file": "web_images/v128_d2e1fe1d73f322a0e003.jpg",
+    "sha256": "d2e1fe1d73f322a0e0036efbdfdffbef22297254275fce3918e7a12d4fffc6f1",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap152.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00968": {
+    "code": "WH-00968",
+    "file": "web_images/v128_36c258417338f7eb208a.jpg",
+    "sha256": "36c258417338f7eb208ad4c08eab8860e7932ba7397bfabe51e896766545c2c6",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap103.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00969": {
+    "code": "WH-00969",
+    "file": "web_images/v128_36c258417338f7eb208a.jpg",
+    "sha256": "36c258417338f7eb208ad4c08eab8860e7932ba7397bfabe51e896766545c2c6",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap103.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00970": {
+    "code": "WH-00970",
+    "file": "web_images/v128_36c258417338f7eb208a.jpg",
+    "sha256": "36c258417338f7eb208ad4c08eab8860e7932ba7397bfabe51e896766545c2c6",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap103.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00966": {
+    "code": "WH-00966",
+    "file": "web_images/v128_1f62ff57e3cdbc9573fc.jpg",
+    "sha256": "1f62ff57e3cdbc9573fc0c20335bf146a7e847876e39f67bd5cc5e5e119b0a57",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap100.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00967": {
+    "code": "WH-00967",
+    "file": "web_images/v128_1f62ff57e3cdbc9573fc.jpg",
+    "sha256": "1f62ff57e3cdbc9573fc0c20335bf146a7e847876e39f67bd5cc5e5e119b0a57",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap100.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00982": {
+    "code": "WH-00982",
+    "file": "web_images/v128_1ba0f5845279817d10b2.jpg",
+    "sha256": "1ba0f5845279817d10b2e136ba7bb20908e7b16272a6d43db3ffec9ed2868073",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap154.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00983": {
+    "code": "WH-00983",
+    "file": "web_images/v128_1ba0f5845279817d10b2.jpg",
+    "sha256": "1ba0f5845279817d10b2e136ba7bb20908e7b16272a6d43db3ffec9ed2868073",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap154.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00984": {
+    "code": "WH-00984",
+    "file": "web_images/v128_1ba0f5845279817d10b2.jpg",
+    "sha256": "1ba0f5845279817d10b2e136ba7bb20908e7b16272a6d43db3ffec9ed2868073",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap154.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00991": {
+    "code": "WH-00991",
+    "file": "web_images/v128_c1a25908a5a5b901afab.jpg",
+    "sha256": "c1a25908a5a5b901afab89ada8154d4b4e63e5442e142c559ad1ec1b00ecf52f",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap266.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00992": {
+    "code": "WH-00992",
+    "file": "web_images/v128_c1a25908a5a5b901afab.jpg",
+    "sha256": "c1a25908a5a5b901afab89ada8154d4b4e63e5442e142c559ad1ec1b00ecf52f",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap266.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00993": {
+    "code": "WH-00993",
+    "file": "web_images/v128_c1a25908a5a5b901afab.jpg",
+    "sha256": "c1a25908a5a5b901afab89ada8154d4b4e63e5442e142c559ad1ec1b00ecf52f",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap266.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00994": {
+    "code": "WH-00994",
+    "file": "web_images/v128_c1a25908a5a5b901afab.jpg",
+    "sha256": "c1a25908a5a5b901afab89ada8154d4b4e63e5442e142c559ad1ec1b00ecf52f",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap266.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00995": {
+    "code": "WH-00995",
+    "file": "web_images/v128_76a1cc6cf0934be42bda.jpg",
+    "sha256": "76a1cc6cf0934be42bda2ffa710339862207626ae380cc72ae2551aec611f7d2",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap290.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00996": {
+    "code": "WH-00996",
+    "file": "web_images/v128_76a1cc6cf0934be42bda.jpg",
+    "sha256": "76a1cc6cf0934be42bda2ffa710339862207626ae380cc72ae2551aec611f7d2",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap290.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01002": {
+    "code": "WH-01002",
+    "file": "web_images/v128_bb13412d1742039beb25.jpg",
+    "sha256": "bb13412d1742039beb25d04c07718adc2f0bb9dede7daa44ce6fefd112ea4155",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap376.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01003": {
+    "code": "WH-01003",
+    "file": "web_images/v128_bb13412d1742039beb25.jpg",
+    "sha256": "bb13412d1742039beb25d04c07718adc2f0bb9dede7daa44ce6fefd112ea4155",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap376.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01004": {
+    "code": "WH-01004",
+    "file": "web_images/v128_bb13412d1742039beb25.jpg",
+    "sha256": "bb13412d1742039beb25d04c07718adc2f0bb9dede7daa44ce6fefd112ea4155",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap376.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01005": {
+    "code": "WH-01005",
+    "file": "web_images/v128_bb13412d1742039beb25.jpg",
+    "sha256": "bb13412d1742039beb25d04c07718adc2f0bb9dede7daa44ce6fefd112ea4155",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap376.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00985": {
+    "code": "WH-00985",
+    "file": "web_images/v128_ea1bd002248c7099843d.jpg",
+    "sha256": "ea1bd002248c7099843d5fc3aff28a0c87fb037e6f6d6965d4efa691d1810a63",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap192.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00986": {
+    "code": "WH-00986",
+    "file": "web_images/v128_ea1bd002248c7099843d.jpg",
+    "sha256": "ea1bd002248c7099843d5fc3aff28a0c87fb037e6f6d6965d4efa691d1810a63",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap192.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00987": {
+    "code": "WH-00987",
+    "file": "web_images/v128_ea1bd002248c7099843d.jpg",
+    "sha256": "ea1bd002248c7099843d5fc3aff28a0c87fb037e6f6d6965d4efa691d1810a63",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap192.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00988": {
+    "code": "WH-00988",
+    "file": "web_images/v128_ea1bd002248c7099843d.jpg",
+    "sha256": "ea1bd002248c7099843d5fc3aff28a0c87fb037e6f6d6965d4efa691d1810a63",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap192.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00989": {
+    "code": "WH-00989",
+    "file": "web_images/v128_ea1bd002248c7099843d.jpg",
+    "sha256": "ea1bd002248c7099843d5fc3aff28a0c87fb037e6f6d6965d4efa691d1810a63",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap192.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00990": {
+    "code": "WH-00990",
+    "file": "web_images/v128_ea1bd002248c7099843d.jpg",
+    "sha256": "ea1bd002248c7099843d5fc3aff28a0c87fb037e6f6d6965d4efa691d1810a63",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap192.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00997": {
+    "code": "WH-00997",
+    "file": "web_images/v128_288d633d870cb31d990b.jpg",
+    "sha256": "288d633d870cb31d990bdacde0897ab4fda58cbe5282d9db84bc4fee7f578ce5",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap298.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00998": {
+    "code": "WH-00998",
+    "file": "web_images/v128_288d633d870cb31d990b.jpg",
+    "sha256": "288d633d870cb31d990bdacde0897ab4fda58cbe5282d9db84bc4fee7f578ce5",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap298.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-00999": {
+    "code": "WH-00999",
+    "file": "web_images/v128_288d633d870cb31d990b.jpg",
+    "sha256": "288d633d870cb31d990bdacde0897ab4fda58cbe5282d9db84bc4fee7f578ce5",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap298.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01000": {
+    "code": "WH-01000",
+    "file": "web_images/v128_288d633d870cb31d990b.jpg",
+    "sha256": "288d633d870cb31d990bdacde0897ab4fda58cbe5282d9db84bc4fee7f578ce5",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap298.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01001": {
+    "code": "WH-01001",
+    "file": "web_images/v128_288d633d870cb31d990b.jpg",
+    "sha256": "288d633d870cb31d990bdacde0897ab4fda58cbe5282d9db84bc4fee7f578ce5",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap298.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01008": {
+    "code": "WH-01008",
+    "file": "web_images/v128_083c33e54bd3b3a256f4.jpg",
+    "sha256": "083c33e54bd3b3a256f4f696981106cce04599899d573f9758ad33dd6e43a3a3",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap498.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01009": {
+    "code": "WH-01009",
+    "file": "web_images/v128_083c33e54bd3b3a256f4.jpg",
+    "sha256": "083c33e54bd3b3a256f4f696981106cce04599899d573f9758ad33dd6e43a3a3",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap498.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01010": {
+    "code": "WH-01010",
+    "file": "web_images/v128_108aacdc277528c3ca77.jpg",
+    "sha256": "108aacdc277528c3ca77d1b18b83951850be8f976b3efdd115e66054ecd0755b",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap098.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01011": {
+    "code": "WH-01011",
+    "file": "web_images/v128_108aacdc277528c3ca77.jpg",
+    "sha256": "108aacdc277528c3ca77d1b18b83951850be8f976b3efdd115e66054ecd0755b",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap098.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01012": {
+    "code": "WH-01012",
+    "file": "web_images/v128_108aacdc277528c3ca77.jpg",
+    "sha256": "108aacdc277528c3ca77d1b18b83951850be8f976b3efdd115e66054ecd0755b",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap098.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01018": {
+    "code": "WH-01018",
+    "file": "web_images/v128_23204050ca491b007f9d.jpg",
+    "sha256": "23204050ca491b007f9d9237476e374810fdbe62aff187879f6ff2d20e2c9cf6",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap475.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01015": {
+    "code": "WH-01015",
+    "file": "web_images/v128_0f10fcb8ba275662986e.jpg",
+    "sha256": "0f10fcb8ba275662986eb729aae50b8cfa2d48fba4584cd4156fd53d985c576d",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap193.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01016": {
+    "code": "WH-01016",
+    "file": "web_images/v128_0f10fcb8ba275662986e.jpg",
+    "sha256": "0f10fcb8ba275662986eb729aae50b8cfa2d48fba4584cd4156fd53d985c576d",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap193.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01017": {
+    "code": "WH-01017",
+    "file": "web_images/v128_0f10fcb8ba275662986e.jpg",
+    "sha256": "0f10fcb8ba275662986eb729aae50b8cfa2d48fba4584cd4156fd53d985c576d",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap193.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01019": {
+    "code": "WH-01019",
+    "file": "web_images/v128_7870f59ffef933bae5ad.jpg",
+    "sha256": "7870f59ffef933bae5ad0f07c88f98bebb91dc586d589f77d4cb23738ad6e6c0",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap477.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01025": {
+    "code": "WH-01025",
+    "file": "web_images/v128_b13ed6ae5e5936140e45.jpg",
+    "sha256": "b13ed6ae5e5936140e453191f2bec308f56644337ff6080e6766b1d8cd9433fd",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap860.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01020": {
+    "code": "WH-01020",
+    "file": "web_images/v128_e31de0dbb648b3d690e7.jpg",
+    "sha256": "e31de0dbb648b3d690e7431ba991b15d4838ce1a00c3f5e2a46c6bbe05a3bdfc",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap485.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01024": {
+    "code": "WH-01024",
+    "file": "web_images/v128_1f38c14ed946c162e257.jpg",
+    "sha256": "1f38c14ed946c162e257181b4372d072d23fe71ef17201409b03502b16ccdc34",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap494.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01023": {
+    "code": "WH-01023",
+    "file": "web_images/v128_dd5ba5c2d63bad4c0295.jpg",
+    "sha256": "dd5ba5c2d63bad4c0295c49b1340aab347c52403e0c3092d0422782a38370e1e",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap492.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01028": {
+    "code": "WH-01028",
+    "file": "web_images/v128_7f434e599784511e49fe.jpg",
+    "sha256": "7f434e599784511e49feb3edd80a16d7b2c796fc8746f76c514e9db0af6024b9",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap982.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01029": {
+    "code": "WH-01029",
+    "file": "web_images/v128_738b50b9b273c15130c9.jpg",
+    "sha256": "738b50b9b273c15130c9792051085131e11c0971d7fc5bb41e9e85fa79b89f72",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap984.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01031": {
+    "code": "WH-01031",
+    "file": "web_images/v128_003ec3d19ca72b7a0386.jpg",
+    "sha256": "003ec3d19ca72b7a03861a5936b6be0561c5d4ac7b3234474e56d6629d141a07",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap988.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01032": {
+    "code": "WH-01032",
+    "file": "web_images/v128_003ec3d19ca72b7a0386.jpg",
+    "sha256": "003ec3d19ca72b7a03861a5936b6be0561c5d4ac7b3234474e56d6629d141a07",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap988.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01030": {
+    "code": "WH-01030",
+    "file": "web_images/v128_84696d8593f8e3884850.jpg",
+    "sha256": "84696d8593f8e388485043c7dcf51d5c7a7f2cf4e5a6408600652301b202fe23",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap986.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01033": {
+    "code": "WH-01033",
+    "file": "web_images/v128_53ae46dc95a87bddda2b.jpg",
+    "sha256": "53ae46dc95a87bddda2b3f4bfeab66a96b5cfcae96ea7e212d223d6531f503ac",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap990.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01034": {
+    "code": "WH-01034",
+    "file": "web_images/v128_fd12b77ab7670f765ffb.jpg",
+    "sha256": "fd12b77ab7670f765ffb223bcdce0a0f5623d39e92a65e41a822b99d157b302f",
+    "source": "https://www.itap.it/en/products/",
+    "image_url": "https://www.itap.it/cat_files/images/itap991.jpg",
+    "kind": "family",
+    "type_example": false,
+    "result": "downloaded"
+  },
+  "WH-01855": {
+    "code": "WH-01855",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01856": {
+    "code": "WH-01856",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01857": {
+    "code": "WH-01857",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01858": {
+    "code": "WH-01858",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01859": {
+    "code": "WH-01859",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01860": {
+    "code": "WH-01860",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01861": {
+    "code": "WH-01861",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01862": {
+    "code": "WH-01862",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01863": {
+    "code": "WH-01863",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01864": {
+    "code": "WH-01864",
+    "file": "web_images/v128_a1ccf0103375d7866175.jpg",
+    "sha256": "a1ccf0103375d7866175da190a1b2bce016c69db1df0f4f59c19ddbd3a42a50e",
+    "source": "https://www.chinaventech.com/ventech-flow-bar-vlsd-l1.html",
+    "image_url": "https://img.yfisher.com/m6160/1747982774359-slot-diffuser-14.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01708": {
+    "code": "WH-01708",
+    "file": "web_images/v128_e25b9ce1a60f0d03e804.jpg",
+    "sha256": "e25b9ce1a60f0d03e8045dbb4f6755895cae851c1be4cc29df40cc4d5ad4808c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-kombinirovannaya-perekhodnaya-vnutrennyaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/55b/55b06367fb011e969ee03742c60d2a39.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01709": {
+    "code": "WH-01709",
+    "file": "web_images/v128_e25b9ce1a60f0d03e804.jpg",
+    "sha256": "e25b9ce1a60f0d03e8045dbb4f6755895cae851c1be4cc29df40cc4d5ad4808c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-kombinirovannaya-perekhodnaya-vnutrennyaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/55b/55b06367fb011e969ee03742c60d2a39.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01756": {
+    "code": "WH-01756",
+    "file": "web_images/v128_e25b9ce1a60f0d03e804.jpg",
+    "sha256": "e25b9ce1a60f0d03e8045dbb4f6755895cae851c1be4cc29df40cc4d5ad4808c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-kombinirovannaya-perekhodnaya-vnutrennyaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/55b/55b06367fb011e969ee03742c60d2a39.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01710": {
+    "code": "WH-01710",
+    "file": "web_images/v128_e547482512f823d7e726.jpg",
+    "sha256": "e547482512f823d7e726f2a2905777fc2d81e486a39b0d48b6ee47fb8ec0da30",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-kombinirovannaya-perekhodnaya-naruzhnaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/117/11745b0ab5c2e5edcd0d9d502201ba2d.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01711": {
+    "code": "WH-01711",
+    "file": "web_images/v128_e547482512f823d7e726.jpg",
+    "sha256": "e547482512f823d7e726f2a2905777fc2d81e486a39b0d48b6ee47fb8ec0da30",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-kombinirovannaya-perekhodnaya-naruzhnaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/117/11745b0ab5c2e5edcd0d9d502201ba2d.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01757": {
+    "code": "WH-01757",
+    "file": "web_images/v128_e547482512f823d7e726.jpg",
+    "sha256": "e547482512f823d7e726f2a2905777fc2d81e486a39b0d48b6ee47fb8ec0da30",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-kombinirovannaya-perekhodnaya-naruzhnaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/117/11745b0ab5c2e5edcd0d9d502201ba2d.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01758": {
+    "code": "WH-01758",
+    "file": "web_images/v128_e547482512f823d7e726.jpg",
+    "sha256": "e547482512f823d7e726f2a2905777fc2d81e486a39b0d48b6ee47fb8ec0da30",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-kombinirovannaya-perekhodnaya-naruzhnaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/117/11745b0ab5c2e5edcd0d9d502201ba2d.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01712": {
+    "code": "WH-01712",
+    "file": "web_images/v128_329793927c51225b105e.jpg",
+    "sha256": "329793927c51225b105ef5609f8e4d3c05231c52cea1daa4f07aa092bc89200d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/obvod-polipropilenovyy-korotkiy/",
+    "image_url": "https://valfex.ru/upload/iblock/cdd/cdd5bebeebcaebfc99ea1ceb6d3509c2.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01713": {
+    "code": "WH-01713",
+    "file": "web_images/v128_329793927c51225b105e.jpg",
+    "sha256": "329793927c51225b105ef5609f8e4d3c05231c52cea1daa4f07aa092bc89200d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/obvod-polipropilenovyy-korotkiy/",
+    "image_url": "https://valfex.ru/upload/iblock/cdd/cdd5bebeebcaebfc99ea1ceb6d3509c2.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01714": {
+    "code": "WH-01714",
+    "file": "web_images/v128_329793927c51225b105e.jpg",
+    "sha256": "329793927c51225b105ef5609f8e4d3c05231c52cea1daa4f07aa092bc89200d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/obvod-polipropilenovyy-korotkiy/",
+    "image_url": "https://valfex.ru/upload/iblock/cdd/cdd5bebeebcaebfc99ea1ceb6d3509c2.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01773": {
+    "code": "WH-01773",
+    "file": "web_images/v128_329793927c51225b105e.jpg",
+    "sha256": "329793927c51225b105ef5609f8e4d3c05231c52cea1daa4f07aa092bc89200d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/obvod-polipropilenovyy-korotkiy/",
+    "image_url": "https://valfex.ru/upload/iblock/cdd/cdd5bebeebcaebfc99ea1ceb6d3509c2.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01716": {
+    "code": "WH-01716",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01717": {
+    "code": "WH-01717",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01718": {
+    "code": "WH-01718",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01719": {
+    "code": "WH-01719",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01720": {
+    "code": "WH-01720",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01721": {
+    "code": "WH-01721",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01722": {
+    "code": "WH-01722",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01723": {
+    "code": "WH-01723",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01724": {
+    "code": "WH-01724",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01822": {
+    "code": "WH-01822",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01823": {
+    "code": "WH-01823",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01827": {
+    "code": "WH-01827",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01828": {
+    "code": "WH-01828",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01829": {
+    "code": "WH-01829",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01830": {
+    "code": "WH-01830",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01831": {
+    "code": "WH-01831",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01833": {
+    "code": "WH-01833",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01834": {
+    "code": "WH-01834",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01835": {
+    "code": "WH-01835",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01836": {
+    "code": "WH-01836",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01837": {
+    "code": "WH-01837",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01838": {
+    "code": "WH-01838",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01839": {
+    "code": "WH-01839",
+    "file": "web_images/v128_43db23f9f3b5fea2a61a.jpg",
+    "sha256": "43db23f9f3b5fea2a61ab4cfa8e8b7c26b7c5f056f5c1aaa1464b076d2ba0cb6",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-nakidnoy-gaykoy/",
+    "image_url": "https://valfex.ru/upload/iblock/230/2307f47e0839c8206c42e50959c2da45.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01745": {
+    "code": "WH-01745",
+    "file": "web_images/v128_a49262231719aaee04bc.jpg",
+    "sha256": "a49262231719aaee04bc3370389ebfb6c6fc9984ff3d810b1952f5e2554004d8",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/9d1/9d1984f47336a359975c58a0b19002fc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01746": {
+    "code": "WH-01746",
+    "file": "web_images/v128_a49262231719aaee04bc.jpg",
+    "sha256": "a49262231719aaee04bc3370389ebfb6c6fc9984ff3d810b1952f5e2554004d8",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/9d1/9d1984f47336a359975c58a0b19002fc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01747": {
+    "code": "WH-01747",
+    "file": "web_images/v128_a49262231719aaee04bc.jpg",
+    "sha256": "a49262231719aaee04bc3370389ebfb6c6fc9984ff3d810b1952f5e2554004d8",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/9d1/9d1984f47336a359975c58a0b19002fc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01748": {
+    "code": "WH-01748",
+    "file": "web_images/v128_a49262231719aaee04bc.jpg",
+    "sha256": "a49262231719aaee04bc3370389ebfb6c6fc9984ff3d810b1952f5e2554004d8",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/9d1/9d1984f47336a359975c58a0b19002fc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01760": {
+    "code": "WH-01760",
+    "file": "web_images/v128_a49262231719aaee04bc.jpg",
+    "sha256": "a49262231719aaee04bc3370389ebfb6c6fc9984ff3d810b1952f5e2554004d8",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/9d1/9d1984f47336a359975c58a0b19002fc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01761": {
+    "code": "WH-01761",
+    "file": "web_images/v128_a49262231719aaee04bc.jpg",
+    "sha256": "a49262231719aaee04bc3370389ebfb6c6fc9984ff3d810b1952f5e2554004d8",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/9d1/9d1984f47336a359975c58a0b19002fc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01762": {
+    "code": "WH-01762",
+    "file": "web_images/v128_a49262231719aaee04bc.jpg",
+    "sha256": "a49262231719aaee04bc3370389ebfb6c6fc9984ff3d810b1952f5e2554004d8",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/9d1/9d1984f47336a359975c58a0b19002fc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01749": {
+    "code": "WH-01749",
+    "file": "web_images/v128_cfe0b3a48e7b424988e8.jpg",
+    "sha256": "cfe0b3a48e7b424988e884d0dc471415699f2069cef909e1b5f885690b82af83",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/zaglushka-polipropilenovaya-rezbovaya/",
+    "image_url": "https://valfex.ru/upload/iblock/c58/c58e3664cff0c01bf68ac11e73e0b028.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01751": {
+    "code": "WH-01751",
+    "file": "web_images/v128_cf0e4d80d3f537cbd8a0.jpg",
+    "sha256": "cf0e4d80d3f537cbd8a0c82c2bd3c6f95443d597bc7021f8984eb13cda2c9e52",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-soedinitelnaya/",
+    "image_url": "https://valfex.ru/upload/iblock/27c/27cbae8ff2f8de2f160853fa52d876a4.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01752": {
+    "code": "WH-01752",
+    "file": "web_images/v128_cf0e4d80d3f537cbd8a0.jpg",
+    "sha256": "cf0e4d80d3f537cbd8a0c82c2bd3c6f95443d597bc7021f8984eb13cda2c9e52",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-soedinitelnaya/",
+    "image_url": "https://valfex.ru/upload/iblock/27c/27cbae8ff2f8de2f160853fa52d876a4.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01753": {
+    "code": "WH-01753",
+    "file": "web_images/v128_cf0e4d80d3f537cbd8a0.jpg",
+    "sha256": "cf0e4d80d3f537cbd8a0c82c2bd3c6f95443d597bc7021f8984eb13cda2c9e52",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-soedinitelnaya/",
+    "image_url": "https://valfex.ru/upload/iblock/27c/27cbae8ff2f8de2f160853fa52d876a4.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01754": {
+    "code": "WH-01754",
+    "file": "web_images/v128_cf0e4d80d3f537cbd8a0.jpg",
+    "sha256": "cf0e4d80d3f537cbd8a0c82c2bd3c6f95443d597bc7021f8984eb13cda2c9e52",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-soedinitelnaya/",
+    "image_url": "https://valfex.ru/upload/iblock/27c/27cbae8ff2f8de2f160853fa52d876a4.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01755": {
+    "code": "WH-01755",
+    "file": "web_images/v128_cf0e4d80d3f537cbd8a0.jpg",
+    "sha256": "cf0e4d80d3f537cbd8a0c82c2bd3c6f95443d597bc7021f8984eb13cda2c9e52",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-soedinitelnaya/",
+    "image_url": "https://valfex.ru/upload/iblock/27c/27cbae8ff2f8de2f160853fa52d876a4.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01774": {
+    "code": "WH-01774",
+    "file": "web_images/v128_cf0e4d80d3f537cbd8a0.jpg",
+    "sha256": "cf0e4d80d3f537cbd8a0c82c2bd3c6f95443d597bc7021f8984eb13cda2c9e52",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-soedinitelnaya/",
+    "image_url": "https://valfex.ru/upload/iblock/27c/27cbae8ff2f8de2f160853fa52d876a4.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01775": {
+    "code": "WH-01775",
+    "file": "web_images/v128_cf0e4d80d3f537cbd8a0.jpg",
+    "sha256": "cf0e4d80d3f537cbd8a0c82c2bd3c6f95443d597bc7021f8984eb13cda2c9e52",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-soedinitelnaya/",
+    "image_url": "https://valfex.ru/upload/iblock/27c/27cbae8ff2f8de2f160853fa52d876a4.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01777": {
+    "code": "WH-01777",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01783": {
+    "code": "WH-01783",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01790": {
+    "code": "WH-01790",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01791": {
+    "code": "WH-01791",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01792": {
+    "code": "WH-01792",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01793": {
+    "code": "WH-01793",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01794": {
+    "code": "WH-01794",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01795": {
+    "code": "WH-01795",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01796": {
+    "code": "WH-01796",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01797": {
+    "code": "WH-01797",
+    "file": "web_images/v128_fc1146ffee937e441071.jpg",
+    "sha256": "fc1146ffee937e441071ba66fd1c809759e7d6c1e96ce2b51c91569c38d34f4c",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/8e5/8e507c760d40d94ddfe14ca4ccb7d2e5.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01800": {
+    "code": "WH-01800",
+    "file": "web_images/v128_25a14173b7f79da319b9.jpg",
+    "sha256": "25a14173b7f79da319b9b99466376849da41477adef84c42250a7132d08766b2",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/mufta-polipropilenovaya-perekhodnaya-vnutr-vnutr-/",
+    "image_url": "https://valfex.ru/upload/iblock/96c/96c72f70cdb0287baec68252dc429494.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01778": {
+    "code": "WH-01778",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01779": {
+    "code": "WH-01779",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01780": {
+    "code": "WH-01780",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01781": {
+    "code": "WH-01781",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01782": {
+    "code": "WH-01782",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01784": {
+    "code": "WH-01784",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01785": {
+    "code": "WH-01785",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01786": {
+    "code": "WH-01786",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01787": {
+    "code": "WH-01787",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01788": {
+    "code": "WH-01788",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01789": {
+    "code": "WH-01789",
+    "file": "web_images/v128_764085f239631e8a10ba.jpg",
+    "sha256": "764085f239631e8a10ba13be9c9181b405630eaf3c2c1e0f873cb14e0dfa57a4",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-90/",
+    "image_url": "https://valfex.ru/upload/iblock/6c9/6c9376daf41f01fecd008b9abdee2cea.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01801": {
+    "code": "WH-01801",
+    "file": "web_images/v128_4fed46e5ca89761a9f0d.jpg",
+    "sha256": "4fed46e5ca89761a9f0dfeb3511fbc990c92bf96f6cd70d1e4d5c1a8541b276b",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-45/",
+    "image_url": "https://valfex.ru/upload/iblock/8ee/8ee8649c5eb49e2bcc6274f33c74ccad.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01802": {
+    "code": "WH-01802",
+    "file": "web_images/v128_4fed46e5ca89761a9f0d.jpg",
+    "sha256": "4fed46e5ca89761a9f0dfeb3511fbc990c92bf96f6cd70d1e4d5c1a8541b276b",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-45/",
+    "image_url": "https://valfex.ru/upload/iblock/8ee/8ee8649c5eb49e2bcc6274f33c74ccad.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01803": {
+    "code": "WH-01803",
+    "file": "web_images/v128_4fed46e5ca89761a9f0d.jpg",
+    "sha256": "4fed46e5ca89761a9f0dfeb3511fbc990c92bf96f6cd70d1e4d5c1a8541b276b",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-45/",
+    "image_url": "https://valfex.ru/upload/iblock/8ee/8ee8649c5eb49e2bcc6274f33c74ccad.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01804": {
+    "code": "WH-01804",
+    "file": "web_images/v128_4fed46e5ca89761a9f0d.jpg",
+    "sha256": "4fed46e5ca89761a9f0dfeb3511fbc990c92bf96f6cd70d1e4d5c1a8541b276b",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-polipropilenovyy-45/",
+    "image_url": "https://valfex.ru/upload/iblock/8ee/8ee8649c5eb49e2bcc6274f33c74ccad.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01820": {
+    "code": "WH-01820",
+    "file": "web_images/v128_99d34fc942e55ac3e147.jpg",
+    "sha256": "99d34fc942e55ac3e147b9a4c5dcbca85432640be1a97153fc453ce0bb5eb47d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/9f2/9f22f248acc6ef5bab07e50df2019c5a.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01821": {
+    "code": "WH-01821",
+    "file": "web_images/v128_99d34fc942e55ac3e147.jpg",
+    "sha256": "99d34fc942e55ac3e147b9a4c5dcbca85432640be1a97153fc453ce0bb5eb47d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/9f2/9f22f248acc6ef5bab07e50df2019c5a.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01824": {
+    "code": "WH-01824",
+    "file": "web_images/v128_99d34fc942e55ac3e147.jpg",
+    "sha256": "99d34fc942e55ac3e147b9a4c5dcbca85432640be1a97153fc453ce0bb5eb47d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/9f2/9f22f248acc6ef5bab07e50df2019c5a.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01825": {
+    "code": "WH-01825",
+    "file": "web_images/v128_99d34fc942e55ac3e147.jpg",
+    "sha256": "99d34fc942e55ac3e147b9a4c5dcbca85432640be1a97153fc453ce0bb5eb47d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/9f2/9f22f248acc6ef5bab07e50df2019c5a.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01826": {
+    "code": "WH-01826",
+    "file": "web_images/v128_99d34fc942e55ac3e147.jpg",
+    "sha256": "99d34fc942e55ac3e147b9a4c5dcbca85432640be1a97153fc453ce0bb5eb47d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/9f2/9f22f248acc6ef5bab07e50df2019c5a.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01832": {
+    "code": "WH-01832",
+    "file": "web_images/v128_99d34fc942e55ac3e147.jpg",
+    "sha256": "99d34fc942e55ac3e147b9a4c5dcbca85432640be1a97153fc453ce0bb5eb47d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/9f2/9f22f248acc6ef5bab07e50df2019c5a.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01840": {
+    "code": "WH-01840",
+    "file": "web_images/v128_99d34fc942e55ac3e147.jpg",
+    "sha256": "99d34fc942e55ac3e147b9a4c5dcbca85432640be1a97153fc453ce0bb5eb47d",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/troynik-kombinirovannyy-s-vnutrenney-rezboy/",
+    "image_url": "https://valfex.ru/upload/iblock/9f2/9f22f248acc6ef5bab07e50df2019c5a.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  },
+  "WH-01841": {
+    "code": "WH-01841",
+    "file": "web_images/v128_e67a8b708ddc9b1cfe79.jpg",
+    "sha256": "e67a8b708ddc9b1cfe7981594445b7fca1a9c9c48099e40d255eb919d5f66d5a",
+    "source": "https://valfex.ru/catalog/polipropilenovye-truby-i-fitingi/polipropilenovye-fitingi-i-komplektuyushchie-1/polipropilenovye-fitingi-seriya-standard/ugolnik-dlya-radiatora-s-amerikankoy-naruzhnaya-rezba/",
+    "image_url": "https://valfex.ru/upload/iblock/3e8/3e87809d46205f185b94061d16fd3bbc.jpg",
+    "kind": "family",
+    "type_example": true,
+    "result": "downloaded"
+  }
+}

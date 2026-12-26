@@ -1,0 +1,1 @@
+3787 products; 570 direct image URLs (217 unique); 1197 source-only; 2020 unmapped. 24 new GAOBO cross-brand technical references with matching codes and type; V4F configuration/body material unconfirmed; OEM relationship not verified. Seven rejected candidates listed separately. DNS failure; PDF screenshot failed; zero embedded images. Old data preserved.

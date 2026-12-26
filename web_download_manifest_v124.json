@@ -1,0 +1,57 @@
+{
+  "NS-01654": {
+    "code": "NS-01654",
+    "image_url": "https://cdn.santechouse.uz/photo_2026-06-02_17-13-28-01KT457JWZZ3QGDZWVSH1AWB84-01KTDW8KCN4WPMQSEHPDEQHXFH.jpg",
+    "source": "https://santechouse.uz/ru/products/cirkulyacionnyj-nasos-powerman-326180-690",
+    "source_status": "santechouse_v124",
+    "type_example": false,
+    "file": "web_images/v124_0_NS-01654.jpg",
+    "sha256": "f8a3b182057bab2f29ee636854f1823e37cb2e2a61ad2d91d78eebcabd67a37e",
+    "result": "downloaded",
+    "error": ""
+  },
+  "NS-01655": {
+    "code": "NS-01655",
+    "image_url": "https://cdn.santechouse.uz/photo_2026-06-02_17-13-28-01KT457JWZZ3QGDZWVSH1AWB84-01KTDWDXP8SBHBHGJMTY96AHJZ.jpg",
+    "source": "https://santechouse.uz/ru/products/cirkulyacionnyj-nasos-powerman-328-180-691",
+    "source_status": "santechouse_v124",
+    "type_example": false,
+    "file": "web_images/v124_1_NS-01655.jpg",
+    "sha256": "f8a3b182057bab2f29ee636854f1823e37cb2e2a61ad2d91d78eebcabd67a37e",
+    "result": "downloaded",
+    "error": ""
+  },
+  "NS-01653": {
+    "code": "NS-01653",
+    "image_url": "https://cdn.santechouse.uz/photo_2026-06-02_17-13-28-01KT44YZZTWYFG6K4YAX34QXDK.jpg",
+    "source": "https://santechouse.uz/ru/products/cirkulyacionnyj-nasos-greenpro-rs-258g-180-688",
+    "source_status": "santechouse_v124",
+    "type_example": false,
+    "file": "web_images/v124_2_NS-01653.jpg",
+    "sha256": "f8a3b182057bab2f29ee636854f1823e37cb2e2a61ad2d91d78eebcabd67a37e",
+    "result": "downloaded",
+    "error": ""
+  },
+  "NS-01652": {
+    "code": "NS-01652",
+    "image_url": "https://cdn.santechouse.uz/photo_2026-06-02_17-13-28-01KT44ZKX348GCTVDK2ET7M64D.jpg",
+    "source": "https://santechouse.uz/ru/products/cirkulyacionnyj-nasos-greenpro-256180-687",
+    "source_status": "santechouse_v124",
+    "type_example": true,
+    "file": "web_images/v124_3_NS-01652.jpg",
+    "sha256": "f8a3b182057bab2f29ee636854f1823e37cb2e2a61ad2d91d78eebcabd67a37e",
+    "result": "downloaded",
+    "error": ""
+  },
+  "NS-01651": {
+    "code": "NS-01651",
+    "image_url": "https://cdn.santechouse.uz/photo_2026-06-02_17-13-28-01KT44ZKX348GCTVDK2ET7M64D.jpg",
+    "source": "https://santechouse.uz/ru/products/cirkulyacionnyj-nasos-greenpro-256180-687",
+    "source_status": "santechouse_v124",
+    "type_example": true,
+    "file": "web_images/v124_3_NS-01652.jpg",
+    "sha256": "f8a3b182057bab2f29ee636854f1823e37cb2e2a61ad2d91d78eebcabd67a37e",
+    "result": "downloaded",
+    "error": ""
+  }
+}

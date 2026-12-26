@@ -1,0 +1,1 @@
+V33: 25 new references; 4 direct model/type examples (not SKU verified); 21 reference-only, manual review. 546 direct URLs; 933 references without images; 2308 unmapped. No image bytes downloaded (DNS unavailable). 3 rejected variant candidates separately listed. Existing V32 matches retained.

@@ -1,0 +1,1 @@
+V76: 3787 products; 948 local images preserved; 10 new same-brand example assignments, 5 distinct URLs (some reused from previous catalogue); 939 remote-only; 1900 without image. 9 review candidates. Direct download failed DNS. PUMPMAN and TE-SA not assigned due to insufficient evidence. No claim of exact models.

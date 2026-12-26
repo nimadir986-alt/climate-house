@@ -1,0 +1,1 @@
+V61: 3787 products, 948 local photos unchanged. Added 7 PUMPMAN illustrative remote image assignments; regional specifications not verified. 5 BATHELLO DNC model page records in review_bathello_v61.csv; not counted as photos. DNS failure prevents binary downloads. Remote-only: 765; no photo URL: 2074. Original products and existing images preserved.

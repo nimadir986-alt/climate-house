@@ -1,0 +1,1 @@
+V79: 3787 products; 948 local photos; 955 remote-only; 1884 without photo URL. 4 new remote links: 1 core-model match (length unspecified), 3 same-brand type examples, 8 review candidates. Direct download attempted: DNS failure. Existing files preserved.

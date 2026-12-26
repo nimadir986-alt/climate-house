@@ -1,0 +1,3 @@
+V95: 3787 products; 948 original local; 1302 remote-only (521 unique URLs); 1537 missing URLs.
+New: 1 BESTERM BT-43 family example (wrong capacity explicitly labelled); 37 review records, 34 distinct products. No new exact photo or confirmed Yula image. DNS prevented downloads.
+Run START_DOWNLOAD_V95.bat for known remote URLs.

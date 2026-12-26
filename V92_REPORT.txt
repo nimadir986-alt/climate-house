@@ -1,0 +1,6 @@
+V92 download preparation, not a completed image download.
+3787 products; 948 original local images; 1299 remote-only assignments (519 unique URLs); 1540 missing URLs.
+Network preflight: DNS failure; full download attempt timed out. No new external images saved. Individual URL validity not established.
+START_DOWNLOAD_V92.bat downloads all existing URLs, deduplicates files, retains provenance and distinguishes examples. Rebuilds index.html. Requires Python 3 and internet. Some hosts may reject requests.
+Yula queue: 1540 products; generated search links only, not verified results. No Yula images added.
+Local fixture tests: successful download, duplicate reuse, invalid image rejection, retry/cache reuse. No test data included.

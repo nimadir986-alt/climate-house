@@ -1,0 +1,1 @@
+3787 products; 577 direct image URLs; 1218 source-only; 1992 unmapped. 223 unique image URLs. 2 new shared series image mappings, 8 source-only candidates; 4 rejected or ambiguous. DNS and download tool failed. No actual images downloaded. Prior mappings and product data unchanged.

@@ -1,0 +1,5 @@
+V30: 1399 mapped/referenced, 508 direct URLs.
+V31: 1425 mapped/referenced, 527 direct URLs.
+New: 19 direct URL records; 2 product pages pending; 5 manual review references.
+Remaining no source: 2362.
+All direct links are remote and download not verified. No image files embedded in supplied archive. Family photos are examples; no stock-photo identity claim.

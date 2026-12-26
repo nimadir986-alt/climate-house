@@ -1,0 +1,1 @@
+V80: 9 new reference examples (GECA 7; PUMPMAN 2). 6 review candidates. 3787 products; 948 local; 964 remote-only; 1875 missing. All added links unverified for direct download (DNS failure). Source photos not exact configurations.

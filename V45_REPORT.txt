@@ -1,0 +1,1 @@
+3787 products; 570 direct URLs (217 unique), 1173 source-only, 2044 unmapped. 30 new source-only: 7 local seller references (1 exact model, 6 type/size candidates) and 23 exact-code GAOBO cross-brand technical references; OEM relationship unconfirmed. No new direct image URLs or offline images. DNS and PDF screenshot errors. Six candidates kept separate. Previous data preserved.

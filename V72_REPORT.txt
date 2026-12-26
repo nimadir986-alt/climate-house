@@ -1,0 +1,1 @@
+V72: 3787 products; 948 local photos unchanged; 5 new illustrative assignments, 4 distinct URLs; remote only 899; no image URL 1940. No new exact or downloaded photos. Restored 14 prior HTML remote assignments into source JSON; reconciled remote-only CSV records. RAPID exact product pages in review. Direct download DNS failed.

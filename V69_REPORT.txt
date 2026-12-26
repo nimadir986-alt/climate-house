@@ -1,0 +1,1 @@
+V69: 3787 products, 948 local photos unchanged; 19 new remote assignments (2 named product/article matches; 17 examples); 14 distinct URLs. Remote only: 875; missing URL: 1964. DNS failed; browser load unverified. BESTERM catalog label differs from named SantekhMaster packaging; matched by name/article. WILO, GRUNDFOS, DAB absent from remaining list.

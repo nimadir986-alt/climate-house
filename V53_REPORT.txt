@@ -1,0 +1,6 @@
+V53: 3787 products. 948 embedded local photos (unchanged).
+New web image assignments: 43 (8 URLs); all examples or family images.
+Type examples: 31; family images: 12.
+Remote-only photo assignments: 487.
+Neither local photo nor remote URL: 2352.
+Internet downloads failed in this environment; no new image binaries. No prices imported. Original V52 local images and data preserved. Type examples excluded from automatic downloader to prevent misrepresentation.

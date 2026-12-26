@@ -1,0 +1,11 @@
+{
+  "source": "sklad1.xls",
+  "original_products": 3787,
+  "source_product_rows": 3527,
+  "source_unique_products": 3521,
+  "matched_existing": 1164,
+  "added": 2357,
+  "source_duplicates": 6,
+  "final_products": 6144,
+  "prices_imported": false
+}

@@ -1,0 +1,1 @@
+Save manually reviewed image files here. Fill approved_photos.csv before import.

@@ -1,0 +1,1 @@
+V36: 5 new references; 1 direct example image URL; 16 excluded review rows. 563 direct URLs; 950 reference-only; 2274 unmapped. No new image bytes downloaded (DNS unavailable). All prior mappings unchanged. K-FLEX photo is ST AD ALU, not confirmed inventory series.
